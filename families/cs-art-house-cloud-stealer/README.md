@@ -22,8 +22,8 @@ CSArtHouseCloudStealer là định danh do CyStack đặt cho log ArtHouse Cloud
 - Classification / Phân loại: **Log aggregator / Nguồn tổng hợp log**
 - Attribution confidence: **unknown**
 - Aliases: `ArtHouse Cloud`, `ArtHouse_Cloud_Team`
-- Variants observed: **6**
-- CyStack observations represented: **6**
+- Variants observed: **7**
+- CyStack observations represented: **7**
 
 ## What it targets / Mục tiêu thường gặp
 
@@ -49,6 +49,23 @@ Các biểu ngữ đầu trang/chân trang ArtHouse Cloud kèm tham chiếu `lin
 - [x-files](../x-files/)
 
 ## Observed log variants
+
+### `v_339cbe54cfc3848da33a02536dfd7cb1`
+
+- Format ID: `cs-arthouse-cloud-stealer`
+- Observed filenames: `System.txt`
+- Panel brand: `ArtHouse Cloud (Mops Stealer V3 Lumma bullet)`
+- Distribution channel: `linktr.ee/ArtHouse_Cloud_Team / @arthouse_full_bot`
+- Attribution confidence: **high**
+- Historical records represented: **1**
+- Representative sample: [open sample](samples/v_339cbe54cfc3848da33a02536dfd7cb1/System.txt)
+- Sample SHA-256: `bdedf107f2e5c18843792171c9a28d4ead60173b20a63f33299653059f2b0c9f`
+- Sample provenance: CyStack Threat Intelligence collection, scrubbed for public research
+
+Recognition anchors:
+
+- Stable markers: -
+- Field labels: `Anti Virus`, `Computer`, `Country`, `CPU Cores`, `CPU Name`, `CPU Threads`, `Display resolution`, `GPU`, `HWID`, `IP Address`, `Language`, `Lid`, `Local Date`, `Mops Stealer V3`, `RAM Size`, `System Installed`, `Time Save Log`, `Time Zone`, `User`, `Version`
 
 ### `v_36757d995a0898309828908b53f3fce6`
 

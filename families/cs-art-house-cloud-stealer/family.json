@@ -49,6 +49,46 @@
         "Language",
         "Lid",
         "Local Date",
+        "Mops Stealer V3",
+        "RAM Size",
+        "System Installed",
+        "Time Save Log",
+        "Time Zone",
+        "User",
+        "Version"
+      ],
+      "filenames": [
+        "System.txt"
+      ],
+      "format_id": "cs-arthouse-cloud-stealer",
+      "id": "v_339cbe54cfc3848da33a02536dfd7cb1",
+      "markers": [],
+      "panel_brand": "ArtHouse Cloud (Mops Stealer V3 Lumma bullet)",
+      "observations": 1,
+      "sample": {
+        "path": "samples/v_339cbe54cfc3848da33a02536dfd7cb1/System.txt",
+        "sha256": "bdedf107f2e5c18843792171c9a28d4ead60173b20a63f33299653059f2b0c9f",
+        "source": "cystack_collection",
+        "sanitized": true
+      }
+    },
+    {
+      "attribution_confidence": "high",
+      "distribution_channel": "linktr.ee/ArtHouse_Cloud_Team / @arthouse_full_bot",
+      "fields": [
+        "Anti Virus",
+        "Computer",
+        "Country",
+        "CPU Cores",
+        "CPU Name",
+        "CPU Threads",
+        "Display resolution",
+        "GPU",
+        "HWID",
+        "IP Address",
+        "Language",
+        "Lid",
+        "Local Date",
         "Mops Stealer V2",
         "RAM Size",
         "System Installed",
