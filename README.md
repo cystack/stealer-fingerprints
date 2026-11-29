@@ -18,8 +18,8 @@ Các trang hồ sơ trình bày phần mô tả nghiên cứu, danh mục mục 
 - **155** CyStack tracking names
 - **16** CyStack names mapped to a known parent family
 - **5** log aggregators
-- **261** observed log variants and **261** samples
-- **8,053,015** CyStack observations represented by the retained sample set
+- **262** observed log variants and **262** samples
+- **8,053,016** CyStack observations represented by the retained sample set
 
 The historical-record count is a cumulative lower bound attached to the retained samples, not a live telemetry counter.
 
@@ -155,7 +155,7 @@ The matcher runs locally with Python 3.11+ and has no third-party dependencies.
 | [CSCyrillicCoresStealer](families/cs-cyrillic-cores-stealer/) | unknown | 0 | Metadata only |
 | [CSDaisyBonusProcSoftStealer](families/cs-daisy-bonus-proc-soft-stealer/) | unknown | 1 | [1 retained](families/cs-daisy-bonus-proc-soft-stealer/#observed-log-variants) |
 | [CSDaisyBuildBlockStealer](families/cs-daisy-build-block-stealer/) | unknown | 1 | [1 retained](families/cs-daisy-build-block-stealer/#observed-log-variants) |
-| [CSDaisyCloudStealer](families/cs-daisy-cloud-stealer/) | low | 1 | [1 retained](families/cs-daisy-cloud-stealer/#observed-log-variants) |
+| [CSDaisyCloudStealer](families/cs-daisy-cloud-stealer/) | low | 2 | [2 retained](families/cs-daisy-cloud-stealer/#observed-log-variants) |
 | [CSDashPlusSepStealer](families/cs-dash-plus-sep-stealer/) | unknown | 1 | [1 retained](families/cs-dash-plus-sep-stealer/#observed-log-variants) |
 | [CSDashSectionStealer](families/cs-dash-section-stealer/) | low | 1 | [1 retained](families/cs-dash-section-stealer/#observed-log-variants) |
 | [CSDataCollectedStealer](families/cs-data-collected-stealer/) | unknown | 1 | [1 retained](families/cs-data-collected-stealer/#observed-log-variants) |

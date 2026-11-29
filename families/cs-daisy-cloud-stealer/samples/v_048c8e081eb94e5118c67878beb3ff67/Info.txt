@@ -1,0 +1,52 @@
+|<SECRET>|
+| These logs belong to Daisy Cloud, if you see these logs elsewhere, you are being scammed and let us know immediately |
+|                                                                                                                      |
+| D           Join: https://t.me/UP_DAISYCLOUD                      _..._             .-'''-.                        D |
+| A  _______  Join: https://t.me/UP_DAISYCLOUD                   .-'_..._''. .---.   '   _    \       _______        A |
+| I  \  ___ `'.            .--.                                .' .'      '.\|   | /   /` '.   \      \  ___ `'.     I |
+| S   ' |--.\  \           |__|     .-.          .-           / .'           |   |.   |     \  '       ' |--.\  \    S |
+| Y   | |    \  '          .--.      \ \        / /          . '             |   ||   '      |  '      | |    \  '   Y |
+|     | |     |  '    __   |  |       \ \      / /           | |             |   |\    \     / /       | |     |  '    |
+| C   | |     |  | .:--.'. |  |     _  \ \    / /            | |             |   | `.   ` ..' /_    _  | |     |  |  C |
+| L   | |     ' .'/ |   \ ||  |   .' |  \ \  / /             . '             |   |    '-...-'`| '  / | | |     ' .'  L |
+| O   | |___.' /' `" __ | ||  |  .   | / \ `  /               \ '.          .|   |           .' | .' | | |___.' /'   O |
+| U  /_______.'/   .'.''| ||__|.'.'| |//  \  /                 '. `._____.-'/|   |           /  | /  |/_______.'/    U |
+| D  \_______|/   / /   | |_ .'.'.-'  /   / /                    `-.______ / '---'          |   `'.  |\_______|/     D |
+|                 \ \._,\ '/ .'   \_.'|`-' /                              `                 '   .'|  '/                |
+|                  `--'  `"            '..'                                                  `-'  `--'                 |
+|                                                  Daisy Private Cloud                                                 |
+|                                                      1 Week: $80                                                     |
+|                                                      2 Week: $120                                                    |
+| D                                                   1 Month: $200                                                  D |
+| A                                                   3 Month: $600                                                  A |
+| I                                                  LifeTime: $5000                                                 I |
+| S                                                                                                                  S |
+| Y                                 There are updates in the morning, noon and evening                               Y |
+|                                              Monthly 140k-700k PCS Logs                                              |
+| C                                             Weekly 35k-175k PCS Logs                                             C |
+| L                                              Daily 5k-25k PCS Logs                                               L |
+| O                                                                                                                  O |
+| U                           I don't upload logs like crap and garbage like other channels                          U |
+| D                                       100+ User reviews, Posts with #REF tags                                    D |
+|                                                                                                                      |
+|     DAISY CLOUD     DAISY CLOUD     DAISY CLOUD     DAISY  CLOUD     DAISY CLOUD     DAISY CLOUD     DAISY CLOUD     |
+|<SECRET>|
+ 
+  cpu:
+  - manufacturer: 'Advanced Micro Devices, Inc.'
+    product: 'AMD Ryzen 9 5900X 12-Core Processor            '
+    core count: 12
+    core enabled: 12
+    thread count: 24
+  ram:
+  - product: 'CMK16GX4M2A2666C16  '
+    size: 8192MB
+  - product: 'CMK16GX4M2A2666C16  '
+    size: 8192MB
+  - product: 'CMK16GX4M2A2666C16  '
+    size: 8192MB
+  - product: 'CMK16GX4M2A2666C16  '
+    size: 8192MB
+  gpu:
+  - 'NVIDIA GeForce RTX 4070 SUPER'
+  display: 2560x1440

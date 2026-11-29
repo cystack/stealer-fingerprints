@@ -50,30 +50,6 @@
   "observed_channels": [
     "https://t.me/UP_DAISYCLOUD"
   ],
-  "variants": [
-    {
-      "id": "v_7fbb06edb08e717aa0cd6e0ecc602229",
-      "format_id": "cs-daisy-cloud-stealer",
-      "filenames": [
-        "UserInformation.txt"
-      ],
-      "panel_brand": "Daisy Private cloud",
-      "distribution_channel": "@UP_DAISYCLOUD",
-      "attribution_confidence": "low",
-      "markers": [
-        "Installed RAM:",
-        "Operation System:"
-      ],
-      "fields": [],
-      "observations": 241,
-      "sample": {
-        "path": "samples/v_7fbb06edb08e717aa0cd6e0ecc602229/sample.txt",
-        "sha256": "9c2e50da54770183f2852eda98b311c4a1f7819af4ee6b04c0a9e459094d6e2e",
-        "source": "cystack_collection",
-        "sanitized": true
-      }
-    }
-  ],
   "localizations": {
     "vi": {
       "description": "CSDaisyCloudStealer là định danh do CyStack đặt cho một bảng điều khiển (panel) `UserInformation.txt` được đánh dấu bản quyền (watermark) theo từng dòng, phân phối qua kênh Telegram `@UP_DAISYCLOUD`. Mỗi dòng trong phần thân được thêm tiền tố là một banner `Daisy Private cloud` bị làm rối (chèn nhiễu chữ số xen giữa từng chữ cái của `Daisy`, `Private`, và `cloud`) cùng một chuỗi ký tự chữ cái ngẫu nhiên vô nghĩa dài 4-9 ký tự trước dữ liệu `Key: Value` thực tế. Các chữ số watermark và chuỗi vô nghĩa thay đổi theo từng dòng như một cơ chế chống rò rỉ (anti-leech): một lệnh grep đơn lẻ tìm tên kênh sẽ thất bại trên bất kỳ dòng riêng lẻ nào. Sau khi loại bỏ watermark, phần thân có bố cục chuẩn của biến thể RedlineLike variant 3 (banner Buy-now cộng với extended-block) kèm lỗi chính tả đặc trưng `Operation System:` của Redline cùng đầy đủ tập trường `Computer Name:` / `Domain Name:` / `MachineID:` / `Product Key:` / extended-block.\n\nDaisy Cloud đã hoạt động trên Telegram từ tháng 10/2023 và các báo cáo công khai mô tả đây là \"có khả năng liên quan đến họ mã độc RedLine Stealer khét tiếng\" - những nhận định quy kết này đều có tính dè dặt với các từ như \"có khả năng\" / \"dường như xuất phát từ\", và không có phân tích công khai nào xác nhận chắc chắn rằng kênh này chuyên bán lại một họ mã độc cụ thể duy nhất. Việc quy kết họ mã độc vẫn mang tính tạm thời, chờ một báo cáo tình báo mối đe dọa được công bố ánh xạ trực tiếp watermark này với một builder gốc đã biết.",
@@ -110,5 +86,66 @@
         }
       ]
     }
-  }
+  },
+  "variants": [
+    {
+      "attribution_confidence": "low",
+      "distribution_channel": "@UP_DAISYCLOUD",
+      "fields": [
+        "1 Week",
+        "2 Week",
+        "A 3 Month",
+        "A _______ Join",
+        "core count",
+        "core enabled",
+        "cpu",
+        "D 1 Month",
+        "D Join",
+        "display",
+        "gpu",
+        "I LifeTime",
+        "manufacturer",
+        "product",
+        "ram",
+        "size",
+        "thread count"
+      ],
+      "filenames": [
+        "Info.txt"
+      ],
+      "format_id": "cs-daisy-cloud-hardware-tail-stealer",
+      "id": "v_048c8e081eb94e5118c67878beb3ff67",
+      "markers": [],
+      "panel_brand": "Daisy Private Cloud (hardware tail)",
+      "observations": 1,
+      "sample": {
+        "path": "samples/v_048c8e081eb94e5118c67878beb3ff67/Info.txt",
+        "sha256": "d487b9dab5b439acbf69f6d19984662eb5ca7fe866f4fc1ed2d347b125a20bfa",
+        "source": "cystack_collection",
+        "sanitized": true
+      }
+    },
+    {
+      "id": "v_7fbb06edb08e717aa0cd6e0ecc602229",
+      "format_id": "cs-daisy-cloud-stealer",
+      "filenames": [
+        "UserInformation.txt"
+      ],
+      "panel_brand": "Daisy Private cloud",
+      "distribution_channel": "@UP_DAISYCLOUD",
+      "attribution_confidence": "low",
+      "markers": [
+        "Installed RAM:",
+        "Operation System:"
+      ],
+      "fields": [],
+      "observations": 241,
+      "sample": {
+        "path": "samples/v_7fbb06edb08e717aa0cd6e0ecc602229/sample.txt",
+        "sha256": "9c2e50da54770183f2852eda98b311c4a1f7819af4ee6b04c0a9e459094d6e2e",
+        "source": "cystack_collection",
+        "sanitized": true
+      }
+    }
+  ]
 }

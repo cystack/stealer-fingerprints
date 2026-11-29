@@ -39,8 +39,8 @@ Daisy Cloud đã hoạt động trên Telegram từ tháng 10/2023 và các báo
 - Classification / Phân loại: **CyStack tracking name / Tên theo dõi do CyStack đặt**
 - Attribution confidence: **low**
 - Aliases: `@UP_DAISYCLOUD obfuscated UserInformation.txt`, `Daisy Private cloud per-line watermark variant`
-- Variants observed: **1**
-- CyStack observations represented: **241**
+- Variants observed: **2**
+- CyStack observations represented: **242**
 
 ## What it targets / Mục tiêu thường gặp
 
@@ -76,6 +76,23 @@ Redline's `UserInformation.txt` field layout.
 Việc nhận diện dấu vết yêu cầu có ít nhất 3 lượt khớp với biểu thức chính quy watermark `Daisy Private cloud` có xen kẽ chữ số VÀ chuỗi con lỗi chính tả đặc trưng `Operation System:` của Redline. Ngưỡng 3 lượt khớp giúp loại bỏ các văn bản không liên quan mà vô tình trích dẫn tên kênh một lần; lỗi chính tả hệ điều hành xác nhận phần thân bên dưới có cấu trúc dữ liệu dạng Redline chứ không phải một tệp có watermark bất kỳ khác. Trong quá trình phân loại (triage), cần loại bỏ watermark theo từng dòng để khôi phục các trường quan sát (observable) theo cấu trúc chuẩn của Redline. Cần xem việc quy kết này ở mức độ tin cậy thấp: kênh này được cho là bán lại log của RedLine, nhưng phần thân dữ liệu cũng có thể xuất phát từ một biến thể fork của Redline hoặc một mã độc đánh cắp thông tin không liên quan nhưng sử dụng cùng bố cục trường `UserInformation.txt` của Redline.
 
 ## Observed log variants
+
+### `v_048c8e081eb94e5118c67878beb3ff67`
+
+- Format ID: `cs-daisy-cloud-hardware-tail-stealer`
+- Observed filenames: `Info.txt`
+- Panel brand: `Daisy Private Cloud (hardware tail)`
+- Distribution channel: `@UP_DAISYCLOUD`
+- Attribution confidence: **low**
+- Historical records represented: **1**
+- Representative sample: [open sample](samples/v_048c8e081eb94e5118c67878beb3ff67/Info.txt)
+- Sample SHA-256: `d487b9dab5b439acbf69f6d19984662eb5ca7fe866f4fc1ed2d347b125a20bfa`
+- Sample provenance: CyStack Threat Intelligence collection, scrubbed for public research
+
+Recognition anchors:
+
+- Stable markers: -
+- Field labels: `1 Week`, `2 Week`, `A 3 Month`, `A _______ Join`, `core count`, `core enabled`, `cpu`, `D 1 Month`, `D Join`, `display`, `gpu`, `I LifeTime`, `manufacturer`, `product`, `ram`, `size`, `thread count`
 
 ### `v_7fbb06edb08e717aa0cd6e0ecc602229`
 
