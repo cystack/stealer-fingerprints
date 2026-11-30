@@ -39,8 +39,8 @@ Daisy Cloud đã hoạt động trên Telegram từ tháng 10/2023 và các báo
 - Classification / Phân loại: **CyStack tracking name / Tên theo dõi do CyStack đặt**
 - Attribution confidence: **low**
 - Aliases: `@UP_DAISYCLOUD obfuscated UserInformation.txt`, `Daisy Private cloud per-line watermark variant`
-- Variants observed: **2**
-- CyStack observations represented: **242**
+- Variants observed: **3**
+- CyStack observations represented: **243**
 
 ## What it targets / Mục tiêu thường gặp
 
@@ -110,6 +110,23 @@ Recognition anchors:
 
 - Stable markers: `Installed RAM:`, `Operation System:`
 - Field labels: -
+
+### `v_efa60c6503724fae1ec129724146d300`
+
+- Format ID: `cs-daisy-cloud-hardware-tail-stealer`
+- Observed filenames: `Info.txt`
+- Panel brand: `Tovarov 2.0 (hardware tail)`
+- Distribution channel: `Tovarov 2.0`
+- Attribution confidence: **low**
+- Historical records represented: **1**
+- Representative sample: [open sample](samples/v_efa60c6503724fae1ec129724146d300/Info.txt)
+- Sample SHA-256: `69d73509d9dc482c9677b0367cc22fc7e6d7e0c992de1d33523f7168a2a86817`
+- Sample provenance: CyStack Threat Intelligence collection, scrubbed for public research
+
+Recognition anchors:
+
+- Stable markers: `hardware:`
+- Field labels: `core count`, `core enabled`, `cpu`, `display`, `gpu`, `hardware`, `manufacturer`, `motherboard`, `name`, `product`, `ram`, `size`, `state`, `thread count`
 
 
 ## MITRE ATT&CK

@@ -146,6 +146,42 @@
         "source": "cystack_collection",
         "sanitized": true
       }
+    },
+    {
+      "attribution_confidence": "low",
+      "distribution_channel": "Tovarov 2.0",
+      "fields": [
+        "core count",
+        "core enabled",
+        "cpu",
+        "display",
+        "gpu",
+        "hardware",
+        "manufacturer",
+        "motherboard",
+        "name",
+        "product",
+        "ram",
+        "size",
+        "state",
+        "thread count"
+      ],
+      "filenames": [
+        "Info.txt"
+      ],
+      "format_id": "cs-daisy-cloud-hardware-tail-stealer",
+      "id": "v_efa60c6503724fae1ec129724146d300",
+      "markers": [
+        "hardware:"
+      ],
+      "panel_brand": "Tovarov 2.0 (hardware tail)",
+      "observations": 1,
+      "sample": {
+        "path": "samples/v_efa60c6503724fae1ec129724146d300/Info.txt",
+        "sha256": "69d73509d9dc482c9677b0367cc22fc7e6d7e0c992de1d33523f7168a2a86817",
+        "source": "cystack_collection",
+        "sanitized": true
+      }
     }
   ]
 }

@@ -1,0 +1,26 @@
+  - name: Windows Defender
+    state: active
+  - name: Bitdefender Antivirus
+    state: active
+hardware:
+  motherboard:
+    manufacturer: 'Dell Inc.'
+    product: 'Precision T1500'
+  cpu:
+  - manufacturer: 'Intel            '
+    product: 'Intel(R) Xeon(R) CPU           X3470  @ 2.93GHz     '
+    core count: 4
+    core enabled: 4
+    thread count: 8
+  ram:
+  - product: 'HMT351U6CFR8C-H9  '
+    size: 4096MB
+  - product: 'HMT351U6CFR8C-H9  '
+    size: 4096MB
+  - product: 'HMT351U6CFR8C-H9  '
+    size: 4096MB
+  - product: 'HMT351U6CFR8C-H9  '
+    size: 4096MB
+  gpu:
+  - 'NVIDIA GeForce GTX 1060 6GB'
+  display: 1440x900
