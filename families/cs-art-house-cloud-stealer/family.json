@@ -33,6 +33,50 @@
   },
   "variants": [
     {
+      "attribution_confidence": "medium",
+      "distribution_channel": "linktr.ee/ArtHouse_Cloud_Team / @arthouse_full_bot",
+      "fields": [
+        "AntiVirus",
+        "Computer",
+        "Configuration",
+        "Country",
+        "CPUCores",
+        "CPUName",
+        "CPUThreads",
+        "Displayresolution",
+        "GPU",
+        "HWID",
+        "IPAddress",
+        "Language",
+        "Lid",
+        "LocalDate",
+        "MopsStealerV3",
+        "OSVersion",
+        "RAMSize",
+        "SystemInstalled",
+        "TimeSaveLog",
+        "TimeZone",
+        "User"
+      ],
+      "filenames": [
+        "System.txt"
+      ],
+      "format_id": "cs-arthouse-cloud-stealer",
+      "id": "v_2e989119ef0c40bc149820a0e37d9c3a",
+      "markers": [
+        "$$$___%%%SSS %%% AAA AAA NNN ### IIINNNCCC @@@ AAA MMM@@@###MMM$$$ IIIAAAAAA ###AAA&&&NNNMMM CCCSSSIII ###@@@MMM AAATTT$$$NNN",
+        "AAATTTMMM NNN @@@NNN @@@SSS___$$$&&& HHH AAA ___III###@@@SSS @@@ %%% %%% HHH NNN NNN &&& DDD"
+      ],
+      "panel_brand": "MIX LOGS (Mops Stealer V3 Lumma bullet, whitespace-stripped)",
+      "observations": 1,
+      "sample": {
+        "path": "samples/v_2e989119ef0c40bc149820a0e37d9c3a/System.txt",
+        "sha256": "a33818b21029d4e3b768d61a122661d1f73d24a9d970a49e0690c0d3c78990f4",
+        "source": "cystack_collection",
+        "sanitized": true
+      }
+    },
+    {
       "attribution_confidence": "high",
       "distribution_channel": "linktr.ee/ArtHouse_Cloud_Team / @arthouse_full_bot",
       "fields": [

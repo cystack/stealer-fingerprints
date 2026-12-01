@@ -22,8 +22,8 @@ CSArtHouseCloudStealer là định danh do CyStack đặt cho log ArtHouse Cloud
 - Classification / Phân loại: **Log aggregator / Nguồn tổng hợp log**
 - Attribution confidence: **unknown**
 - Aliases: `ArtHouse Cloud`, `ArtHouse_Cloud_Team`
-- Variants observed: **7**
-- CyStack observations represented: **7**
+- Variants observed: **8**
+- CyStack observations represented: **8**
 
 ## What it targets / Mục tiêu thường gặp
 
@@ -49,6 +49,23 @@ Các biểu ngữ đầu trang/chân trang ArtHouse Cloud kèm tham chiếu `lin
 - [x-files](../x-files/)
 
 ## Observed log variants
+
+### `v_2e989119ef0c40bc149820a0e37d9c3a`
+
+- Format ID: `cs-arthouse-cloud-stealer`
+- Observed filenames: `System.txt`
+- Panel brand: `MIX LOGS (Mops Stealer V3 Lumma bullet, whitespace-stripped)`
+- Distribution channel: `linktr.ee/ArtHouse_Cloud_Team / @arthouse_full_bot`
+- Attribution confidence: **medium**
+- Historical records represented: **1**
+- Representative sample: [open sample](samples/v_2e989119ef0c40bc149820a0e37d9c3a/System.txt)
+- Sample SHA-256: `a33818b21029d4e3b768d61a122661d1f73d24a9d970a49e0690c0d3c78990f4`
+- Sample provenance: CyStack Threat Intelligence collection, scrubbed for public research
+
+Recognition anchors:
+
+- Stable markers: `$$$___%%%SSS %%% AAA AAA NNN ### IIINNNCCC @@@ AAA MMM@@@###MMM$$$ IIIAAAAAA ###AAA&&&NNNMMM CCCSSSIII ###@@@MMM AAATTT$$$NNN`, `AAATTTMMM NNN @@@NNN @@@SSS___$$$&&& HHH AAA ___III###@@@SSS @@@ %%% %%% HHH NNN NNN &&& DDD`
+- Field labels: `AntiVirus`, `Computer`, `Configuration`, `Country`, `CPUCores`, `CPUName`, `CPUThreads`, `Displayresolution`, `GPU`, `HWID`, `IPAddress`, `Language`, `Lid`, `LocalDate`, `MopsStealerV3`, `OSVersion`, `RAMSize`, `SystemInstalled`, `TimeSaveLog`, `TimeZone`, `User`
 
 ### `v_339cbe54cfc3848da33a02536dfd7cb1`
 

@@ -1,0 +1,50 @@
+-MopsStealerV3:08.09.2026
+-Lid:7285842090
+
+Configuration:
+
+-OSVersion:Windows10Pro(10.0.19045)x64
+-SystemInstalled:2024-12-16
+-LocalDate:10.10.202611:03:33
+-TimeZone:UTC-3
+-Computer:<HOST>
+-User:<USER>
+-Language:pt-BR
+
+-AntiVirus:Unknown
+-HWID:<HWID>
+-RAMSize:32GB
+
+   ###IIIAAASSS    SSS         AAA       HHHNNNHHH       NNNTTTSSSDDDSSS       HHH___@@@       ___         MMM                          AAAAAA@@@       AAA                   %%%IIIHHH       NNN         %%%    AAA&&&###NNN
+CCC                CCC###      AAA    AAA         HHH          MMM          NNN         @@@    AAA         AAA                       ___         CCC    MMM                ###         HHH    %%%         AAA    $$$         NNN
+TTT                CCC   DDD   $$$    $$$         NNN          SSS          ___                $$$         MMM                       NNN                $$$                SSS         ###    AAA         &&&    III         ___
+   AAATTTMMM       NNN      @@@NNN    @@@SSS___$$$&&&          HHH          AAA                ___III###@@@SSS                       @@@                %%%                %%%         HHH    NNN         NNN    &&&         DDD
+            &&&    HHH         MMM    &&&         @@@          ___          SSS                CCC         $$$                       HHH                NNN                NNN         AAA    &&&         TTT    CCC         NNN
+            DDD    TTT         ###    NNN         &&&          $$$          $$$         NNN    SSS         NNN                       @@@         ###    ___                MMM         NNN    AAA         ###    HHH         AAA
+$$$___%%%SSS       %%%         AAA    AAA         NNN          ###             IIINNNCCC       @@@         AAA    MMM@@@###MMM$$$       IIIAAAAAA       ###AAA&&&NNNMMM       CCCSSSIII          ###@@@MMM       AAATTT$$$NNN
+
+___         AAA    ___         NNN    HHHNNN###CCC       $$$         AAA    AAA%%%MMMTTT___       CCC$$$CCC       AAA$$$&&&DDD
+III         AAA    HHH         MMM    AAA         DDD    NNN         AAA    NNN                NNN         &&&    %%%         AAA
+CCC         TTT    &&&         AAA    %%%         @@@    AAA         %%%    %%%                MMM         &&&    AAA         III
+AAATTTTTTIIITTT    III         SSS    ___CCCCCCNNN       ###&&&NNN___&&&    HHH&&&DDDIII       SSS___%%%AAA&&&    NNN         CCC
+AAA         HHH    %%%         ###    &&&         CCC    CCC         %%%    MMM                DDD         AAA    TTT         TTT
+CCC         %%%    %%%         @@@    %%%         NNN    TTT         NNN    @@@                NNN         DDD    CCC         III
+%%%         MMM       ###DDDHHH       %%%$$$AAAAAA       NNN         $$$    SSSCCCIIIDDDAAA    NNN         %%%    SSSAAA%%%AAA
+
+   MMMMMM@@@@@@    AAA         $$$       NNNMMMHHH       @@@&&&MMM&&&AAA       MMMIIIHHH       ___         TTT                          $$$AAAAAA       AAA&&&%%%III       SSS         MMM    IIINNNSSS%%%AAA    TTT         ###
+@@@                TTT%%%      CCC    SSS         TTT          ___          TTT         @@@    AAA         ###                       SSS         HHH    $$$         NNN    HHHNNN   AAAIII          MMM          &&&___      SSS
+@@@                NNN   TTT   %%%    AAA         $$$          SSS          NNN                AAA         @@@                       III         AAA    @@@         NNN    ___   AAA   ###          SSS          ___   ###   $$$
+   AAAIIIIII       %%%      HHHAAA    ###%%%@@@@@@@@@          AAA          MMM                AAAAAA$$$CCC$$$                       &&&TTTAAASSS&&&    SSS         NNN    DDD         AAA          AAA          $$$      MMM###
+            HHH    $$$         ###    NNN         MMM          &&&          MMM                ###         $$$                       $$$         &&&    ___         HHH    TTT         $$$          ###          AAA         ###
+            AAA    III         ___    AAA         ###          NNN          AAA         MMM    MMM         III                       HHH         %%%    @@@         &&&    HHH         &&&          III          NNN         @@@
+MMMHHHHHH###       CCC         NNN    NNN         &&&          ###             %%%AAA@@@       SSS         SSS    $$$IIISSSCCCHHH    CCC         ___    TTT$$$$$$$$$       SSS         AAA    ###IIIAAA###AAA    ___         TTT
+
+-CPUName:Intel(R)Core(TM)i5-4570CPU@3.20GHz
+-CPUThreads:4
+-CPUCores:4
+-GPU:Intel(R)HDGraphics4600
+-Displayresolution:1366x768
+
+-IPAddress:<IP>
+-TimeSaveLog:2026-10-1215:01:44
+-Country:BR
