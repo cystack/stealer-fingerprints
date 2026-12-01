@@ -1,0 +1,34 @@
+308R.                 M         d60d   P0 
+8  .6 3   0 R68b b63d W .P30     NNb  Pb0 
+3WMA' 3P R3 `TP. `TP. 3 8  6       8 dPM6 
+3  VP `T0b0 T86b Y86R 6 `V86    T08R    0
+=========================================
+=======https://russia34link.com==========
+====https://linktr.ee/RussiaCloudLink====
+=========================================
+
+- Mops Stealer V2: 08.09.2026
+- Lid: 1093215276
+
+- Configuration: @logslead
+
+Version: Russia 34
+- System Installed: 2026-03-19
+- Local Date: 13.09.2026 12:13:38
+- Time Zone: UTC1
+- Computer: <HOST>
+- User: <USER>
+- Language: de-DE
+
+- Anti Virus: Windows Defender
+- HWID: <HWID>
+- RAM Size: 16 GB
+- CPU Name: 11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz
+- CPU Threads: 16
+- CPU Cores: 8
+- GPU: Intel(R) UHD Graphics
+- Display resolution: 1600x900
+
+- IP Address: <IP>
+- Time Save Log: 2026-09-13 03:14:55
+- Country: DE
