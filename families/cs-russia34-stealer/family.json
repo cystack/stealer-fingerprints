@@ -121,6 +121,48 @@
       }
     },
     {
+      "attribution_confidence": "medium",
+      "distribution_channel": "russia34.com",
+      "fields": [
+        "Anti Virus",
+        "Computer",
+        "Configuration",
+        "Country",
+        "CPU Cores",
+        "CPU Name",
+        "CPU Threads",
+        "Display resolution",
+        "GPU",
+        "HWID",
+        "IP Address",
+        "Language",
+        "Lid",
+        "Local Date",
+        "Mops Stealer V3",
+        "RAM Size",
+        "System Installed",
+        "Time Save Log",
+        "Time Zone",
+        "User",
+        "Version"
+      ],
+      "filenames": [
+        "System.txt"
+      ],
+      "format_id": "cs-russia34-stealer",
+      "id": "v_2fc0a4fb7b1c63e9cfcf84d62e0287e2",
+      "layout_id": "lumma-bullet-russia34",
+      "markers": [],
+      "panel_brand": "russia34.com (IziCloud Mops Stealer V3 bullet via russia34link.com)",
+      "observations": 1,
+      "sample": {
+        "path": "samples/v_2fc0a4fb7b1c63e9cfcf84d62e0287e2/System.txt",
+        "sha256": "2a1502ffae1b93b23dcc25e09d0337dd8018533226fc7df88ef54181ee6a881e",
+        "source": "cystack_collection",
+        "sanitized": true
+      }
+    },
+    {
       "attribution_confidence": "unknown",
       "distribution_channel": "russia34.com",
       "fields": [
