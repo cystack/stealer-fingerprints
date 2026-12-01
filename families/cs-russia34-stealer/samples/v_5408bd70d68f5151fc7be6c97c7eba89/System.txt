@@ -1,0 +1,34 @@
+303d.                 W         P08d   b0 
+0  .0 0   3 P38R P83P w .b80     Wwd  bb8 
+8MNA' 3b d6 `Yb. `Vd. 3 3  8       6 RRW0 
+3  YR `V8b0 Y60P Y33d 3 `V66    T88b    8
+=========================================
+==========https://russia34.com===========
+====https://linktr.ee/RussiaCloudLink====
+=========================================
+
+- Mops Stealer V2: 08.09.2026
+- Lid: 63203572
+
+- Configuration: @logslead
+
+Version: Russia 34
+- System Installed: 2025-02-27
+- Local Date: 10.09.2026 22:37:14
+- Time Zone: UTC8
+- Computer: <HOST>
+- User: <USER>
+- Language: en-US
+
+- Anti Virus: Windows Defender
+- HWID: <HWID>
+- RAM Size: 16 GB
+- CPU Name: AMD Ryzen 5 5600X 6-Core Processor             
+- CPU Threads: 12
+- CPU Cores: 6
+- GPU: AMD Radeon RX 6600
+- Display resolution: 1920x1080
+
+- IP Address: <IP>
+- Time Save Log: 2026-09-10 07:37:22
+- Country: PH

@@ -23,8 +23,8 @@ Bảng điều khiển tạo dữ liệu đầu ra là một banner ASCII-art `R
 - Classification / Phân loại: **Log aggregator / Nguồn tổng hợp log**
 - Attribution confidence: **unknown**
 - Aliases: `russia34`, `Private Russia 34`
-- Variants observed: **23**
-- CyStack observations represented: **23**
+- Variants observed: **24**
+- CyStack observations represented: **24**
 
 ## What it targets / Mục tiêu thường gặp
 
@@ -178,6 +178,24 @@ Recognition anchors:
 
 - Stable markers: -
 - Field labels: `Anti Virus`, `Computer`, `Configuration`, `Country`, `CPU Cores`, `CPU Name`, `CPU Threads`, `Display resolution`, `GPU`, `HWID`, `IP Address`, `Language`, `Lid`, `Local Date`, `Mops Stealer V3`, `RAM Size`, `System Installed`, `Time Save Log`, `Time Zone`, `User`, `Version`
+
+### `v_5408bd70d68f5151fc7be6c97c7eba89`
+
+- Format ID: `cs-russia34-stealer`
+- Observed filenames: `System.txt`
+- Panel brand: `russia34.com (Mops Stealer V2 bullet)`
+- Distribution channel: `russia34.com`
+- Attribution confidence: **medium**
+- Layout: `lumma-bullet-russia34`
+- Historical records represented: **1**
+- Representative sample: [open sample](samples/v_5408bd70d68f5151fc7be6c97c7eba89/System.txt)
+- Sample SHA-256: `5d85abc53458abe046930e02820568517eba41ec9649e78e6bd3944fa25dd26a`
+- Sample provenance: CyStack Threat Intelligence collection, scrubbed for public research
+
+Recognition anchors:
+
+- Stable markers: -
+- Field labels: `Anti Virus`, `Computer`, `Configuration`, `Country`, `CPU Cores`, `CPU Name`, `CPU Threads`, `Display resolution`, `GPU`, `HWID`, `IP Address`, `Language`, `Lid`, `Local Date`, `Mops Stealer V2`, `RAM Size`, `System Installed`, `Time Save Log`, `Time Zone`, `User`, `Version`
 
 ### `v_5ce175aa7a15d680f51a82dfb3aa855b`
 

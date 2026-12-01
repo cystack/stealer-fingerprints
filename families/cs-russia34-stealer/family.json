@@ -334,6 +334,48 @@
       }
     },
     {
+      "attribution_confidence": "medium",
+      "distribution_channel": "russia34.com",
+      "fields": [
+        "Anti Virus",
+        "Computer",
+        "Configuration",
+        "Country",
+        "CPU Cores",
+        "CPU Name",
+        "CPU Threads",
+        "Display resolution",
+        "GPU",
+        "HWID",
+        "IP Address",
+        "Language",
+        "Lid",
+        "Local Date",
+        "Mops Stealer V2",
+        "RAM Size",
+        "System Installed",
+        "Time Save Log",
+        "Time Zone",
+        "User",
+        "Version"
+      ],
+      "filenames": [
+        "System.txt"
+      ],
+      "format_id": "cs-russia34-stealer",
+      "id": "v_5408bd70d68f5151fc7be6c97c7eba89",
+      "layout_id": "lumma-bullet-russia34",
+      "markers": [],
+      "panel_brand": "russia34.com (Mops Stealer V2 bullet)",
+      "observations": 1,
+      "sample": {
+        "path": "samples/v_5408bd70d68f5151fc7be6c97c7eba89/System.txt",
+        "sha256": "5d85abc53458abe046930e02820568517eba41ec9649e78e6bd3944fa25dd26a",
+        "source": "cystack_collection",
+        "sanitized": true
+      }
+    },
+    {
       "attribution_confidence": "high",
       "distribution_channel": "russia34.com",
       "fields": [
