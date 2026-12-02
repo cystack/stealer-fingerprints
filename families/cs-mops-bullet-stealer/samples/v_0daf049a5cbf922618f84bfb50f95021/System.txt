@@ -1,0 +1,18 @@
+- Mops Stealer V3: 08.09.2026
+- Lid: 6441941018
+- Configuration: @logslead
+- System Installed: 2026-03-28
+- Local Date: 01.11.2026 17:19:37
+- Time Zone: UTC-3
+- Computer: <HOST>
+- User: <USER>
+- Language: pt-BR
+- Anti Virus: Windows Defender
+- HWID: <HWID>
+- RAM Size: 16 GB
+- CPU Threads: 4
+- CPU Cores: 4
+- Display resolution: 1440x900
+- IP Address: <IP>
+- Time Save Log: 2026-11-01 12:19:58
+- Country: BR

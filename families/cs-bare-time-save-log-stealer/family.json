@@ -1,0 +1,110 @@
+{
+  "aliases": [
+    "Bare dash-bullet Time Save Log panel"
+  ],
+  "attack_techniques": [
+    {
+      "id": "T1555",
+      "name": "Credentials from Password Stores"
+    },
+    {
+      "id": "T1555.003",
+      "name": "Credentials from Web Browsers"
+    },
+    {
+      "id": "T1539",
+      "name": "Steal Web Session Cookie"
+    },
+    {
+      "id": "T1005",
+      "name": "Data from Local System"
+    },
+    {
+      "id": "T1082",
+      "name": "System Information Discovery"
+    }
+  ],
+  "attribution_confidence": "unknown",
+  "classification": "cystack_named",
+  "description": "CSBareTimeSaveLogStealer is a CyStack-coined identifier for\nthe unmarked base form of a dash-bullet `System.txt` builder\nlineage observed in multi-builder Telegram reseller packs.\nThe body is a flat identity and hardware block in which every\nfield starts with a `-` prefix at column 0, with no section\nheaders and no operator build-marker line. The 15 fields are\n`- System Installed:` (ISO date), `- Local Date:` (European\ndot-date), `- Time Zone:`, `- Computer:`, `- User:`,\n`- Language:`, `- Anti Virus:` (space between the two words),\na short numeric `- HWID:`, `- RAM Size:` with a spaced unit,\na two-key `- CPU Threads:` / `- CPU Cores:` split with no CPU\nproduct-name field, an optional `- GPU:`, `- Display resolution:`, `- IP Address:`, `- Time Save Log:` (ISO save\ntimestamp) and `- Country:`. There is no operating-system\nfield, so the OS slot stays empty.\n\nOther variants of the same dash-bullet lineage prepend a\ndistinctive operator build-marker line — an `- OS Version:`\nidentity line, an `- Azure Build:` build stamp, a\n`- Redhive Stealer:` self-brand, or a `- Mops Stealer V<N>:`\nplus `- Lid:` reseller preamble — and are tracked under their\nown profiles. This bare form carries none of those marker\nlines; the reseller handle appears only in the victim-folder\npath and the bare shape is observed under more than one\nreseller.\n\nFamily attribution is provisional pending a published\nthreat-intel mapping. No surveyed curated vendor or community\ncatalogue documents a family emitting this bare dash-bullet\n`- Time Save Log:` plus two-key CPU-split vocabulary. The\ntwo-key CPU split (cores and threads only, no product name\nand no vendor line) is not the canonical Lumma four-key\nsplit, so a Lumma attribution is not supported; canonical\nRedline and Vidar vocabulary (`Operation System:` typo,\n`MachineID` UUID, `AV:`) is also absent.",
+  "detection_notes": "Requires six dash-bullet anchors line-anchored at column 0:\n`- Time Save Log:`, `- Anti Virus:`, `- HWID:`,\n`- Local Date:`, `- CPU Threads:`, `- CPU Cores:`. The\n`- Time Save Log:` label is the lineage anchor and no other\ncataloged format emits it. Bodies that also carry a\ndistinctive build-marker line — `- OS Version:`,\n`- Azure Build:`, `- Redhive Stealer`, `- Mops Stealer V`,\n`- Lid:`, `- Worker Tag:`, `- Configuration:` — or a\n`Version: Russia 34` self-watermark are a marked variant and\nare excluded so the bare form never overlaps a marked\nsibling.",
+  "id": "cs-bare-time-save-log-stealer",
+  "name": "CSBareTimeSaveLogStealer",
+  "related_families": [],
+  "sources": [],
+  "typical_targets": [
+    "Browser saved credentials and cookies",
+    "Crypto wallet extensions and desktop clients",
+    "System hardware and locale inventory"
+  ],
+  "localizations": {
+    "vi": {
+      "description": "CSBareTimeSaveLogStealer là một định danh do CyStack đặt ra cho dạng cơ bản không có dấu hiệu đánh dấu (unmarked base form) thuộc dòng builder dấu gạch ngang-bullet `System.txt` được quan sát trong các gói bán lại (reseller pack) đa builder trên Telegram.\nPhần nội dung là một khối thông tin định danh và phần cứng dạng phẳng, trong đó mỗi trường đều bắt đầu bằng tiền tố `-` tại cột 0, không có tiêu đề phần (section header) và không có dòng đánh dấu bản dựng (build-marker) của đối tượng vận hành. 15 trường bao gồm: `- System Installed:` (ngày theo chuẩn ISO), `- Local Date:` (ngày kiểu châu Âu dùng dấu chấm), `- Time Zone:`, `- Computer:`, `- User:`, `- Language:`, `- Anti Virus:` (có khoảng trắng giữa hai từ), một số `- HWID:` dạng số ngắn, `- RAM Size:` với đơn vị cách rời, một cấu trúc chia hai khóa `- CPU Threads:` / `- CPU Cores:` không có trường tên sản phẩm CPU, một `- GPU:` tùy chọn, `- Display resolution:`, `- IP Address:`, `- Time Save Log:` (mốc thời gian lưu theo chuẩn ISO) và `- Country:`. Không có trường hệ điều hành, nên ô dành cho OS luôn trống.\n\nCác biến thể khác thuộc cùng dòng dấu gạch ngang-bullet này có thêm một dòng đánh dấu bản dựng đặc trưng của đối tượng vận hành ở phần đầu — một dòng định danh `- OS Version:`, một dấu bản dựng `- Azure Build:`, một tự thương hiệu `- Redhive Stealer:`, hoặc một đoạn mở đầu dành cho bên bán lại gồm `- Mops Stealer V<N>:` cộng `- Lid:` — và được theo dõi dưới các hồ sơ riêng của chúng. Dạng cơ bản (bare form) này không mang bất kỳ dòng đánh dấu nào trong số đó; tên bên bán lại (reseller handle) chỉ xuất hiện trong đường dẫn thư mục nạn nhân, và cấu trúc dữ liệu dạng cơ bản này được quan sát ở nhiều hơn một bên bán lại.\n\nViệc quy kết họ mã độc vẫn chỉ mang tính tạm thời do chưa có bản đồ tình báo mối đe dọa (threat-intel mapping) nào được công bố. Không có danh mục nào của các hãng hoặc cộng đồng được khảo sát và chọn lọc mô tả một họ mã độc tạo dữ liệu đầu ra theo định dạng dấu gạch ngang-bullet dạng cơ bản này kết hợp với từ vựng `- Time Save Log:` và cấu trúc chia CPU hai khóa. Cấu trúc chia CPU hai khóa (chỉ gồm số nhân và số luồng, không có tên sản phẩm và không có dòng tên hãng) không phải là cấu trúc chia bốn khóa đặc trưng (canonical) của Lumma, nên quy kết cho Lumma không có cơ sở; từ vựng đặc trưng của Redline và Vidar (lỗi chính tả `Operation System:`, UUID `MachineID`, `AV:`) cũng không xuất hiện.",
+      "typical_targets": [
+        "Thông tin xác thực và cookie được trình duyệt lưu lại",
+        "Tiện ích mở rộng và ứng dụng desktop của ví tiền mã hóa",
+        "Thông tin phần cứng hệ thống và vùng miền (locale)"
+      ],
+      "detection_notes": "Yêu cầu sáu điểm neo (anchor) dạng dấu gạch ngang-bullet được neo tại cột 0: `- Time Save Log:`, `- Anti Virus:`, `- HWID:`, `- Local Date:`, `- CPU Threads:`, `- CPU Cores:`. Nhãn `- Time Save Log:` là điểm neo của cả dòng (lineage anchor) và không có định dạng nào khác trong danh mục tạo dữ liệu đầu ra với nhãn này. Các nội dung có kèm thêm một dòng đánh dấu bản dựng đặc trưng — `- OS Version:`, `- Azure Build:`, `- Redhive Stealer`, `- Mops Stealer V`, `- Lid:`, `- Worker Tag:`, `- Configuration:` — hoặc một dấu watermark tự thương hiệu `Version: Russia 34` được xem là biến thể có đánh dấu (marked variant) và bị loại trừ, nhằm đảm bảo dạng cơ bản (bare form) không bao giờ trùng lặp với các tệp/dấu vết liên quan có đánh dấu.",
+      "attack_techniques": [
+        {
+          "id": "T1555",
+          "name": "Thông tin xác thực từ kho mật khẩu"
+        },
+        {
+          "id": "T1555.003",
+          "name": "Thông tin xác thực từ trình duyệt web"
+        },
+        {
+          "id": "T1539",
+          "name": "Đánh cắp cookie phiên web"
+        },
+        {
+          "id": "T1005",
+          "name": "Dữ liệu từ hệ thống cục bộ"
+        },
+        {
+          "id": "T1082",
+          "name": "Dò tìm thông tin hệ thống"
+        }
+      ]
+    }
+  },
+  "variants": [
+    {
+      "attribution_confidence": "unknown",
+      "distribution_channel": null,
+      "fields": [
+        "Anti Virus",
+        "Computer",
+        "Country",
+        "CPU Cores",
+        "CPU Threads",
+        "Display resolution",
+        "HWID",
+        "IP Address",
+        "Language",
+        "Local Date",
+        "RAM Size",
+        "System Installed",
+        "Time Save Log",
+        "Time Zone",
+        "User"
+      ],
+      "filenames": [
+        "System.txt"
+      ],
+      "format_id": "cs-bare-time-save-log-stealer",
+      "id": "v_206dabffe65b050c0480ed67e982c438",
+      "markers": [],
+      "panel_brand": null,
+      "observations": 1,
+      "sample": {
+        "path": "samples/v_206dabffe65b050c0480ed67e982c438/System.txt",
+        "sha256": "d765bf2fd8867e2c043ee4362427684efafed90bf4847da38b5a879f3ff04271",
+        "source": "cystack_collection",
+        "sanitized": true
+      }
+    }
+  ]
+}

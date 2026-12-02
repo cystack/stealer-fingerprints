@@ -12,14 +12,14 @@ Các trang hồ sơ trình bày phần mô tả nghiên cứu, danh mục mục 
 
 ## Corpus at a glance
 
-- **222** research profiles
+- **225** research profiles
 - **42** known malware families
 - **3** observed self-labels without independent family attribution
-- **156** CyStack tracking names
+- **159** CyStack tracking names
 - **16** CyStack names mapped to a known parent family
 - **5** log aggregators
-- **273** observed log variants and **273** samples
-- **8,053,027** CyStack observations represented by the retained sample set
+- **276** observed log variants and **276** samples
+- **8,053,030** CyStack observations represented by the retained sample set
 
 The historical-record count is a cumulative lower bound attached to the retained samples, not a live telemetry counter.
 
@@ -97,7 +97,7 @@ The matcher runs locally with Python 3.11+ and has no third-party dependencies.
 | [Rivas Stealer](families/rivas-stealer/) | unknown | 1 | [1 retained](families/rivas-stealer/#observed-log-variants) |
 | [Snake Stealer](families/snake-stealer/) | unknown | 1 | [1 retained](families/snake-stealer/#observed-log-variants) |
 
-### CyStack tracking names (156)
+### CyStack tracking names (159)
 
 | Profile | Confidence | Variants | Sample status |
 |---|---|---:|---|
@@ -113,6 +113,7 @@ The matcher runs locally with Python 3.11+ and has no third-party dependencies.
 | [CSAzureBuildStealer](families/cs-azure-build-stealer/) | unknown | 1 | [1 retained](families/cs-azure-build-stealer/#observed-log-variants) |
 | [CSBabaCloudBuildBlockStealer](families/cs-baba-cloud-build-block-stealer/) | unknown | 1 | [1 retained](families/cs-baba-cloud-build-block-stealer/#observed-log-variants) |
 | [CSBabaCloudInfoStealer](families/cs-baba-cloud-info-stealer/) | unknown | 1 | [1 retained](families/cs-baba-cloud-info-stealer/#observed-log-variants) |
+| [CSBareTimeSaveLogStealer](families/cs-bare-time-save-log-stealer/) | unknown | 1 | [1 retained](families/cs-bare-time-save-log-stealer/#observed-log-variants) |
 | [CSBareUsernameAVStealer](families/cs-bare-username-av-stealer/) | unknown | 0 | Metadata only |
 | [CSBareVersionStealer](families/cs-bare-version-stealer/) | unknown | 1 | [1 retained](families/cs-bare-version-stealer/#observed-log-variants) |
 | [CSBase64CpuStealer](families/cs-base64-cpu-stealer/) | unknown | 0 | Metadata only |
@@ -205,6 +206,7 @@ The matcher runs locally with Python 3.11+ and has no third-party dependencies.
 | [CSMatchesFilterStealer](families/cs-matches-filter-stealer/) | unknown | 1 | [1 retained](families/cs-matches-filter-stealer/#observed-log-variants) |
 | [CSMinimalGeoStealer](families/cs-minimal-geo-stealer/) | unknown | 0 | Metadata only |
 | [CSMinutesFromGmtStealer](families/cs-minutes-from-gmt-stealer/) | unknown | 1 | [1 retained](families/cs-minutes-from-gmt-stealer/#observed-log-variants) |
+| [CSMopsBulletStealer](families/cs-mops-bullet-stealer/) | unknown | 1 | [1 retained](families/cs-mops-bullet-stealer/#observed-log-variants) |
 | [CSMrdUidStealer](families/cs-mrd-uid-stealer/) | unknown | 2 | [2 retained](families/cs-mrd-uid-stealer/#observed-log-variants) |
 | [CSMSKDateStealer](families/csmsk-date-stealer/) | unknown | 0 | Metadata only |
 | [CSMultiAppCredBundleStealer](families/cs-multi-app-cred-bundle-stealer/) | unknown | 0 | Metadata only |
@@ -219,6 +221,7 @@ The matcher runs locally with Python 3.11+ and has no third-party dependencies.
 | [CSPlateformExploitationStealer](families/cs-plateform-exploitation-stealer/) | unknown | 0 | Metadata only |
 | [CSPlutusStealer](families/cs-plutus-stealer/) | unknown | 0 | Metadata only |
 | [CSProcessElevationStealer](families/cs-process-elevation-stealer/) | medium | 1 | [1 retained](families/cs-process-elevation-stealer/#observed-log-variants) |
+| [CSProcessorHardwareStealer](families/cs-processor-hardware-stealer/) | unknown | 1 | [1 retained](families/cs-processor-hardware-stealer/#observed-log-variants) |
 | [CSPyHostTimeStealer](families/cs-py-host-time-stealer/) | unknown | 0 | Metadata only |
 | [CSRedCloudStealer](families/cs-red-cloud-stealer/) | unknown | 1 | [1 retained](families/cs-red-cloud-stealer/#observed-log-variants) |
 | [CSRFDStealer](families/csrfd-stealer/) | unknown | 0 | Metadata only |

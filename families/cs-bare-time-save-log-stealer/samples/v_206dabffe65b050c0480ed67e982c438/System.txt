@@ -1,0 +1,15 @@
+- System Installed: 2026-09-02
+- Local Date: 24.10.2026 00:39:27
+- Time Zone: UTC-3
+- Computer: <HOST>
+- User: <USER>
+- Language: es-AR
+- Anti Virus: Windows Defender
+- HWID: <HWID>
+- RAM Size: 16 GB
+- CPU Threads: 12
+- CPU Cores: 6
+- Display resolution: 1920x1080
+- IP Address: <IP>
+- Time Save Log: 2026-10-23 20:39:32
+- Country: AR

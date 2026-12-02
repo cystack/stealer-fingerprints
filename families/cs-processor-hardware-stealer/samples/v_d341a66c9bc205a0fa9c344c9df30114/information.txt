@@ -1,0 +1,47 @@
+User Name: <USER>
+Display Resolution: 1366x768
+Local Time: 31.10.2026 22:01:27
+Antivirus: Windows Defender
+
+[Hardware]
+Processor: 12th Gen Intel(R) Core(TM) i3-1215U
+Cores: 8
+Threads: 8
+RAM: 7896 MB
+VideoCard: Intel(R) UHD Graphics
+
+[Software]
+Microsoft OneDrive
+Microsoft OneNote - en-us
+Multi-Screen Connect
+WinRAR 7.13 (64-bit)
+Microsoft GameInput
+Canon G2010 series MP Drivers
+Intel(R) ME WMI Provider
+Intel(R) Management Engine Components
+Microsoft Windows Application Compatibility Fix Database
+Intel(R) Management Engine Components
+MySQL Workbench 8.0 CE
+Python 3.12.4 Core Interpreter (64-bit)
+MySQL Server 8.0
+Python 3.12.4 Standard Library (64-bit)
+Java 8 Update 401 (64-bit)
+Python 3.12.4 Tcl/Tk Support (64-bit)
+MySQL Shell
+Python 3.12.4 Executables (64-bit)
+Python 3.12.4 Development Libraries (64-bit)
+Intel(R) Serial IO
+Xbox Service
+Intel(R) Icls
+Office 16 Click-to-Run Extensibility Component
+Intel(R) Serial IO
+Epic Games Launcher
+Python 3.12.4 Test Suite (64-bit)
+Adobe Acrobat (64-bit)
+Python 3.12.4 Documentation (64-bit)
+Microsoft Update Health Tools
+Intel(R) Chipset Device Software
+Intel(R) Management Engine Driver
+Dynamic Application Loader Host Interface Service
+Python 3.12.4 Add to Path (64-bit)
+Python 3.12.4 pip Bootstrap (64-bit)

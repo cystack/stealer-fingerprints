@@ -1,0 +1,116 @@
+{
+  "aliases": [
+    "Mops Stealer dash-bullet panel",
+    "ROYCLOUD SYSTEM INTEGRITY COMPROMISED banner"
+  ],
+  "attack_techniques": [
+    {
+      "id": "T1555",
+      "name": "Credentials from Password Stores"
+    },
+    {
+      "id": "T1555.003",
+      "name": "Credentials from Web Browsers"
+    },
+    {
+      "id": "T1539",
+      "name": "Steal Web Session Cookie"
+    },
+    {
+      "id": "T1005",
+      "name": "Data from Local System"
+    },
+    {
+      "id": "T1082",
+      "name": "System Information Discovery"
+    }
+  ],
+  "attribution_confidence": "unknown",
+  "classification": "cystack_named",
+  "description": "CSMopsBulletStealer is a CyStack-coined identifier for a\n`System.txt` panel observed inside multi-builder Telegram\nreseller packs, rendered beneath a homoglyph and zero-width\nobfuscated `ROYCLOUD` \"SYSTEM INTEGRITY COMPROMISED\" legal\nnotice banner. The body is a flat dash-bullet identity and\nhardware block in which every field starts with a `-` prefix\nat column 0, led by a three-line reseller preamble: a\n`- Mops Stealer V<N>:` panel-build self-label (V2 and V3\nobserved), a `- Lid:` numeric license id, and a\n`- Configuration: @<handle>` operator footer.\n\nThe identity block carries `- System Installed:`,\n`- Local Date:`, `- Time Zone:`, `- Computer:`, `- User:`,\n`- Language:`, `- Anti Virus:` (space between the two words),\na short numeric `- HWID:`, `- RAM Size:` with a spaced GB\nunit, a two-key `- CPU Threads:` / `- CPU Cores:` split with\nno CPU product-name field, `- GPU:`, `- Display resolution:`,\n`- IP Address:`, `- Time Save Log:` (ISO-ish save timestamp)\nand `- Country:`. There is no operating-system field in this\nshape, so the OS slot stays empty.\n\nFamily attribution is provisional pending a published\nthreat-intel mapping. No surveyed curated vendor or community\ncatalogue documents a builder emitting this dash-bullet\n`- Mops Stealer V<N>:` plus `- Lid:` plus `- Time Save Log:`\nvocabulary. The only `MopsStealer` in curated reporting is an\nunrelated campaign family distributed through trojanized\nAI-coding tools and a renamed Notepad++ updater component — a\ndifferent delivery chain and body shape with no established\nlineage to this reseller log panel, so that report is not\ntreated as attribution evidence. The two-key CPU split (cores\nand threads only, no product name) is not the canonical Lumma\nfour-key split, so a Lumma attribution is not supported by\nthe body either; canonical Redline and Vidar vocabulary\n(`Operation System:` typo, `MachineID` UUID, `AV:`) is also\nabsent.",
+  "detection_notes": "Requires three dash-bullet anchors line-anchored at column 0:\n`- Mops Stealer V` (the prefix of the V2 / V3 build label),\n`- Lid:`, and `- HWID:`. The `- Mops Stealer V` plus `- Lid:`\npair is the reseller preamble unique to this panel; pairing\nit with `- HWID:` keeps a stray mention of the labels from\nfalse-claiming. Bodies carrying a `Version: Russia 34`\nself-id or a `russia34.com` / `russia34.eth` channel literal\nare the russia34.com reseller re-up of a Mops bullet body and\nare excluded so the two formats never double-claim. The\nobfuscated ROYCLOUD banner glyphs vary per sample and are not\nused as an anchor.",
+  "id": "cs-mops-bullet-stealer",
+  "name": "CSMopsBulletStealer",
+  "related_families": [],
+  "sources": [],
+  "typical_targets": [
+    "Browser saved credentials and cookies",
+    "Crypto wallet extensions and desktop clients",
+    "System hardware and locale inventory"
+  ],
+  "localizations": {
+    "vi": {
+      "description": "CSMopsBulletStealer là định danh do CyStack đặt cho một bảng điều khiển `System.txt` được quan sát bên trong các bộ bán lại (reseller pack) đa builder trên Telegram, hiển thị bên dưới một biểu ngữ thông báo pháp lý \"SYSTEM INTEGRITY COMPROMISED\" bị làm rối bằng homoglyph và ký tự có độ rộng bằng không `ROYCLOUD`. Phần nội dung là một khối định danh và phần cứng dạng gạch đầu dòng (dash-bullet) phẳng, trong đó mọi trường đều bắt đầu bằng tiền tố `-` tại cột 0, dẫn đầu bởi một đoạn mở đầu ba dòng của bên bán lại: một tự-nhãn phiên bản panel `- Mops Stealer V<N>:` (đã quan sát thấy V2 và V3), một mã số giấy phép dạng số `- Lid:`, và một dòng chân trang đối tượng vận hành `- Configuration: @<handle>`.\n\nKhối định danh mang `- System Installed:`, `- Local Date:`, `- Time Zone:`, `- Computer:`, `- User:`, `- Language:`, `- Anti Virus:` (có khoảng trắng giữa hai từ), một `- HWID:` dạng số ngắn, `- RAM Size:` với đơn vị GB có khoảng trắng, một cấu trúc hai khóa `- CPU Threads:` / `- CPU Cores:` không có trường tên sản phẩm CPU, `- GPU:`, `- Display resolution:`, `- IP Address:`, `- Time Save Log:` (dấu thời gian lưu dạng gần giống ISO) và `- Country:`. Cấu trúc dữ liệu này không có trường hệ điều hành, nên ô hệ điều hành luôn trống.\n\nViệc quy kết họ mã độc vẫn mang tính tạm thời, chờ một bản ánh xạ threat-intel được công bố. Không có danh mục nào của nhà cung cấp hay cộng đồng được khảo sát trong số các nguồn đã tuyển chọn ghi nhận một builder tạo dữ liệu đầu ra theo từ vựng gạch đầu dòng gồm `- Mops Stealer V<N>:`, `- Lid:` và `- Time Save Log:` này. `MopsStealer` duy nhất trong các báo cáo đã tuyển chọn là một họ mã độc chiến dịch không liên quan, được phân phối qua các công cụ lập trình AI bị cấy trojan và một thành phần cập nhật Notepad++ bị đổi tên — một chuỗi phân phối và cấu trúc dữ liệu nội dung khác, không có dòng dõi đã được xác lập với bảng log của bên bán lại này, do đó báo cáo đó không được coi là chứng cứ quy kết. Cấu trúc CPU hai khóa (chỉ gồm số lõi và số luồng, không có tên sản phẩm) không phải là cấu trúc bốn khóa đặc trưng (canonical) của Lumma, nên phần nội dung cũng không hỗ trợ việc quy kết cho Lumma; từ vựng đặc trưng của Redline và Vidar (lỗi chính tả `Operation System:`, UUID `MachineID`, `AV:`) cũng không xuất hiện.",
+      "typical_targets": [
+        "Thông tin xác thực và cookie đã lưu trong trình duyệt",
+        "Tiện ích mở rộng và ứng dụng desktop của ví tiền mã hóa",
+        "Thông tin phần cứng hệ thống và vùng miền (locale)"
+      ],
+      "detection_notes": "Yêu cầu ba điểm neo gạch đầu dòng được cố định tại cột 0: `- Mops Stealer V` (tiền tố của nhãn phiên bản build V2 / V3), `- Lid:` và `- HWID:`. Cặp `- Mops Stealer V` cùng `- Lid:` là đoạn mở đầu của bên bán lại, chỉ xuất hiện riêng ở panel này; kết hợp nó với `- HWID:` giúp tránh việc một lần nhắc đến các nhãn này một cách ngẫu nhiên dẫn tới nhận diện sai (false-claiming). Các nội dung mang tự-nhãn `Version: Russia 34` hoặc chuỗi ký tự kênh `russia34.com` / `russia34.eth` là bản phát lại (re-up) của bên bán lại russia34.com cho nội dung dạng bullet của Mops, và bị loại trừ để hai định dạng này không bao giờ cùng được nhận diện trùng lặp. Các ký tự biểu ngữ ROYCLOUD bị làm rối thay đổi theo từng mẫu và không được dùng làm điểm neo.",
+      "attack_techniques": [
+        {
+          "id": "T1555",
+          "name": "Thông tin xác thực từ kho mật khẩu"
+        },
+        {
+          "id": "T1555.003",
+          "name": "Thông tin xác thực từ trình duyệt web"
+        },
+        {
+          "id": "T1539",
+          "name": "Đánh cắp cookie phiên web"
+        },
+        {
+          "id": "T1005",
+          "name": "Dữ liệu từ hệ thống cục bộ"
+        },
+        {
+          "id": "T1082",
+          "name": "Dò tìm thông tin hệ thống"
+        }
+      ]
+    }
+  },
+  "variants": [
+    {
+      "attribution_confidence": "unknown",
+      "distribution_channel": null,
+      "fields": [
+        "Anti Virus",
+        "Computer",
+        "Configuration",
+        "Country",
+        "CPU Cores",
+        "CPU Threads",
+        "Display resolution",
+        "HWID",
+        "IP Address",
+        "Language",
+        "Lid",
+        "Local Date",
+        "Mops Stealer V3",
+        "RAM Size",
+        "System Installed",
+        "Time Save Log",
+        "Time Zone",
+        "User"
+      ],
+      "filenames": [
+        "System.txt"
+      ],
+      "format_id": "cs-mops-bullet-stealer",
+      "id": "v_0daf049a5cbf922618f84bfb50f95021",
+      "markers": [
+        "Mops Stealer"
+      ],
+      "panel_brand": "Mops Stealer",
+      "observations": 1,
+      "sample": {
+        "path": "samples/v_0daf049a5cbf922618f84bfb50f95021/System.txt",
+        "sha256": "00b21a5c361283fce58605504f3da7da29011fe567b60b798d118645911abaf1",
+        "source": "cystack_collection",
+        "sanitized": true
+      }
+    }
+  ]
+}

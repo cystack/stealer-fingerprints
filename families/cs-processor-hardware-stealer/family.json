@@ -1,0 +1,115 @@
+{
+  "aliases": [
+    "Minimal Processor/Hardware information panel"
+  ],
+  "attack_techniques": [
+    {
+      "id": "T1555",
+      "name": "Credentials from Password Stores"
+    },
+    {
+      "id": "T1555.003",
+      "name": "Credentials from Web Browsers"
+    },
+    {
+      "id": "T1539",
+      "name": "Steal Web Session Cookie"
+    },
+    {
+      "id": "T1005",
+      "name": "Data from Local System"
+    },
+    {
+      "id": "T1082",
+      "name": "System Information Discovery"
+    },
+    {
+      "id": "T1518",
+      "name": "Software Discovery"
+    }
+  ],
+  "attribution_confidence": "unknown",
+  "classification": "cystack_named",
+  "description": "CSProcessorHardwareStealer is a CyStack-coined identifier for\nan ultra-minimal `information.txt` device dossier observed in\nmulti-builder Telegram reseller packs. The body is a flat\nfour-field `Key: Value` header followed by two tight-bracket\nsections. The header carries `User Name:`, `Display Resolution:`, `Local Time:` (a European dot-date\n`DD.MM.YYYY HH:MM:SS`) and `Antivirus:`. A `[Hardware]`\nsection then lists `Processor:` (the CPU product-name string),\n`Cores:`, `Threads:` and `RAM:`, and a `[Software]` section\nlists installed application names one per line with no\nindentation.\n\nThe dossier carries no network block (no public or local IP,\nno country or city), no machine-identity preamble (no machine\nidentifier, globally-unique identifier, or hardware id), no\ninstall-path or file-hash pair, and no operating-system line,\nso the network, identity and operating-system slots stay\nempty. The reseller handle appears only in the victim-folder\npath, not in the body, and the same minimal shape is observed\nunder more than one reseller.\n\nFamily attribution is provisional pending a published\nthreat-intel mapping. No surveyed curated vendor or community\ncatalogue documents a family emitting this minimal header\nover a `Processor:`-bearing `[Hardware]` / `[Software]`\nbracket-section pair, and the layout carries no banner,\nself-label or channel string to anchor an attribution on. The\nclosest cataloged sibling layouts emit a `[Hardware]` section\nwith only core, thread and memory counts and no CPU\nproduct-name line, and additionally require either an\noperating-system line or an install-path and file-hash pair\nthis body omits, so they are tracked under their own\nprofiles.",
+  "detection_notes": "Requires ten line-anchored markers at column 0: `User Name:`,\n`Display Resolution:`, `Local Time:`, `Antivirus:`,\n`[Hardware]`, `[Software]`, `Processor:`, `Cores:`,\n`Threads:` and `RAM:`. The `Processor:` line inside the\n`[Hardware]` section is the positive discriminator against the\nsibling bracket-section panels, whose hardware sections carry\nonly core, thread and memory counts. Bodies that also carry an\noperating-system line, or an install-path plus file-hash pair\nwith a machine-identity preamble, are a sibling layout and are\nexcluded so this minimal form never overlaps them.",
+  "id": "cs-processor-hardware-stealer",
+  "name": "CSProcessorHardwareStealer",
+  "related_families": [],
+  "sources": [],
+  "typical_targets": [
+    "Browser saved credentials and cookies",
+    "Crypto wallet extensions and desktop clients",
+    "System hardware and installed-software inventory"
+  ],
+  "localizations": {
+    "vi": {
+      "description": "CSProcessorHardwareStealer là một định danh do CyStack đặt tên cho một hồ sơ thiết bị `information.txt` tối giản được quan sát trong các bộ công cụ reseller đa trình tạo (multi-builder) trên Telegram. Phần nội dung là một tiêu đề `Key: Value` gồm bốn trường dạng dẹt (flat), theo sau là hai mục có dấu ngoặc sát nhau. Tiêu đề mang theo `User Name:`, `Display Resolution:`, `Local Time:` (một định dạng ngày kiểu châu Âu dùng dấu chấm `DD.MM.YYYY HH:MM:SS`) và `Antivirus:`. Tiếp đó, mục `[Hardware]` liệt kê `Processor:` (chuỗi tên sản phẩm CPU), `Cores:`, `Threads:` và `RAM:`, còn mục `[Software]` liệt kê tên các ứng dụng đã cài đặt, mỗi tên một dòng, không có thụt đầu dòng.\n\nHồ sơ này không mang theo khối thông tin mạng (không có IP công khai hay IP nội bộ, không có quốc gia hay thành phố), không có phần mở đầu định danh máy (không có mã định danh máy, mã định danh duy nhất toàn cục, hay mã định danh phần cứng), không có đường dẫn cài đặt hoặc cặp mã băm tệp, và không có dòng hệ điều hành, do đó các vị trí dành cho thông tin mạng, định danh và hệ điều hành đều để trống. Tên định danh reseller chỉ xuất hiện trong đường dẫn thư mục nạn nhân, không nằm trong phần nội dung, và cùng một cấu trúc dữ liệu tối giản này được quan sát ở nhiều reseller khác nhau.\n\nViệc quy kết họ mã độc chỉ mang tính tạm thời, chờ có bản đồ tình báo mối đe dọa đã được công bố. Không có danh mục nhà cung cấp hay cộng đồng được khảo sát nào ghi nhận một họ mã độc tạo dữ liệu đầu ra với tiêu đề tối giản này cùng cặp mục ngoặc `[Hardware]` / `[Software]` mang `Processor:`, và cấu trúc dữ liệu này không có banner, nhãn tự xưng hay chuỗi kênh nào để làm căn cứ quy kết. Các cấu trúc dữ liệu liên quan gần nhất đã được phân loại tạo dữ liệu đầu ra cho một mục `[Hardware]` chỉ chứa số lượng core, thread và dung lượng bộ nhớ, không có dòng tên sản phẩm CPU, và còn yêu cầu thêm hoặc dòng hệ điều hành hoặc cặp đường dẫn cài đặt và mã băm tệp mà phần nội dung này không có, nên chúng được theo dõi dưới các hồ sơ riêng của mình.",
+      "typical_targets": [
+        "Thông tin xác thực và cookie được lưu trong trình duyệt",
+        "Tiện ích mở rộng và ứng dụng desktop ví crypto",
+        "Thông tin phần cứng hệ thống và danh sách phần mềm đã cài đặt"
+      ],
+      "detection_notes": "Yêu cầu mười dấu hiệu neo theo dòng tại cột 0: `User Name:`, `Display Resolution:`, `Local Time:`, `Antivirus:`, `[Hardware]`, `[Software]`, `Processor:`, `Cores:`, `Threads:` và `RAM:`. Dòng `Processor:` trong mục `[Hardware]` là yếu tố phân biệt tích cực so với các bảng có mục ngoặc liên quan, vì các mục phần cứng của chúng chỉ chứa số lượng core, thread và dung lượng bộ nhớ. Các phần nội dung có thêm dòng hệ điều hành, hoặc có cặp đường dẫn cài đặt kèm mã băm tệp cùng phần mở đầu định danh máy, là cấu trúc dữ liệu liên quan khác và bị loại trừ để dạng tối giản này không bao giờ trùng lặp với chúng.",
+      "attack_techniques": [
+        {
+          "id": "T1555",
+          "name": "Thông tin xác thực từ kho mật khẩu"
+        },
+        {
+          "id": "T1555.003",
+          "name": "Thông tin xác thực từ trình duyệt web"
+        },
+        {
+          "id": "T1539",
+          "name": "Đánh cắp cookie phiên web"
+        },
+        {
+          "id": "T1005",
+          "name": "Dữ liệu từ hệ thống cục bộ"
+        },
+        {
+          "id": "T1082",
+          "name": "Dò tìm thông tin hệ thống"
+        },
+        {
+          "id": "T1518",
+          "name": "Dò tìm phần mềm"
+        }
+      ]
+    }
+  },
+  "variants": [
+    {
+      "attribution_confidence": "unknown",
+      "distribution_channel": null,
+      "fields": [
+        "Antivirus",
+        "Cores",
+        "Display Resolution",
+        "Local Time",
+        "Processor",
+        "RAM",
+        "Threads",
+        "User Name",
+        "VideoCard"
+      ],
+      "filenames": [
+        "information.txt"
+      ],
+      "format_id": "cs-processor-hardware-stealer",
+      "id": "v_d341a66c9bc205a0fa9c344c9df30114",
+      "markers": [
+        "[Hardware]",
+        "[Software]"
+      ],
+      "panel_brand": null,
+      "observations": 1,
+      "sample": {
+        "path": "samples/v_d341a66c9bc205a0fa9c344c9df30114/information.txt",
+        "sha256": "78ef216a368d8d5b57f96cd6c07e2b836270309a6dc39d0c993bd4dc04e533e6",
+        "source": "cystack_collection",
+        "sanitized": true
+      }
+    }
+  ]
+}
