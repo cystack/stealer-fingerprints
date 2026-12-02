@@ -18,8 +18,8 @@ Các trang hồ sơ trình bày phần mô tả nghiên cứu, danh mục mục 
 - **155** CyStack tracking names
 - **16** CyStack names mapped to a known parent family
 - **5** log aggregators
-- **271** observed log variants and **271** samples
-- **8,053,025** CyStack observations represented by the retained sample set
+- **272** observed log variants and **272** samples
+- **8,053,026** CyStack observations represented by the retained sample set
 
 The historical-record count is a cumulative lower bound attached to the retained samples, not a live telemetry counter.
 
@@ -286,7 +286,7 @@ The matcher runs locally with Python 3.11+ and has no third-party dependencies.
 | [CSArtHouseCloudStealer](families/cs-art-house-cloud-stealer/) | unknown | 8 | [8 retained](families/cs-art-house-cloud-stealer/#observed-log-variants) |
 | [CSCashFlowStealer](families/cs-cash-flow-stealer/) | unknown | 0 | Metadata only |
 | [CSPixelCloudStealer](families/cs-pixel-cloud-stealer/) | unknown | 1 | [1 retained](families/cs-pixel-cloud-stealer/#observed-log-variants) |
-| [CSRussia34Stealer](families/cs-russia34-stealer/) | unknown | 24 | [24 retained](families/cs-russia34-stealer/#observed-log-variants) |
+| [CSRussia34Stealer](families/cs-russia34-stealer/) | unknown | 25 | [25 retained](families/cs-russia34-stealer/#observed-log-variants) |
 
 ## Naming and evidence
 

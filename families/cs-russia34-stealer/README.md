@@ -23,8 +23,8 @@ Bảng điều khiển tạo dữ liệu đầu ra là một banner ASCII-art `R
 - Classification / Phân loại: **Log aggregator / Nguồn tổng hợp log**
 - Attribution confidence: **unknown**
 - Aliases: `russia34`, `Private Russia 34`
-- Variants observed: **24**
-- CyStack observations represented: **24**
+- Variants observed: **25**
+- CyStack observations represented: **25**
 
 ## What it targets / Mục tiêu thường gặp
 
@@ -124,6 +124,24 @@ Recognition anchors:
 
 - Stable markers: -
 - Field labels: `Anti Virus`, `Computer`, `Configuration`, `Country`, `CPU Cores`, `CPU Name`, `CPU Threads`, `Display resolution`, `GPU`, `HWID`, `IP Address`, `Language`, `Lid`, `Local Date`, `Mops Stealer V3`, `RAM Size`, `System Installed`, `Time Save Log`, `Time Zone`, `User`, `Version`
+
+### `v_35d4657fe51a8aff4b61c96d8e562f0b`
+
+- Format ID: `cs-russia34-stealer`
+- Observed filenames: `system_info.txt`
+- Panel brand: `russia34.eth (sectioned SYSTEM INFORMATION)`
+- Distribution channel: `russia34.com`
+- Attribution confidence: **unknown**
+- Layout: `sectioned-system-info`
+- Historical records represented: **1**
+- Representative sample: [open sample](samples/v_35d4657fe51a8aff4b61c96d8e562f0b/system_info.txt)
+- Sample SHA-256: `9108f85cd5a0dfad491450afd61b220840720085c169bafd227ef5bb1a19d4d4`
+- Sample provenance: CyStack Threat Intelligence collection, scrubbed for public research
+
+Recognition anchors:
+
+- Stable markers: `========== SYSTEM INFORMATION ==========`, `[CPU]`, `[Graphics]`, `[Memory]`, `[Operating System]`, `[Storage]`, `[User]`
+- Field labels: `api`, `Architecture`, `Available RAM`, `browsers`, `Capacity`, `Computer Name`, `Disk 1`, `GPU 1`, `HWID`, `Interface`, `IP`, `Logical Processors`, `Model`, `Name`, `Physical Cores`, `pipe`, `proc`, `Processor`, `screen`, `Total RAM`, `Used RAM`, `Username`, `Version`, `Video Memory`, `Windows`
 
 ### `v_3f43251d3c6cfeabf85b4bef293e1fb5`
 

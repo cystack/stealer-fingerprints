@@ -1,0 +1,51 @@
+308P.                 W         R68b   R3 
+6  .6 3   0 P36R P36R M .P80     Wwd  bb8 
+6wwK' 8b d6 `VR. `VR. 0 3  8       0 bdN6 
+6  YR `T8b8 Y38P Y00b 8 `Y88    Y83b    0
+=========================================
+==========https://russia34.eth===========
+========https://russia34.eth.limo========
+====https://linktr.ee/RussiaCloudLink====
+=========================================
+
+========== SYSTEM INFORMATION ==========
+
+[Operating System]
+Windows: Windows 10 build 19045
+Architecture: x64
+HWID: <HWID>
+
+[User]
+Username: <USER>
+Computer Name: <HOST>
+IP: <IP>
+
+[CPU]
+Processor: Intel(R) Pentium(R) CPU G4560T @ 2.90GHz
+Physical Cores: 2
+Logical Processors: 4
+
+[Memory]
+Total RAM: 7.88 GB
+Available RAM: 1.33 GB
+Used RAM: 6.54 GB
+
+[Graphics]
+GPU 1:
+  Name: Intel(R) HD Graphics 610
+Version: Russia 34
+  Video Memory: 
+
+[Storage]
+Disk 1:
+  Model: WDC WD10EZEX-60WN4A0
+  Interface: IDE
+  Capacity: 931.51 GB
+
+=========================================
+
+api: 
+browsers: true
+proc: false
+pipe: false
+screen:
