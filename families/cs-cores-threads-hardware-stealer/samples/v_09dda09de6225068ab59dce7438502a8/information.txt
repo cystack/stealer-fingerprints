@@ -1,0 +1,30 @@
+User Name: <USER>
+Display Resolution: 1366x768
+Local Time: 31.10.2026 21:42:01
+Antivirus: Windows Defender
+
+[Hardware]
+Cores: 4
+Threads: 4
+RAM: 12197 MB
+VideoCard: Intel(R) HD Graphics 5500
+
+[Software]
+Google Input Tools
+Google Input Marathi
+Microsoft Office Professional Plus 2013
+Smart Connect
+Dell Touchpad
+VLC media player
+Maxx Audio Installer (x64)
+Microsoft Update Health Tools
+Microsoft Office Professional Plus 2013
+Microsoft Access MUI (English) 2013
+Microsoft Excel MUI (English) 2013
+Microsoft PowerPoint MUI (English) 2013
+Microsoft Publisher MUI (English) 2013
+Microsoft Outlook MUI (English) 2013
+Microsoft Word MUI (English) 2013
+Microsoft Office Proofing (English) 2013
+Microsoft InfoPath MUI (English) 2013
+Microsoft Office Shared MUI (English) 2013
