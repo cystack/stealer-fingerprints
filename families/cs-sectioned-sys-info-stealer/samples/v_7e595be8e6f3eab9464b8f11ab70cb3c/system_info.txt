@@ -1,0 +1,30 @@
+========== SYSTEM INFORMATION ==========
+[Operating System]
+Windows: Windows 11 build 26200
+Architecture: x64
+HWID: <HWID>
+[User]
+Username: <USER>
+IP: <IP>
+[CPU]
+Processor: Intel(R) Core(TM) Ultra 5 125U
+Physical Cores: 12
+Logical Processors: 14
+[Memory]
+Total RAM: 15.48 GB
+Available RAM: 5.92 GB
+Used RAM: 9.56 GB
+[Graphics]
+GPU 1:
+Name: Intel(R) Graphics
+Video Memory: 
+[Storage]
+Disk 1:
+Model: MTFDKBA512QGN-1BN1AABHA
+Interface: SCSI
+Capacity: 476.94 GB
+api: 
+browsers: true
+proc: false
+pipe: true
+screen:

@@ -12,14 +12,14 @@ Các trang hồ sơ trình bày phần mô tả nghiên cứu, danh mục mục 
 
 ## Corpus at a glance
 
-- **221** research profiles
+- **222** research profiles
 - **42** known malware families
 - **3** observed self-labels without independent family attribution
-- **155** CyStack tracking names
+- **156** CyStack tracking names
 - **16** CyStack names mapped to a known parent family
 - **5** log aggregators
-- **272** observed log variants and **272** samples
-- **8,053,026** CyStack observations represented by the retained sample set
+- **273** observed log variants and **273** samples
+- **8,053,027** CyStack observations represented by the retained sample set
 
 The historical-record count is a cumulative lower bound attached to the retained samples, not a live telemetry counter.
 
@@ -97,7 +97,7 @@ The matcher runs locally with Python 3.11+ and has no third-party dependencies.
 | [Rivas Stealer](families/rivas-stealer/) | unknown | 1 | [1 retained](families/rivas-stealer/#observed-log-variants) |
 | [Snake Stealer](families/snake-stealer/) | unknown | 1 | [1 retained](families/snake-stealer/#observed-log-variants) |
 
-### CyStack tracking names (155)
+### CyStack tracking names (156)
 
 | Profile | Confidence | Variants | Sample status |
 |---|---|---:|---|
@@ -223,6 +223,7 @@ The matcher runs locally with Python 3.11+ and has no third-party dependencies.
 | [CSRedCloudStealer](families/cs-red-cloud-stealer/) | unknown | 1 | [1 retained](families/cs-red-cloud-stealer/#observed-log-variants) |
 | [CSRFDStealer](families/csrfd-stealer/) | unknown | 0 | Metadata only |
 | [CSRoyCloudInfoStealer](families/cs-roy-cloud-info-stealer/) | unknown | 1 | [1 retained](families/cs-roy-cloud-info-stealer/#observed-log-variants) |
+| [CSSectionedSysInfoStealer](families/cs-sectioned-sys-info-stealer/) | unknown | 1 | [1 retained](families/cs-sectioned-sys-info-stealer/#observed-log-variants) |
 | [CSSigInfoStealer](families/cs-sig-info-stealer/) | low | 3 | [3 retained](families/cs-sig-info-stealer/#observed-log-variants) |
 | [CSSlurmCloudStealer](families/cs-slurm-cloud-stealer/) | unknown | 0 | Metadata only |
 | [CSSnatchCloudSigInfoStealer](families/cs-snatch-cloud-sig-info-stealer/) | low | 1 | [1 retained](families/cs-snatch-cloud-sig-info-stealer/#observed-log-variants) |
