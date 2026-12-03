@@ -932,6 +932,50 @@
       }
     },
     {
+      "attribution_confidence": "high",
+      "distribution_channel": "russia34.com",
+      "fields": [
+        "Anti Virus",
+        "Computer",
+        "Configuration",
+        "Country",
+        "CPU Cores",
+        "CPU Name",
+        "CPU Threads",
+        "Display resolution",
+        "GPU",
+        "HWID",
+        "IP Address",
+        "Language",
+        "Lid",
+        "Local Date",
+        "New subscribers here",
+        "Open Site",
+        "RAM Size",
+        "Stealer",
+        "System Installed",
+        "Time Save Log",
+        "Time Zone",
+        "User",
+        "Version"
+      ],
+      "filenames": [
+        "System.txt"
+      ],
+      "format_id": "cs-russia34-stealer",
+      "id": "v_e6c765409fc9ca2a2e577cbf0d1c19fc",
+      "layout_id": "lumma-bullet-russia34",
+      "markers": [],
+      "panel_brand": "russia34.eth (Lumma 'Russia 34' bullet)",
+      "observations": 1,
+      "sample": {
+        "path": "samples/v_e6c765409fc9ca2a2e577cbf0d1c19fc/System.txt",
+        "sha256": "23cc8d4f040d974e6b4eb9824450f2516487b48a1247c8b8a0224404e12d7bf1",
+        "source": "cystack_collection",
+        "sanitized": true
+      }
+    },
+    {
       "attribution_confidence": "unknown",
       "distribution_channel": "russia34.com",
       "fields": [

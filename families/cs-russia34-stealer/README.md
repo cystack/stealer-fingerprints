@@ -23,8 +23,8 @@ Bảng điều khiển tạo dữ liệu đầu ra là một banner ASCII-art `R
 - Classification / Phân loại: **Log aggregator / Nguồn tổng hợp log**
 - Attribution confidence: **unknown**
 - Aliases: `russia34`, `Private Russia 34`
-- Variants observed: **25**
-- CyStack observations represented: **25**
+- Variants observed: **26**
+- CyStack observations represented: **26**
 
 ## What it targets / Mục tiêu thường gặp
 
@@ -430,6 +430,24 @@ Recognition anchors:
 
 - Stable markers: -
 - Field labels: `country`, `date`, `domain`, `gpu`, `language`, `New subscribers here`, `os`, `path`, `version`
+
+### `v_e6c765409fc9ca2a2e577cbf0d1c19fc`
+
+- Format ID: `cs-russia34-stealer`
+- Observed filenames: `System.txt`
+- Panel brand: `russia34.eth (Lumma 'Russia 34' bullet)`
+- Distribution channel: `russia34.com`
+- Attribution confidence: **high**
+- Layout: `lumma-bullet-russia34`
+- Historical records represented: **1**
+- Representative sample: [open sample](samples/v_e6c765409fc9ca2a2e577cbf0d1c19fc/System.txt)
+- Sample SHA-256: `23cc8d4f040d974e6b4eb9824450f2516487b48a1247c8b8a0224404e12d7bf1`
+- Sample provenance: CyStack Threat Intelligence collection, scrubbed for public research
+
+Recognition anchors:
+
+- Stable markers: -
+- Field labels: `Anti Virus`, `Computer`, `Configuration`, `Country`, `CPU Cores`, `CPU Name`, `CPU Threads`, `Display resolution`, `GPU`, `HWID`, `IP Address`, `Language`, `Lid`, `Local Date`, `New subscribers here`, `Open Site`, `RAM Size`, `Stealer`, `System Installed`, `Time Save Log`, `Time Zone`, `User`, `Version`
 
 ### `v_eadb15f8f0d2039e463303bb26ee1b88`
 
