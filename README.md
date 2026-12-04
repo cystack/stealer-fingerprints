@@ -12,14 +12,14 @@ Các trang hồ sơ trình bày phần mô tả nghiên cứu, danh mục mục 
 
 ## Corpus at a glance
 
-- **226** research profiles
+- **227** research profiles
 - **42** known malware families
 - **3** observed self-labels without independent family attribution
-- **160** CyStack tracking names
+- **161** CyStack tracking names
 - **16** CyStack names mapped to a known parent family
 - **5** log aggregators
-- **278** observed log variants and **278** samples
-- **8,053,032** CyStack observations represented by the retained sample set
+- **279** observed log variants and **279** samples
+- **8,053,033** CyStack observations represented by the retained sample set
 
 The historical-record count is a cumulative lower bound attached to the retained samples, not a live telemetry counter.
 
@@ -97,7 +97,7 @@ The matcher runs locally with Python 3.11+ and has no third-party dependencies.
 | [Rivas Stealer](families/rivas-stealer/) | unknown | 1 | [1 retained](families/rivas-stealer/#observed-log-variants) |
 | [Snake Stealer](families/snake-stealer/) | unknown | 1 | [1 retained](families/snake-stealer/#observed-log-variants) |
 
-### CyStack tracking names (160)
+### CyStack tracking names (161)
 
 | Profile | Confidence | Variants | Sample status |
 |---|---|---:|---|
@@ -147,6 +147,7 @@ The matcher runs locally with Python 3.11+ and has no third-party dependencies.
 | [CSCcApostropheStealer](families/cs-cc-apostrophe-stealer/) | unknown | 0 | Metadata only |
 | [CSCCsHistoryStealer](families/csc-cs-history-stealer/) | unknown | 0 | Metadata only |
 | [CSCommonFilesCategoryStealer](families/cs-common-files-category-stealer/) | unknown | 0 | Metadata only |
+| [CSComputerNameSoftwareStealer](families/cs-computer-name-software-stealer/) | unknown | 1 | [1 retained](families/cs-computer-name-software-stealer/#observed-log-variants) |
 | [CSCookiesSoftStealer](families/cs-cookies-soft-stealer/) | unknown | 0 | Metadata only |
 | [CSCoresThreadsHardwareStealer](families/cs-cores-threads-hardware-stealer/) | unknown | 1 | [1 retained](families/cs-cores-threads-hardware-stealer/#observed-log-variants) |
 | [CSCountCoreStealer](families/cs-count-core-stealer/) | unknown | 1 | [1 retained](families/cs-count-core-stealer/#observed-log-variants) |

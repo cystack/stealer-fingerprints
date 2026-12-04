@@ -1,0 +1,96 @@
+Windows: Windows 10 Pro 22H2 (Build 19045)
+Computer Name: <HOST>
+User Name: <USER>
+Display Resolution: 1366x768
+Local Time: 07.11.2026 08:08:24
+Antivirus: Windows Defender
+
+[Software]
+  PictoBlox 7.1.0
+  Windows Driver Package - Silicon Laboratories Inc. (silabser) Ports  (05/23/2018 6.7.6.2130)
+  Google Update
+  Microsoft Office Professional Plus 2013
+  PotPlayer-64 bit
+  VLC media player
+  Google Update
+  DiagnosticsHub_CollectionService
+  Microsoft Visual C++ 2010  x64 Redistributable - 10.0.40219
+  Microsoft Update Health Tools
+  Update for Windows 10 for x64-based Systems (KB4480730)
+  vs_minshellx64msi
+  Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.4148
+  Microsoft Visual C++ 2022 X64 Additional Runtime - 14.40.33810
+  Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.6161
+  Windows PC Health Check
+  Microsoft Visual Studio Installer
+  Microsoft Office Professional Plus 2013
+  Update for Microsoft Office 2013 (KB2752025) 64-Bit Edition
+  Update for Microsoft Office 2013 (KB2767860) 64-Bit Edition
+  Update for Microsoft SkyDrive Pro (KB2767865) 64-Bit Edition
+  Definition Update for Microsoft Office 2013 (KB2760587) 64-Bit Edition
+  Update for Microsoft Office 2013 (KB2817320) 64-Bit Edition
+  Update for Microsoft Office 2013 (KB2726954) 64-Bit Edition
+  Update for Microsoft Visio 2013 (KB2810008) 64-Bit Edition
+  Update for Microsoft Office 2013 (KB2767845) 64-Bit Edition
+  Update for Microsoft Outlook 2013 (KB2810015) 64-Bit Edition
+  Update for Microsoft Access 2013 (KB2760350) 64-Bit Edition
+  Update for Microsoft Office 2013 (KB2810018) 64-Bit Edition
+  Update for Microsoft Word 2013 (KB2768007) 64-Bit Edition
+  Update for Microsoft Excel 2013 (KB2760339) 64-Bit Edition
+  Update for Microsoft Office 2013 (KB2810017) 64-Bit Edition
+  Update for Microsoft Visio Viewer 2013 (KB2768338) 64-Bit Edition
+  Update for Microsoft Office 2013 (KB2810014) 64-Bit Edition
+  Update for Microsoft Lync 2013 (KB2768004) 64-Bit Edition
+  Update for Microsoft PowerPoint 2013 (KB2727013) 64-Bit Edition
+  Update for Microsoft Office 2013 (KB2760610) 64-Bit Edition
+  Update for Microsoft OneNote 2013 (KB2760334) 64-Bit Edition
+  Update for Microsoft Office 2013 (KB2752094) 64-Bit Edition
+  Update for Microsoft Office 2013 (KB2726961) 64-Bit Edition
+  Microsoft Access MUI (English) 2013
+  Microsoft Excel MUI (English) 2013
+  Update for Microsoft Excel 2013 (KB2760339) 64-Bit Edition
+  Microsoft PowerPoint MUI (English) 2013
+  Update for Microsoft PowerPoint 2013 (KB2726947) 64-Bit Edition
+  Microsoft Publisher MUI (English) 2013
+  Microsoft Outlook MUI (English) 2013
+  Update for Microsoft Outlook 2013 (KB2810015) 64-Bit Edition
+  Microsoft Word MUI (English) 2013
+  Microsoft Office Proofing Tools 2013 - English
+  Update for Microsoft Office 2013 (KB2810010) 64-Bit Edition
+  Outils de vérification linguistique 2013 de Microsoft Office - Français
+  Update for Microsoft Office 2013 (KB2810010) 64-Bit Edition
+  Microsoft Office Proofing Tools 2013 - Español
+  Update for Microsoft Office 2013 (KB2810010) 64-Bit Edition
+  Microsoft Office Proofing (English) 2013
+  Microsoft InfoPath MUI (English) 2013
+  Microsoft Office Shared MUI (English) 2013
+  Update for Microsoft Office 2013 (KB2810017) 64-Bit Edition
+  Update for Microsoft Office 2013 (KB2737954) 64-Bit Edition
+  Microsoft DCF MUI (English) 2013
+  Microsoft OneNote MUI (English) 2013
+  Microsoft Groove MUI (English) 2013
+  Update for Microsoft SkyDrive Pro (KB2810019) 64-Bit Edition
+  Microsoft Office 32-bit Components 2013
+  Update for Microsoft SkyDrive Pro (KB2767865) 64-Bit Edition
+  Update for Microsoft Office 2013 (KB2817320) 64-Bit Edition
+  Update for Microsoft Office 2013 (KB2726954) 64-Bit Edition
+  Update for Microsoft Office 2013 (KB2752101) 64-Bit Edition
+  Update for Microsoft Office 2013 (KB2810018) 64-Bit Edition
+  Update for Microsoft Office 2013 (KB2810017) 64-Bit Edition
+  Update for Microsoft Office 2013 (KB2810014) 64-Bit Edition
+  Update for Microsoft Lync 2013 (KB2768004) 64-Bit Edition
+  Update for Microsoft OneNote 2013 (KB2760334) 64-Bit Edition
+  Microsoft Office Shared 32-bit MUI (English) 2013
+  Update for Microsoft SkyDrive Pro (KB2810019) 64-Bit Edition
+  Microsoft Office OSM MUI (English) 2013
+  Microsoft Office OSM UX MUI (English) 2013
+  Microsoft Office Shared Setup Metadata MUI (English) 2013
+  Microsoft Access Setup Metadata MUI (English) 2013
+  Microsoft Lync MUI (English) 2013
+  Update for Microsoft Lync 2013 (KB2768004) 64-Bit Edition
+  Google Update
+  Dell Touchpad
+  Microsoft Visual C++ 2005 Redistributable (x64)
+  Microsoft Visual C++ 2022 X64 Minimum Runtime - 14.40.33810
+  Update for x64-based Windows Systems (KB5001716)
+  Microsoft GameInput

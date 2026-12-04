@@ -1,0 +1,111 @@
+{
+  "aliases": [
+    "Computer Name and Software-only information panel"
+  ],
+  "attack_techniques": [
+    {
+      "id": "T1555",
+      "name": "Credentials from Password Stores"
+    },
+    {
+      "id": "T1555.003",
+      "name": "Credentials from Web Browsers"
+    },
+    {
+      "id": "T1539",
+      "name": "Steal Web Session Cookie"
+    },
+    {
+      "id": "T1005",
+      "name": "Data from Local System"
+    },
+    {
+      "id": "T1082",
+      "name": "System Information Discovery"
+    },
+    {
+      "id": "T1518",
+      "name": "Software Discovery"
+    }
+  ],
+  "attribution_confidence": "unknown",
+  "classification": "cystack_named",
+  "description": "CSComputerNameSoftwareStealer is a CyStack-coined identifier\nfor an ultra-minimal `information.txt` device dossier observed\nin multi-builder Telegram reseller packs. The body is a flat\nsix-field `Key: Value` header followed by a single\n`[Software]` installed-application section. The header carries\n`Windows:` (the operating-system product and build string),\n`Computer Name:` (the hostname), `User Name:`, `Display Resolution:`, `Local Time:` (a European dot-date\n`DD.MM.YYYY HH:MM:SS`) and `Antivirus:`. Installed-application\nnames are listed one per line, indented beneath the\n`[Software]` header.\n\nThe dossier carries no network block (no public or local IP,\nno country or city — the reseller tag and victim address\nappear only in the folder name), no machine-identity preamble\n(no machine identifier, globally-unique identifier, or\nhardware id), no install-path or file-hash pair, and no\nhardware-inventory section (no processor, core, thread or\nmemory fields), so the network, identity and hardware slots\nstay empty. The same minimal shape is observed under more than\none reseller.\n\nFamily attribution is provisional pending a published\nthreat-intel mapping. No surveyed curated vendor or community\ncatalogue documents a family emitting this operating-system\nand hostname header over a software-only installed-application\nsection with no hardware inventory, and the layout carries no\nbanner, self-label or channel string to anchor an attribution\non. The closest cataloged sibling layouts reuse the same\nfour-field device header but ship a hardware-inventory section\nthis body omits entirely, so they are tracked under their own\nprofiles.",
+  "detection_notes": "Requires seven line-anchored markers at column 0: `Windows:`,\n`Computer Name:`, `User Name:`, `Display Resolution:`,\n`Local Time:`, `Antivirus:` and `[Software]`. The\n`Computer Name:` header line and the absence of any\nhardware-inventory section are the discriminators against the\nsibling bracket-section panels, which require a hardware\nsection and omit the hostname line. Bodies that also carry a\nhardware-inventory section, or an install-path plus file-hash\npair with a machine-identity preamble, are a sibling layout\nand are excluded so this software-only form never overlaps\nthem.",
+  "id": "cs-computer-name-software-stealer",
+  "name": "CSComputerNameSoftwareStealer",
+  "related_families": [],
+  "sources": [],
+  "typical_targets": [
+    "Browser saved credentials and cookies",
+    "Crypto wallet extensions and desktop clients",
+    "Installed-software inventory"
+  ],
+  "localizations": {
+    "vi": {
+      "description": "CSComputerNameSoftwareStealer là định danh do CyStack đặt cho một dạng hồ sơ thiết bị `information.txt` cực kỳ tối giản, được quan sát trong các bộ bán lại (reseller pack) đa builder trên Telegram. Phần thân là một tiêu đề `Key: Value` gồm sáu trường phẳng, theo sau là một phần duy nhất liệt kê ứng dụng đã cài đặt `[Software]`. Tiêu đề mang các trường `Windows:` (tên sản phẩm và chuỗi build của hệ điều hành), `Computer Name:` (tên máy), `User Name:`, `Display Resolution:`, `Local Time:` (ngày theo định dạng dấu chấm kiểu châu Âu `DD.MM.YYYY HH:MM:SS`) và `Antivirus:`. Tên các ứng dụng đã cài đặt được liệt kê mỗi tên một dòng, thụt lề dưới tiêu đề `[Software]`.\n\nHồ sơ này không mang khối mạng (không có IP công khai hoặc cục bộ, không có quốc gia hay thành phố — thẻ reseller và địa chỉ nạn nhân chỉ xuất hiện trong tên thư mục), không có phần mở đầu định danh máy (không có mã định danh máy, mã định danh duy nhất toàn cục, hay mã phần cứng), không có cặp đường dẫn cài đặt - mã băm tệp, và không có phần kiểm kê phần cứng (không có các trường bộ xử lý, nhân, luồng hay bộ nhớ), nên các vị trí dành cho thông tin mạng, định danh và phần cứng đều để trống. Cấu trúc tối giản tương tự này được quan sát ở nhiều hơn một đối tượng reseller.\n\nViệc quy kết họ mã độc vẫn còn tạm thời, chờ một ánh xạ thông tin tình báo về mối đe dọa đã được công bố. Không có danh mục đã được khảo sát của bất kỳ nhà cung cấp hay cộng đồng uy tín nào ghi lại một họ mã độc tạo dữ liệu đầu ra là tiêu đề hệ điều hành và tên máy này cùng với một phần ứng dụng đã cài đặt chỉ liên quan đến phần mềm mà không có kiểm kê phần cứng, và cấu trúc dữ liệu này không mang banner, nhãn tự xưng hay chuỗi kênh nào để làm cơ sở quy kết. Các cấu trúc dữ liệu liên quan gần nhất đã được phân loại tái sử dụng cùng tiêu đề thiết bị bốn trường nhưng đi kèm một phần kiểm kê phần cứng mà thân dữ liệu này hoàn toàn bỏ qua, nên chúng được theo dõi dưới các hồ sơ riêng của chúng.",
+      "typical_targets": [
+        "Thông tin xác thực và cookie đã lưu trên trình duyệt",
+        "Tiện ích mở rộng và ứng dụng desktop của ví tiền điện tử",
+        "Kiểm kê phần mềm đã cài đặt"
+      ],
+      "detection_notes": "Yêu cầu bảy dấu hiệu nhận diện gắn theo dòng tại cột 0: `Windows:`, `Computer Name:`, `User Name:`, `Display Resolution:`, `Local Time:`, `Antivirus:` và `[Software]`. Dòng tiêu đề `Computer Name:` và việc không có bất kỳ phần kiểm kê phần cứng nào là các yếu tố phân biệt với các panel có cấu trúc dấu ngoặc liên quan, vốn yêu cầu phải có phần phần cứng và không có dòng tên máy. Các thân dữ liệu có thêm phần kiểm kê phần cứng, hoặc cặp đường dẫn cài đặt kèm mã băm tệp cùng với phần mở đầu định danh máy, là một cấu trúc dữ liệu liên quan khác và bị loại trừ để dạng chỉ-phần-mềm này không bao giờ trùng lặp với chúng.",
+      "attack_techniques": [
+        {
+          "id": "T1555",
+          "name": "Thông tin xác thực từ kho mật khẩu"
+        },
+        {
+          "id": "T1555.003",
+          "name": "Thông tin xác thực từ trình duyệt web"
+        },
+        {
+          "id": "T1539",
+          "name": "Đánh cắp cookie phiên web"
+        },
+        {
+          "id": "T1005",
+          "name": "Dữ liệu từ hệ thống cục bộ"
+        },
+        {
+          "id": "T1082",
+          "name": "Dò tìm thông tin hệ thống"
+        },
+        {
+          "id": "T1518",
+          "name": "Dò tìm phần mềm"
+        }
+      ]
+    }
+  },
+  "variants": [
+    {
+      "attribution_confidence": "unknown",
+      "distribution_channel": null,
+      "fields": [
+        "Antivirus",
+        "Computer Name",
+        "Display Resolution",
+        "Local Time",
+        "User Name",
+        "Windows"
+      ],
+      "filenames": [
+        "information.txt"
+      ],
+      "format_id": "cs-computer-name-software-stealer",
+      "id": "v_508448e1f062fbc54e22a0f46cc23ea8",
+      "markers": [
+        "[Software]"
+      ],
+      "panel_brand": null,
+      "observations": 1,
+      "sample": {
+        "path": "samples/v_508448e1f062fbc54e22a0f46cc23ea8/information.txt",
+        "sha256": "1e2979445c026ef9ff20cde2bc5c0366608698b7ccac395efc006d55e124cdc4",
+        "source": "cystack_collection",
+        "sanitized": true
+      }
+    }
+  ]
+}
