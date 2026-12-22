@@ -74,6 +74,47 @@
         "source": "cystack_collection",
         "sanitized": true
       }
+    },
+    {
+      "attribution_confidence": "high",
+      "distribution_channel": "t.me/PIXELCLOUD3",
+      "fields": [
+        "Antivirus",
+        "Build Date",
+        "Computer Name",
+        "Configuration",
+        "Display Resolution",
+        "Elevated",
+        "Execution Path",
+        "Graphics Card",
+        "HWID",
+        "Install Date",
+        "Installed RAM",
+        "Netbios",
+        "Operation System",
+        "Processor",
+        "Processor Cores",
+        "Processor Threads",
+        "System Date",
+        "Time Zone",
+        "User Language",
+        "User Name"
+      ],
+      "filenames": [
+        "Info.txt"
+      ],
+      "format_id": "cs-pixel-cloud-stealer",
+      "id": "v_e94f4fc083ea0456bcacaf6b1d1ebef1",
+      "layout_id": "redline",
+      "markers": [],
+      "panel_brand": "PIXELCLOUD3 (Redline-typo body)",
+      "observations": 1,
+      "sample": {
+        "path": "samples/v_e94f4fc083ea0456bcacaf6b1d1ebef1/Info.txt",
+        "sha256": "88e2094caba00afd34396024b7e9588c1a409cc2f3061b7dd5bacbeb3d5f319a",
+        "source": "cystack_collection",
+        "sanitized": true
+      }
     }
   ]
 }

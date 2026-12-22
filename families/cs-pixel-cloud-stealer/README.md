@@ -20,8 +20,8 @@ CSPixelCloudStealer là định danh do CyStack đặt cho tệp ``System.txt`` 
 - Classification / Phân loại: **Log aggregator / Nguồn tổng hợp log**
 - Attribution confidence: **unknown**
 - Aliases: `PIXELCLOUD3`, `OBSCLOUD`
-- Variants observed: **1**
-- CyStack observations represented: **1**
+- Variants observed: **2**
+- CyStack observations represented: **2**
 
 ## What it targets / Mục tiêu thường gặp
 
@@ -63,6 +63,24 @@ Recognition anchors:
 
 - Stable markers: -
 - Field labels: `Admin Group`, `Computer Name`, `Country`, `Display Resolution`, `Domain Name`, `Graphics card`, `HWID`, `Installed RAM`, `Integrity`, `IP`, `Keyboard Language`, `Log date`, `now`, `Operation System`, `Processor`, `System Language`, `TimeZone`, `User Name`, `UserLanguage`, `Version Build`
+
+### `v_e94f4fc083ea0456bcacaf6b1d1ebef1`
+
+- Format ID: `cs-pixel-cloud-stealer`
+- Observed filenames: `Info.txt`
+- Panel brand: `PIXELCLOUD3 (Redline-typo body)`
+- Distribution channel: `t.me/PIXELCLOUD3`
+- Attribution confidence: **high**
+- Layout: `redline`
+- Historical records represented: **1**
+- Representative sample: [open sample](samples/v_e94f4fc083ea0456bcacaf6b1d1ebef1/Info.txt)
+- Sample SHA-256: `88e2094caba00afd34396024b7e9588c1a409cc2f3061b7dd5bacbeb3d5f319a`
+- Sample provenance: CyStack Threat Intelligence collection, scrubbed for public research
+
+Recognition anchors:
+
+- Stable markers: -
+- Field labels: `Antivirus`, `Build Date`, `Computer Name`, `Configuration`, `Display Resolution`, `Elevated`, `Execution Path`, `Graphics Card`, `HWID`, `Install Date`, `Installed RAM`, `Netbios`, `Operation System`, `Processor`, `Processor Cores`, `Processor Threads`, `System Date`, `Time Zone`, `User Language`, `User Name`
 
 
 ## MITRE ATT&CK

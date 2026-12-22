@@ -1,0 +1,38 @@
+<SECRET>
+|                                                                                                                                                        |
+|             .d8888888b.  8888888b. 8888888 Y88b   d88P <CARD>     .d8888b.   .d8888b.  888      .d88888b.  888     888 8888888b.              |
+|            d88P"   "Y88b 888   Y88b  888    Y88b d88P  888        888     d88P  Y88b d88P  Y88b 888     d88P" "Y88b 888     888 888  "Y88b             |
+|            888  d8b  888 888    888  888     Y88o88P   888        888     Y88b.      888    888 888     888     888 888     888 888    888             |
+|            888  888  888 888   d88P  888      Y888P    8888888    888      "Y888b.   888        888     888     888 888     888 888    888             |
+|            888  888bd88P 8888888P"   888      d888b    888        888         "Y88b. 888        888     888     888 888     888 888    888             |
+|            888  Y8888P"  888         888     d88888b   888        888           "888 888    888 888     888     888 888     888 888    888             |
+|            Y88b.     .d8 888         888    d88P Y88b  888        888     Y88b  d88P Y88b  d88P 888     Y88b. .d88P Y88b. .d88P 888  .d88P             |
+|             "Y88888888P" 888       8888888 d88P   Y88b <CARD>"Y8888P"   "Y8888P"  88888888 "Y88888P"   "Y88888P"  8888888P"              |
+|                                                                                                                                                        |
+|                                                                    JOIN OUR CHANNEL!                                                                   |
+|                                                                                                                                                        |
+|        https://t.me/PIXELCLOUD3      |      https://t.me/PIXELCLOUD3      |      https://t.me/PIXELCLOUD3      |      https://t.me/PIXELCLOUD3         |
+|        https://t.me/PIXELCLOUD3      |      https://t.me/PIXELCLOUD3      |      https://t.me/PIXELCLOUD3      |      https://t.me/PIXELCLOUD3         |
+|        https://t.me/PIXELCLOUD3      |      https://t.me/PIXELCLOUD3      |      https://t.me/PIXELCLOUD3      |      https://t.me/PIXELCLOUD3         |
+|<SECRET>|
+Build Date: Aug 11 2026
+Configuration: @*         Telegram: @PIXELCLOUD3              *
+Execution Path: C:\Windows\SysWOW32\install.exe
+Elevated: Yes
+Computer Name: <HOST>
+User Name: <USER>  
+User Language: en-IN
+Netbios: <HOST>
+Operation System: Windows 11 Home Single Language 10.0.26200 (x64)
+Install Date: 13.05.2026 17:02:43
+System Date: 14.08.2026 13:25:11
+Time Zone: UTC+5
+Antivirus: Windows Defender
+HWID: <HWID>
+Processor: Intel(R) Celeron(R) J4025 CPU @ 2.00GHz
+Processor Threads: 2
+Processor Cores: 2
+Graphics Card:
+	Intel(R) UHD Graphics 600
+Installed RAM: 4096MB
+Display Resolution: 1920x1080

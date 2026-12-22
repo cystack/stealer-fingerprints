@@ -18,8 +18,8 @@ Các trang hồ sơ trình bày phần mô tả nghiên cứu, danh mục mục 
 - **162** CyStack tracking names
 - **16** CyStack names mapped to a known parent family
 - **5** log aggregators
-- **280** observed log variants and **280** samples
-- **8,053,034** CyStack observations represented by the retained sample set
+- **281** observed log variants and **281** samples
+- **8,053,035** CyStack observations represented by the retained sample set
 
 The historical-record count is a cumulative lower bound attached to the retained samples, not a live telemetry counter.
 
@@ -292,7 +292,7 @@ The matcher runs locally with Python 3.11+ and has no third-party dependencies.
 | [Bugatti Cloud](families/bugatti-cloud/) | unknown | 1 | [1 retained](families/bugatti-cloud/#observed-log-variants) |
 | [CSArtHouseCloudStealer](families/cs-art-house-cloud-stealer/) | unknown | 8 | [8 retained](families/cs-art-house-cloud-stealer/#observed-log-variants) |
 | [CSCashFlowStealer](families/cs-cash-flow-stealer/) | unknown | 0 | Metadata only |
-| [CSPixelCloudStealer](families/cs-pixel-cloud-stealer/) | unknown | 1 | [1 retained](families/cs-pixel-cloud-stealer/#observed-log-variants) |
+| [CSPixelCloudStealer](families/cs-pixel-cloud-stealer/) | unknown | 2 | [2 retained](families/cs-pixel-cloud-stealer/#observed-log-variants) |
 | [CSRussia34Stealer](families/cs-russia34-stealer/) | unknown | 26 | [26 retained](families/cs-russia34-stealer/#observed-log-variants) |
 
 ## Naming and evidence
