@@ -1,0 +1,14 @@
+OS Version: Windows 11 (Build 26100)
+Local Date: 03.09.2025 17:42:55
+PC name: <HOST>
+User name: <USER>
+Screen Resolution: 1536x864
+Processor: Intel(R) Core(TM) i5-6300U CPU @ 2.40GHz
+Total RAM: 7 GB
+Graphics Card: Microsoft Basic Display Adapter
+MAC Address(es): <MAC>, <MAC>, <MAC>, <MAC>
+IP Address: <IP>
+Country: Bangladesh
+System Region: United States
+<SECRET>
+Здесь могла бы быть ваша реклама

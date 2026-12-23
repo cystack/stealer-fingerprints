@@ -58,7 +58,8 @@ Việc quy kết họ mã độc vẫn còn tạm thời, chờ một bản đ�
 - Classification / Phân loại: **CyStack tracking name / Tên theo dõi do CyStack đặt**
 - Attribution confidence: **unknown**
 - Aliases: `Flat 12-field info.txt with System Region and MAC (es)`, `Russian ad-placeholder-trailer info.txt panel`
-- Variants observed: **0**
+- Variants observed: **1**
+- CyStack observations represented: **1**
 
 ## What it targets / Mục tiêu thường gặp
 
@@ -101,7 +102,23 @@ Việc xác định dấu hiệu nhận diện yêu cầu `System Region:` VÀ `
 
 ## Observed log variants
 
-No representative sample has been retained by CyStack Threat Intelligence for this profile yet. The catalog does not publish placeholder variants or synthetic samples.
+### `v_7df6b9632f882a2aca327d8c768533b1`
+
+- Format ID: `cs-system-region-stealer`
+- Observed filenames: `info.txt`
+- Panel brand: -
+- Distribution channel: -
+- Attribution confidence: **unknown**
+- Historical records represented: **1**
+- Representative sample: [open sample](samples/v_7df6b9632f882a2aca327d8c768533b1/info.txt)
+- Sample SHA-256: `8fa246c610b4167ce0c868e6b628488280f39761255ae392315ccb4b63a387b8`
+- Sample provenance: CyStack Threat Intelligence collection, scrubbed for public research
+
+Recognition anchors:
+
+- Stable markers: -
+- Field labels: `Country`, `Graphics Card`, `IP Address`, `Local Date`, `MAC Address(es`, `OS Version`, `PC name`, `Processor`, `Screen Resolution`, `System Region`, `Total RAM`, `User name`
+
 
 ## MITRE ATT&CK
 

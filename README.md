@@ -18,8 +18,8 @@ Các trang hồ sơ trình bày phần mô tả nghiên cứu, danh mục mục 
 - **162** CyStack tracking names
 - **16** CyStack names mapped to a known parent family
 - **5** log aggregators
-- **281** observed log variants and **281** samples
-- **8,053,035** CyStack observations represented by the retained sample set
+- **282** observed log variants and **282** samples
+- **8,053,036** CyStack observations represented by the retained sample set
 
 The historical-record count is a cumulative lower bound attached to the retained samples, not a live telemetry counter.
 
@@ -240,7 +240,7 @@ The matcher runs locally with Python 3.11+ and has no third-party dependencies.
 | [CSStatsSectionStealer](families/cs-stats-section-stealer/) | unknown | 1 | [1 retained](families/cs-stats-section-stealer/#observed-log-variants) |
 | [CSStealerCloudInfoStealer](families/cs-stealer-cloud-info-stealer/) | low | 2 | [2 retained](families/cs-stealer-cloud-info-stealer/#observed-log-variants) |
 | [CSStealerCloudUserInfoStealer](families/cs-stealer-cloud-user-info-stealer/) | low | 1 | [1 retained](families/cs-stealer-cloud-user-info-stealer/#observed-log-variants) |
-| [CSSystemRegionStealer](families/cs-system-region-stealer/) | unknown | 0 | Metadata only |
+| [CSSystemRegionStealer](families/cs-system-region-stealer/) | unknown | 1 | [1 retained](families/cs-system-region-stealer/#observed-log-variants) |
 | [CSSystemSummaryStealer](families/cs-system-summary-stealer/) | unknown | 1 | [1 retained](families/cs-system-summary-stealer/#observed-log-variants) |
 | [CSTagBuildStealer](families/cs-tag-build-stealer/) | unknown | 1 | [1 retained](families/cs-tag-build-stealer/#observed-log-variants) |
 | [CSTaggedInfoStealer](families/cs-tagged-info-stealer/) | unknown | 1 | [1 retained](families/cs-tagged-info-stealer/#observed-log-variants) |
