@@ -1,0 +1,43 @@
+***********************************************
+
+***********************************************
+
+
+IP: <IP>
+Region: <LOCATION>
+Country: Mexico
+Timezone: America/Mexico_City
+
+Cellular Network:    ❎
+Proxy/VPN:           ❎
+Reverse DNS: <HOST>
+
+System Info
+Computer Name: <HOST>
+Computer OS: Microsoft Windows 10 Home
+Total Memory: 17 GB
+UUID: <HWID>
+CPU: Intel64 Family 6 Model 60 Stepping 3, GenuineIntel
+GPU: Intel(R) HD Graphics 4600
+Product Key: <SECRET>
+
+Grabbed Info
+Discord Accounts : 0
+Passwords : <SECRET>
+Cookies : <SECRET>
+History : 0
+Autofills : 0
+Roblox Cookies : 0
+Telegram Sessions : <SECRET>
+Common Files : 24
+Wallets : 0
+Wifi Passwords : <SECRET>
+Webcam : 0
+Minecraft Sessions : <SECRET>
+Epic Session : <SECRET>
+Steam Session : <SECRET>
+Uplay Session : <SECRET>
+Battle.Net Session : <SECRET>
+Growtopia Session : <SECRET>
+Screenshot : Yes
+System Info : Yes

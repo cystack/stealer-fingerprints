@@ -18,8 +18,8 @@ Các trang hồ sơ trình bày phần mô tả nghiên cứu, danh mục mục 
 - **162** CyStack tracking names
 - **16** CyStack names mapped to a known parent family
 - **5** log aggregators
-- **282** observed log variants and **282** samples
-- **8,053,036** CyStack observations represented by the retained sample set
+- **284** observed log variants and **284** samples
+- **8,053,038** CyStack observations represented by the retained sample set
 
 The historical-record count is a cumulative lower bound attached to the retained samples, not a live telemetry counter.
 
@@ -53,7 +53,7 @@ The matcher runs locally with Python 3.11+ and has no third-party dependencies.
 | [AuraStealer](families/aura-stealer/) | high | 3 | [3 retained](families/aura-stealer/#observed-log-variants) |
 | [Aurora Stealer](families/aurora-stealer/) | high | 1 | [1 retained](families/aurora-stealer/#observed-log-variants) |
 | [Bee Stealer](families/bee-stealer/) | high | 2 | [2 retained](families/bee-stealer/#observed-log-variants) |
-| [Blank Grabber](families/blank-grabber/) | high | 3 | [3 retained](families/blank-grabber/#observed-log-variants) |
+| [Blank Grabber](families/blank-grabber/) | high | 5 | [5 retained](families/blank-grabber/#observed-log-variants) |
 | [CryptBot](families/crypt-bot/) | high | 3 | [3 retained](families/crypt-bot/#observed-log-variants) |
 | [Cthulhu Stealer](families/cthulhu-stealer/) | high | 1 | [1 retained](families/cthulhu-stealer/#observed-log-variants) |
 | [DCRat](families/dc-rat/) | high | 1 | [1 retained](families/dc-rat/#observed-log-variants) |

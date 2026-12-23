@@ -31,8 +31,8 @@ Tệp nén chứa dữ liệu đưa ra ngoài có một `Information.txt` ở c�
 - Classification / Phân loại: **Known malware family / Họ mã độc đã được định danh**
 - Attribution confidence: **high**
 - Aliases: `BlankGrabber`, `Blank-c/Blank-Grabber`
-- Variants observed: **3**
-- CyStack observations represented: **12,773**
+- Variants observed: **5**
+- CyStack observations represented: **12,775**
 
 ## What it targets / Mục tiêu thường gặp
 
@@ -64,6 +64,42 @@ archive contains for evidence collection.
 Chuỗi biểu ngữ `Blank Grabber got a new victim:` là đặc điểm riêng trong toàn bộ danh mục này và không xuất hiện ở các định dạng khác được lưu giữ, do đó chỉ cần kiểm tra một chuỗi con là đủ để xác định khớp cấu trúc. Các bản phân nhánh (đáng chú ý là AK-grabber) sử dụng lại nguyên văn cùng biểu ngữ, đây là một đặc điểm hữu ích cho việc phân loại ban đầu: bản phân nhánh vẫn được ánh xạ vào họ Blank Grabber. Số lượng đếm theo từng danh mục trong `Grabbed Info` là chỉ báo rõ ràng nhất về các thư mục con dấu vết nào mà tệp nén chứa để thu thập bằng chứng.
 
 ## Observed log variants
+
+### `v_0161307316f9f58db3fcf86e07540cb9`
+
+- Format ID: `blank-grabber`
+- Observed filenames: `Information.txt`
+- Panel brand: -
+- Distribution channel: -
+- Attribution confidence: **high**
+- Layout: `got-a-new-victim-banner`
+- Historical records represented: **1**
+- Representative sample: [open sample](samples/v_0161307316f9f58db3fcf86e07540cb9/Information.txt)
+- Sample SHA-256: `268470baf17c9aa2547942bc674c5b04877fec15a612704d3c21e1e2cae20c45`
+- Sample provenance: CyStack Threat Intelligence collection, scrubbed for public research
+
+Recognition anchors:
+
+- Stable markers: -
+- Field labels: `Autofills`, `Blank Grabber got a new victim`, `Cellular Network`, `Common Files`, `Computer Name`, `Computer OS`, `Cookies`, `Country`, `CPU`, `Discord Accounts`, `Epic Session`, `GPU`, `Growtopia Session`, `History`, `IP`, `Minecraft Sessions`, `Passwords`, `Product Key`, `Proxy/VPN`, `Region`, `Reverse DNS`, `Roblox Cookies`, `Screenshot`, `Steam Session`, `System Info`, `Telegram Sessions`, `Timezone`, `Total Memory`, `Uplay Session`, `UUID`, `Wallets`, `Webcam`, `Wifi Passwords`
+
+### `v_2f5ed75b2c2836f1bd68301995d7ec30`
+
+- Format ID: `blank-grabber`
+- Observed filenames: `System.txt`
+- Panel brand: -
+- Distribution channel: -
+- Attribution confidence: **high**
+- Layout: `channel-stripped-grabbed-fingerprint`
+- Historical records represented: **1**
+- Representative sample: [open sample](samples/v_2f5ed75b2c2836f1bd68301995d7ec30/System.txt)
+- Sample SHA-256: `7e819a61f93c561249d319dd5da3e6d95fddd709d79fa48c3761dadf3187be07`
+- Sample provenance: CyStack Threat Intelligence collection, scrubbed for public research
+
+Recognition anchors:
+
+- Stable markers: -
+- Field labels: `Autofills`, `Battle.Net Session`, `Cellular Network`, `Common Files`, `Computer Name`, `Computer OS`, `Cookies`, `Country`, `CPU`, `Discord Accounts`, `Epic Session`, `GPU`, `Growtopia Session`, `History`, `IP`, `Minecraft Sessions`, `Passwords`, `Product Key`, `Proxy/VPN`, `Region`, `Reverse DNS`, `Roblox Cookies`, `Screenshot`, `Steam Session`, `System Info`, `Telegram Sessions`, `Timezone`, `Total Memory`, `Uplay Session`, `UUID`, `Wallets`, `Webcam`, `Wifi Passwords`
 
 ### `v_b1e576b5520c49a68172676d7c72c40a`
 
