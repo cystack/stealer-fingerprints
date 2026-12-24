@@ -12,14 +12,14 @@ Các trang hồ sơ trình bày phần mô tả nghiên cứu, danh mục mục 
 
 ## Corpus at a glance
 
-- **228** research profiles
+- **229** research profiles
 - **42** known malware families
 - **3** observed self-labels without independent family attribution
-- **162** CyStack tracking names
+- **163** CyStack tracking names
 - **16** CyStack names mapped to a known parent family
 - **5** log aggregators
-- **286** observed log variants and **286** samples
-- **8,053,040** CyStack observations represented by the retained sample set
+- **287** observed log variants and **287** samples
+- **8,053,041** CyStack observations represented by the retained sample set
 
 The historical-record count is a cumulative lower bound attached to the retained samples, not a live telemetry counter.
 
@@ -97,7 +97,7 @@ The matcher runs locally with Python 3.11+ and has no third-party dependencies.
 | [Rivas Stealer](families/rivas-stealer/) | unknown | 1 | [1 retained](families/rivas-stealer/#observed-log-variants) |
 | [Snake Stealer](families/snake-stealer/) | unknown | 1 | [1 retained](families/snake-stealer/#observed-log-variants) |
 
-### CyStack tracking names (162)
+### CyStack tracking names (163)
 
 | Profile | Confidence | Variants | Sample status |
 |---|---|---:|---|
@@ -180,6 +180,7 @@ The matcher runs locally with Python 3.11+ and has no third-party dependencies.
 | [CSFateTrafficInfoStealer](families/cs-fate-traffic-info-stealer/) | unknown | 1 | [1 retained](families/cs-fate-traffic-info-stealer/#observed-log-variants) |
 | [CSFateTrafficPyGrabberStealer](families/cs-fate-traffic-py-grabber-stealer/) | unknown | 1 | [1 retained](families/cs-fate-traffic-py-grabber-stealer/#observed-log-variants) |
 | [CSFilesStolenStealer](families/cs-files-stolen-stealer/) | unknown | 0 | Metadata only |
+| [CSFirstLastIpPanelStealer](families/cs-first-last-ip-panel-stealer/) | unknown | 1 | [1 retained](families/cs-first-last-ip-panel-stealer/#observed-log-variants) |
 | [CSFlatMacBradmaxStealer](families/cs-flat-mac-bradmax-stealer/) | low | 1 | [1 retained](families/cs-flat-mac-bradmax-stealer/#observed-log-variants) |
 | [CSFlatMacProfilerStealer](families/cs-flat-mac-profiler-stealer/) | low | 3 | [3 retained](families/cs-flat-mac-profiler-stealer/#observed-log-variants) |
 | [CSFlatRemusStealer](families/cs-flat-remus-stealer/) | low | 1 | [1 retained](families/cs-flat-remus-stealer/#observed-log-variants) |

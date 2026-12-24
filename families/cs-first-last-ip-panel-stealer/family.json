@@ -1,0 +1,158 @@
+{
+  "aliases": [
+    "SysInfo FirstIP/LastIP panel export"
+  ],
+  "attack_techniques": [
+    {
+      "id": "T1555",
+      "name": "Credentials from Password Stores"
+    },
+    {
+      "id": "T1555.003",
+      "name": "Credentials from Web Browsers"
+    },
+    {
+      "id": "T1539",
+      "name": "Steal Web Session Cookie"
+    },
+    {
+      "id": "T1005",
+      "name": "Data from Local System"
+    },
+    {
+      "id": "T1082",
+      "name": "System Information Discovery"
+    }
+  ],
+  "attribution_confidence": "unknown",
+  "classification": "cystack_named",
+  "description": "CSFirstLastIpPanelStealer is a CyStack-coined identifier for a\n`info.txt` system profile recovered from a stealer web-panel\nvictim-detail page. The capture preserves the panel chrome - a\n`SysInfo` tab header, a close glyph, and `Refresh` / `show less` controls - alongside the download-tab captions `Save Cookie ZIP`, `Password list <N>`, and `Cookie list`, with the\ninterior whitespace stripped from the field block.\n\nThe field vocabulary overlaps the Redline-panel lineage\n(`BuildID`, `FileLocation`, `Username`, `HWID`, `ScreenSize`,\n`TimeZone`, `UAC`, `Logdate`, `AvailableKeyboardLayouts`,\n`Hardwares:`), but the panel adds a distinctive `FirstIP` /\n`LastIP` first-seen and last-seen session pair, a second\n`HWID2` hardware identifier, a `VersionWindowsDefender` /\n`InstalledAV`\nantivirus pair, an `Activecodepage` locale field, and a\nverbatim `systeminfo` command dump (`HostName`, `OSName`,\n`OSVersion`, hotfix and network-adapter enumerations,\nvirtualization-based-security status). Redline's own panel\ntracks a single last-activity IP and a single HWID, so the\ndual-identifier, first/last-IP composite is not canonical\nRedline.\n\nAttribution is provisional. No surveyed threat-intelligence\nsource documents this exact composite - the first/last-IP\nsession pair, the dual `HWID` / `HWID2` identifiers, and the\nembedded `systeminfo` dump together - under a named family, so\nthe identifier preserves the observed panel-export shape\nrather than asserting a known family on field-name overlap\nalone.",
+  "detection_notes": "Requires four substrings together: `FirstIP:` and `LastIP:`\n(the first-seen and last-seen session pair, unique to this\npanel across cataloged formats), `HWID2:` (a numbered second\nhardware identifier emitted by no other cataloged body), and\n`BuildID:` (the Redline-vocabulary build identifier). The key\ntokens carry no interior whitespace, so the fingerprint holds\nwhether or not the panel export strips spaces from the field\nblock.",
+  "id": "cs-first-last-ip-panel-stealer",
+  "name": "CSFirstLastIpPanelStealer",
+  "related_families": [],
+  "sources": [],
+  "typical_targets": [
+    "Browser saved credentials and cookies",
+    "System hardware and locale inventory"
+  ],
+  "localizations": {
+    "vi": {
+      "description": "CSFirstLastIpPanelStealer là định danh do CyStack đặt cho một hồ sơ hệ thống `info.txt` được thu thập từ trang chi tiết nạn nhân trên web panel của một mã độc đánh cắp thông tin. Bản ghi giữ nguyên giao diện panel - tiêu đề tab `SysInfo`, một ký hiệu đóng, cùng các điều khiển `Refresh` / `show less` - bên cạnh các chú thích tab tải xuống `Save Cookie ZIP`, `Password list <N>` và `Cookie list`, với khoảng trắng bên trong khối trường đã bị loại bỏ.\n\nTập hợp tên trường trùng lặp với dòng panel Redline (`BuildID`, `FileLocation`, `Username`, `HWID`, `ScreenSize`, `TimeZone`, `UAC`, `Logdate`, `AvailableKeyboardLayouts`, `Hardwares:`), nhưng panel này bổ sung một cặp phiên lần-đầu-thấy/lần-cuối-thấy `FirstIP` / `LastIP` đặc trưng, một định danh phần cứng `HWID2` thứ hai, một cặp phần mềm diệt virus `VersionWindowsDefender` / `InstalledAV`, một trường ngôn ngữ `Activecodepage`, và một bản kết xuất lệnh `systeminfo` nguyên văn (`HostName`, `OSName`, `OSVersion`, liệt kê bản vá nóng và bộ điều hợp mạng, trạng thái virtualization-based security). Panel riêng của Redline chỉ theo dõi một IP hoạt động cuối duy nhất và một HWID duy nhất, do đó cấu trúc dữ liệu kết hợp hai định danh cùng cặp IP đầu/cuối này không phải là Redline nguyên bản.\n\nViệc quy kết chỉ mang tính tạm thời. Không có nguồn tình báo mối đe dọa nào được khảo sát ghi nhận chính xác tổ hợp này - cặp phiên IP đầu/cuối, cặp định danh kép `HWID` / `HWID2`, và bản kết xuất `systeminfo` được nhúng kèm theo - dưới tên của một họ mã độc cụ thể, vì vậy định danh này chỉ phản ánh đúng cấu trúc dữ liệu panel-export đã quan sát được, chứ không khẳng định đây là một họ mã độc đã biết chỉ dựa trên sự trùng lặp tên trường.",
+      "typical_targets": [
+        "Thông tin xác thực và cookie đã lưu trong trình duyệt",
+        "Thông tin kiểm kê phần cứng và ngôn ngữ hệ thống"
+      ],
+      "detection_notes": "Yêu cầu bốn chuỗi con cùng xuất hiện: `FirstIP:` và `LastIP:` (cặp phiên lần-đầu-thấy và lần-cuối-thấy, chỉ xuất hiện riêng ở panel này trong số các định dạng đã được lập danh mục), `HWID2:` (một định danh phần cứng thứ hai được đánh số mà không có hệ thống nào khác đã được lập danh mục tạo dữ liệu đầu ra tương tự), và `BuildID:` (định danh bản build thuộc tập hợp tên trường của Redline). Các token chính không chứa khoảng trắng bên trong, do đó dấu hiệu nhận diện vẫn đứng vững bất kể panel-export có loại bỏ khoảng trắng khỏi khối trường hay không.",
+      "attack_techniques": [
+        {
+          "id": "T1555",
+          "name": "Thông tin xác thực từ kho mật khẩu"
+        },
+        {
+          "id": "T1555.003",
+          "name": "Thông tin xác thực từ trình duyệt web"
+        },
+        {
+          "id": "T1539",
+          "name": "Đánh cắp cookie phiên web"
+        },
+        {
+          "id": "T1005",
+          "name": "Dữ liệu từ hệ thống cục bộ"
+        },
+        {
+          "id": "T1082",
+          "name": "Dò tìm thông tin hệ thống"
+        }
+      ]
+    }
+  },
+  "variants": [
+    {
+      "attribution_confidence": "unknown",
+      "distribution_channel": null,
+      "fields": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "Activecodepage",
+        "AppControlforBusinesspolicy",
+        "AppControlforBusinessusermodepolicy",
+        "AvailableKeyboardLayouts",
+        "AvailablePhysicalMemory",
+        "AvailableSecurityProperties",
+        "BIOSVersion",
+        "BuildID",
+        "ConnectionName",
+        "CPU",
+        "DHCPEnabled",
+        "DHCPServer",
+        "Domain",
+        "FileLocation",
+        "FirstIP",
+        "GPU",
+        "Hardwares",
+        "HostName",
+        "Hotfix(s",
+        "HWID",
+        "HWID2",
+        "Hyper-VRequirements",
+        "InputLocale",
+        "InstalledAV",
+        "LastIP",
+        "Logdate",
+        "LogonServer",
+        "NetworkCard(s",
+        "OriginalInstallDate",
+        "OSBuildType",
+        "OSConfiguration",
+        "OSManufacturer",
+        "OSName",
+        "OSVersion",
+        "PageFileLocation(s",
+        "Processor(s",
+        "ProductID",
+        "RegisteredOrganization",
+        "RegisteredOwner",
+        "RequiredSecurityProperties",
+        "ScreenSize",
+        "SecurityFeaturesEnabled",
+        "ServicesConfigured",
+        "ServicesRunning",
+        "Status",
+        "SystemBootTime",
+        "SystemDirectory",
+        "SystemLocale",
+        "SystemManufacturer",
+        "SystemModel",
+        "SystemType",
+        "TimeZone",
+        "TotalPhysicalMemory",
+        "UAC",
+        "Username",
+        "VersionWindowsDefender",
+        "Virtualization-basedsecurity",
+        "VirtualMemory",
+        "WindowsDirectory"
+      ],
+      "filenames": [
+        "info.txt"
+      ],
+      "format_id": "cs-first-last-ip-panel-stealer",
+      "id": "v_cb6e36417dc33e3dec22d1475b5dc05a",
+      "markers": [],
+      "panel_brand": "SysInfo web-panel export (FirstIP/LastIP + HWID/HWID2; Save Cookie ZIP / Password list / Cookie list)",
+      "observations": 1,
+      "sample": {
+        "path": "samples/v_cb6e36417dc33e3dec22d1475b5dc05a/info.txt",
+        "sha256": "60cf6ae06d3f73d6a39ee6e496d0712ddd8905a2ca544f68d819b6f74b4a419f",
+        "source": "cystack_collection",
+        "sanitized": true
+      }
+    }
+  ]
+}
