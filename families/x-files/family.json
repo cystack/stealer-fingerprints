@@ -93,6 +93,29 @@
   "variants": [
     {
       "attribution_confidence": "high",
+      "distribution_channel": "@FATETRAFFIC",
+      "fields": [
+        "CPU (Processor",
+        "Operating System",
+        "Username"
+      ],
+      "filenames": [
+        "Information.txt"
+      ],
+      "format_id": "cs-fatetraffic-xfiles-stripped-stealer",
+      "id": "v_3c6f8606de0d62db5fef68042cfdd6b2",
+      "markers": [],
+      "panel_brand": null,
+      "observations": 1,
+      "sample": {
+        "path": "samples/v_3c6f8606de0d62db5fef68042cfdd6b2/Information.txt",
+        "sha256": "c2fac992931115613847743a5648a6544e30ad8da6ad8e7ac707c05795006138",
+        "source": "cystack_collection",
+        "sanitized": true
+      }
+    },
+    {
+      "attribution_confidence": "high",
       "distribution_channel": "@BRADMAX",
       "fields": [
         "Computer Name",

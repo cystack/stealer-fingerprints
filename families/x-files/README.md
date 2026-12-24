@@ -21,8 +21,8 @@ X-FILES (XFiles / DeerStealer) là một họ mã độc đánh cắp thông tin
 - Classification / Phân loại: **Known malware family / Họ mã độc đã được định danh**
 - Attribution confidence: **high**
 - Aliases: `X-FILES`, `DeerStealer`, `X-Files Stealer`
-- Variants observed: **3**
-- CyStack observations represented: **74,340**
+- Variants observed: **4**
+- CyStack observations represented: **74,341**
 
 ## What it targets / Mục tiêu thường gặp
 
@@ -53,6 +53,23 @@ shapes.
 XFiles `Information.txt` mang theo banner của bảng điều khiển cùng với các trường thông tin phần cứng và ngôn ngữ hệ thống của nạn nhân. Các biến thể cũ giai đoạn 2021-2022 và phiên bản đổi thương hiệu DeerStealer từ 2024 trở đi có chung tập trường dữ liệu, do đó quy tắc nhận diện họ mã độc này bao phủ cả hai giai đoạn. Một biến thể bị bộ tổng hợp lược bớt, được phát tán lại thông qua dự án Cloud WLFR (`t.me/WichLoveFromR`, `linktr.ee/WLFRcloud`, hỗ trợ `@AltairSupport`), loại bỏ định danh phiên chạy bảng điều khiển `Operation ID:` nhưng vẫn giữ nguyên phần còn lại của tập trường dữ liệu chuẩn XFiles; dấu vân tay cấu trúc dữ liệu bao phủ cả hai cấu trúc.
 
 ## Observed log variants
+
+### `v_3c6f8606de0d62db5fef68042cfdd6b2`
+
+- Format ID: `cs-fatetraffic-xfiles-stripped-stealer`
+- Observed filenames: `Information.txt`
+- Panel brand: -
+- Distribution channel: `@FATETRAFFIC`
+- Attribution confidence: **high**
+- Historical records represented: **1**
+- Representative sample: [open sample](samples/v_3c6f8606de0d62db5fef68042cfdd6b2/Information.txt)
+- Sample SHA-256: `c2fac992931115613847743a5648a6544e30ad8da6ad8e7ac707c05795006138`
+- Sample provenance: CyStack Threat Intelligence collection, scrubbed for public research
+
+Recognition anchors:
+
+- Stable markers: -
+- Field labels: `CPU (Processor`, `Operating System`, `Username`
 
 ### `v_50534f43dad5dd40af4f45fd7559139a`
 
