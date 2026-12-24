@@ -19,8 +19,8 @@ Nhật ký của StealC, một mã độc đánh cắp thông tin. Mã độc gh
 - Classification / Phân loại: **Known malware family / Họ mã độc đã được định danh**
 - Attribution confidence: **high**
 - Aliases: `StealC v1`, `StealC v2`
-- Variants observed: **3**
-- CyStack observations represented: **972,302**
+- Variants observed: **4**
+- CyStack observations represented: **972,303**
 
 ## What it targets / Mục tiêu thường gặp
 
@@ -100,6 +100,23 @@ Recognition anchors:
 
 - Stable markers: -
 - Field labels: `Architecture`, `Computer Name`, `Cores`, `Country`, `CPU`, `Device String`, `Display Resolution`, `GPU`, `HWID`, `IP`, `Keyboards`, `Language`, `Laptop`, `Local Time`, `OS`, `Path`, `RAM`, `Resolution`, `Threads`, `UserName`, `UTC`
+
+### `v_f1aacf0f603651925fb807426cf47ec4`
+
+- Format ID: `cs-fatetraffic-stealc-system-info-stealer`
+- Observed filenames: `system_info.txt`
+- Panel brand: -
+- Distribution channel: `@FATETRAFFIC`
+- Attribution confidence: **high**
+- Historical records represented: **1**
+- Representative sample: [open sample](samples/v_f1aacf0f603651925fb807426cf47ec4/system_info.txt)
+- Sample SHA-256: `91ee256101caa5ad7db8f2ee083871b210612c96ca882e7dd74a234e14872808`
+- Sample provenance: CyStack Threat Intelligence collection, scrubbed for public research
+
+Recognition anchors:
+
+- Stable markers: -
+- Field labels: `Architecture`, `CPU`, `HWID`, `Keyboards`, `Language`, `Laptop`, `Local Time`, `OS`, `UserName`, `UTC`
 
 
 ## MITRE ATT&CK

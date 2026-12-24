@@ -1,0 +1,10 @@
+HWID: <HWID>
+OS: Windows 11
+Architecture: x64
+UserName: <USER>
+	Local Time: 26/03/2026 06:35:15
+	UTC: 7
+Language: en-US
+Keyboards: English (United States)
+Laptop: TRUE
+CPU: 13th Gen Intel(R) Core(TM) i7-1355U

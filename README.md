@@ -18,8 +18,8 @@ Các trang hồ sơ trình bày phần mô tả nghiên cứu, danh mục mục 
 - **162** CyStack tracking names
 - **16** CyStack names mapped to a known parent family
 - **5** log aggregators
-- **285** observed log variants and **285** samples
-- **8,053,039** CyStack observations represented by the retained sample set
+- **286** observed log variants and **286** samples
+- **8,053,040** CyStack observations represented by the retained sample set
 
 The historical-record count is a cumulative lower bound attached to the retained samples, not a live telemetry counter.
 
@@ -82,7 +82,7 @@ The matcher runs locally with Python 3.11+ and has no third-party dependencies.
 | [SantaStealer](families/santa-stealer/) | high | 2 | [2 retained](families/santa-stealer/#observed-log-variants) |
 | [SHub Stealer](families/s-hub-stealer/) | high | 1 | [1 retained](families/s-hub-stealer/#observed-log-variants) |
 | [Snake Keylogger](families/snake-keylogger/) | high | 0 | Metadata only |
-| [StealC](families/steal-c/) | high | 3 | [3 retained](families/steal-c/#observed-log-variants) |
+| [StealC](families/steal-c/) | high | 4 | [4 retained](families/steal-c/#observed-log-variants) |
 | [Stealerium](families/stealerium/) | high | 1 | [1 retained](families/stealerium/#observed-log-variants) |
 | [Storm Stealer](families/storm-stealer/) | high | 1 | [1 retained](families/storm-stealer/#observed-log-variants) |
 | [Vidar](families/vidar/) | high | 12 | [12 retained](families/vidar/#observed-log-variants) |

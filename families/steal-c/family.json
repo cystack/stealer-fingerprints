@@ -177,6 +177,36 @@
         "source": "cystack_collection",
         "sanitized": true
       }
+    },
+    {
+      "attribution_confidence": "high",
+      "distribution_channel": "@FATETRAFFIC",
+      "fields": [
+        "Architecture",
+        "CPU",
+        "HWID",
+        "Keyboards",
+        "Language",
+        "Laptop",
+        "Local Time",
+        "OS",
+        "UserName",
+        "UTC"
+      ],
+      "filenames": [
+        "system_info.txt"
+      ],
+      "format_id": "cs-fatetraffic-stealc-system-info-stealer",
+      "id": "v_f1aacf0f603651925fb807426cf47ec4",
+      "markers": [],
+      "panel_brand": null,
+      "observations": 1,
+      "sample": {
+        "path": "samples/v_f1aacf0f603651925fb807426cf47ec4/system_info.txt",
+        "sha256": "91ee256101caa5ad7db8f2ee083871b210612c96ca882e7dd74a234e14872808",
+        "source": "cystack_collection",
+        "sanitized": true
+      }
     }
   ]
 }
