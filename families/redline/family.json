@@ -85,6 +85,45 @@
   },
   "variants": [
     {
+      "attribution_confidence": "high",
+      "distribution_channel": "@HARMONYLOGS",
+      "fields": [
+        "Admin Group",
+        "Country",
+        "Display Resolution",
+        "Domain Name",
+        "Graphics card",
+        "Installed RAM",
+        "Integrity",
+        "IP",
+        "Keyboard Language",
+        "New subscribers here",
+        "Operation System",
+        "Processor",
+        "System Language",
+        "TimeZone",
+        "User Name",
+        "UserLanguage"
+      ],
+      "filenames": [
+        "UserInformation.txt"
+      ],
+      "format_id": "cs-harmonylogs-redline-system-stealer",
+      "id": "v_0fdc59ee0ad2dd1ff9e260114c611f72",
+      "markers": [
+        "@HARMONYLOGS - BEST LOGS and TRAFFIC!",
+        "HARMONYLOGS"
+      ],
+      "panel_brand": "HARMONYLOGS",
+      "observations": 1,
+      "sample": {
+        "path": "samples/v_0fdc59ee0ad2dd1ff9e260114c611f72/UserInformation.txt",
+        "sha256": "65ad8515d315e5dd1232fdf7c60aec6d2a7d0c3cf19c93a1aaeaed3f2ec5e6c9",
+        "source": "cystack_collection",
+        "sanitized": true
+      }
+    },
+    {
       "id": "v_436a2a6dd26480ac96afbce620412cb2",
       "format_id": "redline",
       "filenames": [

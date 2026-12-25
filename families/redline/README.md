@@ -19,8 +19,8 @@ Các log Redline Stealer chuẩn. Các tệp UserInformation.txt tạo dữ li�
 - Classification / Phân loại: **Known malware family / Họ mã độc đã được định danh**
 - Attribution confidence: **high**
 - Aliases: `RedLine`, `RedLineStealer`
-- Variants observed: **3**
-- CyStack observations represented: **31,305**
+- Variants observed: **4**
+- CyStack observations represented: **31,306**
 
 ## What it targets / Mục tiêu thường gặp
 
@@ -45,6 +45,23 @@ paired with `FileLocation:`. Stripped variants without
 Yếu tố kích hoạt độ tin cậy cao: trường bị lỗi chính tả `Operation System:` đi kèm với `FileLocation:`. Các biến thể đã bị lược bỏ không có `FileLocation:` được theo dõi riêng biệt dưới tên `RedlineLike Stealer`.
 
 ## Observed log variants
+
+### `v_0fdc59ee0ad2dd1ff9e260114c611f72`
+
+- Format ID: `cs-harmonylogs-redline-system-stealer`
+- Observed filenames: `UserInformation.txt`
+- Panel brand: `HARMONYLOGS`
+- Distribution channel: `@HARMONYLOGS`
+- Attribution confidence: **high**
+- Historical records represented: **1**
+- Representative sample: [open sample](samples/v_0fdc59ee0ad2dd1ff9e260114c611f72/UserInformation.txt)
+- Sample SHA-256: `65ad8515d315e5dd1232fdf7c60aec6d2a7d0c3cf19c93a1aaeaed3f2ec5e6c9`
+- Sample provenance: CyStack Threat Intelligence collection, scrubbed for public research
+
+Recognition anchors:
+
+- Stable markers: `@HARMONYLOGS - BEST LOGS and TRAFFIC!`, `HARMONYLOGS`
+- Field labels: `Admin Group`, `Country`, `Display Resolution`, `Domain Name`, `Graphics card`, `Installed RAM`, `Integrity`, `IP`, `Keyboard Language`, `New subscribers here`, `Operation System`, `Processor`, `System Language`, `TimeZone`, `User Name`, `UserLanguage`
 
 ### `v_436a2a6dd26480ac96afbce620412cb2`
 

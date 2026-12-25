@@ -18,8 +18,8 @@ Các trang hồ sơ trình bày phần mô tả nghiên cứu, danh mục mục 
 - **163** CyStack tracking names
 - **17** CyStack names mapped to a known parent family
 - **5** log aggregators
-- **290** observed log variants and **290** samples
-- **8,053,044** CyStack observations represented by the retained sample set
+- **291** observed log variants and **291** samples
+- **8,053,045** CyStack observations represented by the retained sample set
 
 The historical-record count is a cumulative lower bound attached to the retained samples, not a live telemetry counter.
 
@@ -74,7 +74,7 @@ The matcher runs locally with Python 3.11+ and has no third-party dependencies.
 | [PureLogs](families/pure-logs/) | high | 1 | [1 retained](families/pure-logs/#observed-log-variants) |
 | [PXA Stealer](families/pxa-stealer/) | high | 3 | [3 retained](families/pxa-stealer/#observed-log-variants) |
 | [Raccoon](families/raccoon/) | high | 2 | [2 retained](families/raccoon/#observed-log-variants) |
-| [Redline](families/redline/) | high | 3 | [3 retained](families/redline/#observed-log-variants) |
+| [Redline](families/redline/) | high | 4 | [4 retained](families/redline/#observed-log-variants) |
 | [Remus Stealer](families/remus-stealer/) | high | 10 | [10 retained](families/remus-stealer/#observed-log-variants) |
 | [Rhadamanthys](families/rhadamanthys/) | medium | 0 | Metadata only |
 | [RisePro](families/rise-pro/) | medium | 0 | Metadata only |
