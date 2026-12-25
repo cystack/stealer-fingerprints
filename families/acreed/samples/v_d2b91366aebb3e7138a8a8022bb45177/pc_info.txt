@@ -1,0 +1,29 @@
+@HARMONYLOGS - BEST LOGS and TRAFFIC!      
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+
+
+
+🏪 Support: @POESKOMAN 🖤
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+***********************************************
+
+PcName: <HOST>
+Os: Windows 10
+Ip: <IP>
+GPU: [
+RAM: 8108
+ScreenSize: 1366x768
+Arch: x64
+CpuCores: 8
+Country: IT
+City: <LOCATION>
+ZipCode: <LOCATION>
+LocalTime: null
+UserName: <USER>
+Domain: <HOST>
+Hwid: <HWID>

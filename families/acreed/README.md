@@ -18,8 +18,8 @@ Acreed Stealer là một trong số ít họ mã độc đánh cắp thông tin 
 - Classification / Phân loại: **Known malware family / Họ mã độc đã được định danh**
 - Attribution confidence: **high**
 - Aliases: `Acreed Stealer`
-- Variants observed: **2**
-- CyStack observations represented: **224,617**
+- Variants observed: **3**
+- CyStack observations represented: **224,618**
 
 ## What it targets / Mục tiêu thường gặp
 
@@ -77,6 +77,23 @@ Recognition anchors:
 
 - Stable markers: `ArhontCloud`
 - Field labels: `Arch`, `City`, `Country`, `CpuCores`, `Domain`, `GPU`, `Hwid`, `Ip`, `LocalTime`, `Os`, `PcName`, `RAM`, `ScreenSize`, `UserName`, `ZipCode`, `❗️Actual Link`, `💎Buy`
+
+### `v_d2b91366aebb3e7138a8a8022bb45177`
+
+- Format ID: `cs-bradmax-acreed-flat-stealer`
+- Observed filenames: `pc_info.txt`
+- Panel brand: `HARMONYLOGS`
+- Distribution channel: `@HARMONYLOGS`
+- Attribution confidence: **high**
+- Historical records represented: **1**
+- Representative sample: [open sample](samples/v_d2b91366aebb3e7138a8a8022bb45177/pc_info.txt)
+- Sample SHA-256: `aaf142ddea671165dd1d1fc521c64a3bbcd7d309a6bb177e1b17ec278927ecf8`
+- Sample provenance: CyStack Threat Intelligence collection, scrubbed for public research
+
+Recognition anchors:
+
+- Stable markers: `@HARMONYLOGS - BEST LOGS and TRAFFIC!`, `HARMONYLOGS`
+- Field labels: `Arch`, `City`, `Country`, `CpuCores`, `Domain`, `GPU`, `Hwid`, `Ip`, `LocalTime`, `Os`, `PcName`, `RAM`, `ScreenSize`, `UserName`, `ZipCode`, `🏪 Support`
 
 
 ## MITRE ATT&CK
