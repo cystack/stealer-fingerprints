@@ -21,8 +21,8 @@ X-FILES (XFiles / DeerStealer) là một họ mã độc đánh cắp thông tin
 - Classification / Phân loại: **Known malware family / Họ mã độc đã được định danh**
 - Attribution confidence: **high**
 - Aliases: `X-FILES`, `DeerStealer`, `X-Files Stealer`
-- Variants observed: **4**
-- CyStack observations represented: **74,341**
+- Variants observed: **5**
+- CyStack observations represented: **74,342**
 
 ## What it targets / Mục tiêu thường gặp
 
@@ -124,6 +124,23 @@ Recognition anchors:
 
 - Stable markers: -
 - Field labels: `Operation ID`, `Processed parts`
+
+### `v_db8d2b950b48b3135ab8bcfa59d8d1ca`
+
+- Format ID: `cs-fatetraffic-xfiles-stripped-stealer`
+- Observed filenames: `Information.txt`
+- Panel brand: `HARMONYLOGS`
+- Distribution channel: `@HARMONYLOGS`
+- Attribution confidence: **high**
+- Historical records represented: **1**
+- Representative sample: [open sample](samples/v_db8d2b950b48b3135ab8bcfa59d8d1ca/Information.txt)
+- Sample SHA-256: `5c9290cd9e61b579bafb79d68a485802fea0a9db51bdb62c39ffc1f7d032375c`
+- Sample provenance: CyStack Threat Intelligence collection, scrubbed for public research
+
+Recognition anchors:
+
+- Stable markers: `@HARMONYLOGS - BEST LOGS and TRAFFIC!`, `HARMONYLOGS`
+- Field labels: `Country`, `CPU (Processor`, `IP`, `New subscribers here`, `Operating System`, `Username`
 
 
 ## MITRE ATT&CK
