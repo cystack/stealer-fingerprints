@@ -12,14 +12,14 @@ Các trang hồ sơ trình bày phần mô tả nghiên cứu, danh mục mục 
 
 ## Corpus at a glance
 
-- **229** research profiles
+- **230** research profiles
 - **42** known malware families
 - **3** observed self-labels without independent family attribution
 - **163** CyStack tracking names
-- **16** CyStack names mapped to a known parent family
+- **17** CyStack names mapped to a known parent family
 - **5** log aggregators
-- **287** observed log variants and **287** samples
-- **8,053,041** CyStack observations represented by the retained sample set
+- **288** observed log variants and **288** samples
+- **8,053,042** CyStack observations represented by the retained sample set
 
 The historical-record count is a cumulative lower bound attached to the retained samples, not a live telemetry counter.
 
@@ -265,7 +265,7 @@ The matcher runs locally with Python 3.11+ and has no third-party dependencies.
 | [PyInfo Stealer](families/py-info-stealer/) | unknown | 1 | [1 retained](families/py-info-stealer/#observed-log-variants) |
 | [RedlineLike Stealer](families/redline-like-stealer/) | unknown | 9 | [9 retained](families/redline-like-stealer/#observed-log-variants) |
 
-### Mapped family variants (16)
+### Mapped family variants (17)
 
 | Profile | Confidence | Variants | Sample status |
 |---|---|---:|---|
@@ -281,6 +281,7 @@ The matcher runs locally with Python 3.11+ and has no third-party dependencies.
 | [CSLogsTesterStealer](families/cs-logs-tester-stealer/) → [vidar](families/vidar/) | medium | 1 | [1 retained](families/cs-logs-tester-stealer/#observed-log-variants) |
 | [CSPrimoCloudStealer](families/cs-primo-cloud-stealer/) → [redline](families/redline/) | high | 1 | [1 retained](families/cs-primo-cloud-stealer/#observed-log-variants) |
 | [CSRedhiveStealer](families/cs-redhive-stealer/) → [lumma](families/lumma/) | high | 1 | [1 retained](families/cs-redhive-stealer/#observed-log-variants) |
+| [CSRedlineSupportStrippedStealer](families/cs-redline-support-stripped-stealer/) → [redline](families/redline/) | high | 1 | [1 retained](families/cs-redline-support-stripped-stealer/#observed-log-variants) |
 | [CSSlurmCloudSupportPhemedroneStealer](families/cs-slurm-cloud-support-phemedrone-stealer/) → [phemedrone](families/phemedrone/) | high | 1 | [1 retained](families/cs-slurm-cloud-support-phemedrone-stealer/#observed-log-variants) |
 | [CSSlurmCloudSupportWhiteSnakeStealer](families/cs-slurm-cloud-support-white-snake-stealer/) → [white-snake](families/white-snake/) | high | 1 | [1 retained](families/cs-slurm-cloud-support-white-snake-stealer/#observed-log-variants) |
 | [CSSnatchCloudRedlineStealer](families/cs-snatch-cloud-redline-stealer/) → [redline](families/redline/) | high | 1 | [1 retained](families/cs-snatch-cloud-redline-stealer/#observed-log-variants) |
