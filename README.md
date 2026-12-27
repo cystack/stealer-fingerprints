@@ -12,14 +12,14 @@ Các trang hồ sơ trình bày phần mô tả nghiên cứu, danh mục mục 
 
 ## Corpus at a glance
 
-- **231** research profiles
+- **232** research profiles
 - **42** known malware families
 - **3** observed self-labels without independent family attribution
-- **164** CyStack tracking names
+- **165** CyStack tracking names
 - **17** CyStack names mapped to a known parent family
 - **5** log aggregators
-- **292** observed log variants and **292** samples
-- **8,053,046** CyStack observations represented by the retained sample set
+- **293** observed log variants and **293** samples
+- **8,053,047** CyStack observations represented by the retained sample set
 
 The historical-record count is a cumulative lower bound attached to the retained samples, not a live telemetry counter.
 
@@ -97,7 +97,7 @@ The matcher runs locally with Python 3.11+ and has no third-party dependencies.
 | [Rivas Stealer](families/rivas-stealer/) | unknown | 1 | [1 retained](families/rivas-stealer/#observed-log-variants) |
 | [Snake Stealer](families/snake-stealer/) | unknown | 1 | [1 retained](families/snake-stealer/#observed-log-variants) |
 
-### CyStack tracking names (164)
+### CyStack tracking names (165)
 
 | Profile | Confidence | Variants | Sample status |
 |---|---|---:|---|
@@ -193,6 +193,7 @@ The matcher runs locally with Python 3.11+ and has no third-party dependencies.
 | [CSHostHwidStealer](families/cs-host-hwid-stealer/) | unknown | 1 | [1 retained](families/cs-host-hwid-stealer/#observed-log-variants) |
 | [CSImportantFilesOnlyStealer](families/cs-important-files-only-stealer/) | unknown | 0 | Metadata only |
 | [CSInfoNetworkSectionStealer](families/cs-info-network-section-stealer/) | unknown | 0 | Metadata only |
+| [CSInlineTimeSaveLogStealer](families/cs-inline-time-save-log-stealer/) | unknown | 1 | [1 retained](families/cs-inline-time-save-log-stealer/#observed-log-variants) |
 | [CSInternalIpStealer](families/cs-internal-ip-stealer/) | unknown | 0 | Metadata only |
 | [CSInzExtStealer](families/cs-inz-ext-stealer/) | unknown | 1 | [1 retained](families/cs-inz-ext-stealer/#observed-log-variants) |
 | [CSJohnDoeProjectStealer](families/cs-john-doe-project-stealer/) | unknown | 0 | Metadata only |

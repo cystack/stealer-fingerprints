@@ -1,0 +1,128 @@
+{
+  "aliases": [
+    "Inline single-line Time Save Log panel"
+  ],
+  "attack_techniques": [
+    {
+      "id": "T1555",
+      "name": "Credentials from Password Stores"
+    },
+    {
+      "id": "T1555.003",
+      "name": "Credentials from Web Browsers"
+    },
+    {
+      "id": "T1539",
+      "name": "Steal Web Session Cookie"
+    },
+    {
+      "id": "T1005",
+      "name": "Data from Local System"
+    },
+    {
+      "id": "T1082",
+      "name": "System Information Discovery"
+    },
+    {
+      "id": "T1033",
+      "name": "System Owner/User Discovery"
+    },
+    {
+      "id": "T1016",
+      "name": "System Network Configuration Discovery"
+    },
+    {
+      "id": "T1124",
+      "name": "System Time Discovery"
+    },
+    {
+      "id": "T1518.001",
+      "name": "Security Software Discovery"
+    }
+  ],
+  "attribution_confidence": "unknown",
+  "classification": "cystack_named",
+  "description": "CSInlineTimeSaveLogStealer is a CyStack-coined identifier for\nan inline single-line `System.txt` device dossier observed in\nmulti-builder Telegram reseller packs. It belongs to the same\n`Time Save Log:` panel lineage as several related dossiers, but\nthis re-up is rendered with every inter-word space and record\nbreak stripped, collapsing the whole report onto one physical\nline. The field vocabulary opens with a bare `Version:`\noperating-system product and build string (the OS line is not\nbulleted and carries no `OS Version` label), followed by\n`System Installed:` (ISO install date), `Local Date:` (European\ndot-date), `Time Zone:`, `Computer:`, `User:`, `Language:`,\n`Anti Virus:`, a short numeric `HWID:`, `RAM Size:` with a\nspaced unit, a `CPU Name:` product string paired with\n`CPU Threads:` and `CPU Cores:`, `GPU:`, `Display resolution:`,\n`IP Address:`, `Time Save Log:` (ISO save timestamp) and\n`Country:`.\n\nThe presence of a `CPU Name:` product line and a bare\nun-bulleted `Version:` OS header distinguishes this shape from\nthe dash-bullet relatives in the lineage, which bullet every\nfield, omit the CPU product name, and either leave the OS slot\nempty or carry a labelled `OS Version` line instead. The reship\nhandle appears in the victim-folder path, and the same shape is\nobserved under the same reseller pack family that re-ships many\ndistinct builders in a collapsed one-line form.\n\nFamily attribution is provisional pending a published\nthreat-intel mapping. No surveyed curated vendor or community\ncatalogue documents a family emitting this `Time Save Log:`\nvocabulary, and the reship handle carries no independent\nattestation. The CPU split pairs a product name with separate\ncore and thread counts rather than the canonical Lumma\nfour-key split, so a Lumma attribution is not supported;\ncanonical Redline and Vidar vocabulary (`Operation System:`\ntypo, `MachineID` UUID, `AV:`) is also absent.",
+  "detection_notes": "The report arrives as one physical line with all whitespace\nand record breaks removed, so word boundaries are gone. The\nreliable anchors are the collapsed label substrings\n`TimeSaveLog:`, `AntiVirus:`, `CPUName:` and a leading or\ndash-preceded `Version:`. Bodies that keep a dash-bullet\nlayout, a labelled `OS Version` line, a `Lid:` plus\n`Configuration:` preamble, or a `Secret StarLink` brand footer\nbelong to a sibling profile and are excluded so the inline form\nnever overlaps a bulleted sibling. A `Version: Russia 34`\nself-watermark or a russia34 panel domain also excludes the\nbody.",
+  "id": "cs-inline-time-save-log-stealer",
+  "name": "CSInlineTimeSaveLogStealer",
+  "related_families": [],
+  "sources": [],
+  "typical_targets": [
+    "Browser saved credentials and cookies",
+    "Crypto wallet extensions and desktop clients",
+    "System hardware and locale inventory"
+  ],
+  "localizations": {
+    "vi": {
+      "description": "CSInlineTimeSaveLogStealer là tên định danh do CyStack đặt cho một báo cáo hồ sơ thiết bị dạng một dòng, được rút gọn (inline single-line) `System.txt` quan sát thấy trong các gói bán lại đa trình đóng gói (multi-builder) trên Telegram. Dấu vết này thuộc cùng dòng họ panel `Time Save Log:` với nhiều hồ sơ liên quan khác, nhưng bản re-up này được trình bày với mọi khoảng trắng giữa các từ và ký tự xuống dòng bị loại bỏ, nén toàn bộ báo cáo thành một dòng vật lý duy nhất. Từ vựng trường dữ liệu bắt đầu bằng một chuỗi sản phẩm và chuỗi số build hệ điều hành `Version:` trần (dòng OS không có dấu gạch đầu dòng và không mang nhãn `OS Version`), tiếp theo là `System Installed:` (ngày cài đặt theo chuẩn ISO), `Local Date:` (ngày theo định dạng châu Âu dùng dấu chấm), `Time Zone:`, `Computer:`, `User:`, `Language:`, `Anti Virus:`, một `HWID:` dạng số ngắn, `RAM Size:` với đơn vị có khoảng trắng, một chuỗi sản phẩm `CPU Name:` đi kèm `CPU Threads:` và `CPU Cores:`, `GPU:`, `Display resolution:`, `IP Address:`, `Time Save Log:` (dấu thời gian lưu theo chuẩn ISO) và `Country:`.\n\nSự xuất hiện của dòng sản phẩm `CPU Name:` và tiêu đề OS `Version:` trần không có dấu gạch đầu dòng giúp phân biệt cấu trúc dữ liệu này với các cấu trúc dữ liệu liên quan dùng dấu gạch đầu dòng (dash-bullet) trong cùng dòng họ, vốn đánh dấu gạch đầu dòng cho mọi trường, bỏ qua tên sản phẩm CPU, và hoặc để trống ô OS hoặc mang dòng `OS Version` có nhãn thay thế. Handle reship xuất hiện trong đường dẫn thư mục nạn nhân, và cùng cấu trúc dữ liệu này được quan sát thấy trong cùng dòng họ gói bán lại vốn tái phát hành nhiều trình đóng gói (builder) khác nhau dưới dạng một dòng bị nén.\n\nViệc quy kết họ mã độc vẫn mang tính tạm thời, chờ một ánh xạ thông tin tình báo về mối đe dọa được công bố. Không có danh mục được tuyển chọn nào từ nhà cung cấp hoặc cộng đồng được khảo sát ghi nhận một họ mã độc tạo dữ liệu đầu ra với từ vựng `Time Save Log:` này, và handle reship không mang theo bất kỳ xác thực độc lập nào. Cách tách CPU ghép một tên sản phẩm với số nhân và số luồng riêng biệt thay vì cách tách bốn khóa đặc trưng của Lumma, do đó việc quy kết cho Lumma không được hỗ trợ; từ vựng đặc trưng của Redline và Vidar (lỗi chính tả `Operation System:`, UUID `MachineID`, `AV:`) cũng không xuất hiện.",
+      "typical_targets": [
+        "Thông tin xác thực và cookie đã lưu trên trình duyệt",
+        "Tiện ích mở rộng và ứng dụng desktop ví tiền mã hóa",
+        "Thông tin phần cứng hệ thống và thiết lập vùng miền"
+      ],
+      "detection_notes": "Báo cáo xuất hiện dưới dạng một dòng vật lý duy nhất với toàn bộ khoảng trắng và ký tự xuống dòng bị loại bỏ, do đó ranh giới giữa các từ không còn tồn tại. Các điểm neo đáng tin cậy là các chuỗi nhãn đã bị nén `TimeSaveLog:`, `AntiVirus:`, `CPUName:` và một `Version:` ở đầu dòng hoặc đứng sau dấu gạch ngang. Các nội dung vẫn giữ bố cục dạng gạch đầu dòng (dash-bullet), một dòng `OS Version` có nhãn, phần mở đầu gồm `Lid:` cộng với `Configuration:`, hoặc chân trang thương hiệu `Secret StarLink` đều thuộc một hồ sơ liên quan khác và bị loại trừ để đảm bảo cấu trúc dạng inline này không bao giờ trùng lặp với hồ sơ liên quan dùng dấu gạch đầu dòng. Dấu watermark tự đánh dấu `Version: Russia 34` hoặc tên miền panel russia34 cũng loại trừ nội dung đó.",
+      "attack_techniques": [
+        {
+          "id": "T1555",
+          "name": "Thông tin xác thực từ kho mật khẩu"
+        },
+        {
+          "id": "T1555.003",
+          "name": "Thông tin xác thực từ trình duyệt web"
+        },
+        {
+          "id": "T1539",
+          "name": "Đánh cắp cookie phiên web"
+        },
+        {
+          "id": "T1005",
+          "name": "Dữ liệu từ hệ thống cục bộ"
+        },
+        {
+          "id": "T1082",
+          "name": "Dò tìm thông tin hệ thống"
+        },
+        {
+          "id": "T1033",
+          "name": "Xác định chủ sở hữu/người dùng hệ thống"
+        },
+        {
+          "id": "T1016",
+          "name": "Dò tìm cấu hình mạng hệ thống"
+        },
+        {
+          "id": "T1124",
+          "name": "Xác định thời gian hệ thống"
+        },
+        {
+          "id": "T1518.001",
+          "name": "Dò tìm phần mềm bảo mật"
+        }
+      ]
+    }
+  },
+  "variants": [
+    {
+      "attribution_confidence": "unknown",
+      "distribution_channel": null,
+      "fields": [
+        "Version"
+      ],
+      "filenames": [
+        "System.txt"
+      ],
+      "format_id": "cs-inline-time-save-log-stealer",
+      "id": "v_e2f9892d79731f9e20a421efae097639",
+      "markers": [],
+      "panel_brand": null,
+      "observations": 1,
+      "sample": {
+        "path": "samples/v_e2f9892d79731f9e20a421efae097639/System.txt",
+        "sha256": "5a0dc3474146e5728ec3a9d914f02dda57b45a3e50453c0a16cf706fd8297e96",
+        "source": "cystack_collection",
+        "sanitized": true
+      }
+    }
+  ]
+}

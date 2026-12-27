@@ -1,0 +1,1 @@
+Version:Windows10Home(10.0.26300)x64-SystemInstalled:2026-05-23-LocalDate:12.11.202618:54:15-TimeZone:UTC-5-Computer:PPC-User:sebas-Language:en-US-AntiVirus:WindowsDefender-HWID:4ea9ebd8-RAMSize:8GB-CPUName:AMDRyzen57520UwithRadeonGraphics-CPUThreads:8-CPUCores:4-GPU:AMDRadeon(TM)Graphics-Displayresolution:1920x1080-IPAddress:<IP>-TimeSaveLog:2026-11-1300:54:20-Country:US
