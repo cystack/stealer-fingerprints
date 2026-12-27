@@ -12,14 +12,14 @@ Các trang hồ sơ trình bày phần mô tả nghiên cứu, danh mục mục 
 
 ## Corpus at a glance
 
-- **230** research profiles
+- **231** research profiles
 - **42** known malware families
 - **3** observed self-labels without independent family attribution
-- **163** CyStack tracking names
+- **164** CyStack tracking names
 - **17** CyStack names mapped to a known parent family
 - **5** log aggregators
-- **291** observed log variants and **291** samples
-- **8,053,045** CyStack observations represented by the retained sample set
+- **292** observed log variants and **292** samples
+- **8,053,046** CyStack observations represented by the retained sample set
 
 The historical-record count is a cumulative lower bound attached to the retained samples, not a live telemetry counter.
 
@@ -97,7 +97,7 @@ The matcher runs locally with Python 3.11+ and has no third-party dependencies.
 | [Rivas Stealer](families/rivas-stealer/) | unknown | 1 | [1 retained](families/rivas-stealer/#observed-log-variants) |
 | [Snake Stealer](families/snake-stealer/) | unknown | 1 | [1 retained](families/snake-stealer/#observed-log-variants) |
 
-### CyStack tracking names (163)
+### CyStack tracking names (164)
 
 | Profile | Confidence | Variants | Sample status |
 |---|---|---:|---|
@@ -202,6 +202,7 @@ The matcher runs locally with Python 3.11+ and has no third-party dependencies.
 | [CSLcidBracketStealer](families/cs-lcid-bracket-stealer/) | unknown | 1 | [1 retained](families/cs-lcid-bracket-stealer/#observed-log-variants) |
 | [CSLeakClickCloudCookiesStealer](families/cs-leak-click-cloud-cookies-stealer/) | unknown | 0 | Metadata only |
 | [CSLoginsPathStealer](families/cs-logins-path-stealer/) | unknown | 0 | Metadata only |
+| [CSMacBareAgentIdStealer](families/cs-mac-bare-agent-id-stealer/) | unknown | 1 | [1 retained](families/cs-mac-bare-agent-id-stealer/#observed-log-variants) |
 | [CSMacBareGeoStealer](families/cs-mac-bare-geo-stealer/) | unknown | 1 | [1 retained](families/cs-mac-bare-geo-stealer/#observed-log-variants) |
 | [CSMacKeychainPassStealer](families/cs-mac-keychain-pass-stealer/) | unknown | 1 | [1 retained](families/cs-mac-keychain-pass-stealer/#observed-log-variants) |
 | [CSMacUserinfoStealer](families/cs-mac-userinfo-stealer/) | unknown | 1 | [1 retained](families/cs-mac-userinfo-stealer/#observed-log-variants) |

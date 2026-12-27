@@ -1,0 +1,15 @@
+Build Tag: lom1
+External IP: <IP>
+Country: MN
+System Info
+Username: <USER>
+Agent ID: 8cd7317828f94c2e
+Hostname: <HOST>
+OS Version: 26.5.2
+Timezone: America/Los_Angeles
+Languages: ["en-MN","mn-MN"]
+Hardware:
+    GPU: Apple M4 Pro
+    CPU Cores: 12
+    RAM: 24 GB
+    Screen: 1512x982

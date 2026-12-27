@@ -1,0 +1,138 @@
+{
+  "aliases": [
+    "Banner-stripped @ArhontNEW macOS System.txt",
+    "Secret StarLink Build-Tag + Agent-ID macOS panel",
+    "Framing-less compact macOS Build Tag / Agent ID dossier"
+  ],
+  "attack_techniques": [
+    {
+      "id": "T1082",
+      "name": "System Information Discovery"
+    },
+    {
+      "id": "T1033",
+      "name": "System Owner/User Discovery"
+    },
+    {
+      "id": "T1016",
+      "name": "System Network Configuration Discovery"
+    },
+    {
+      "id": "T1124",
+      "name": "System Time Discovery"
+    },
+    {
+      "id": "T1005",
+      "name": "Data from Local System"
+    }
+  ],
+  "attribution_confidence": "unknown",
+  "classification": "cystack_named",
+  "description": "CSMacBareAgentIdStealer is a CyStack-coined identifier for a\nframing-banner-stripped macOS `System.txt` panel observed\ninside `Secret StarLink #<N> (TG @ArhontNEW).rar` reseller\npacks at `Secret StarLink #<N> (TG @ArhontNEW)/[<CC>]<IPv4> (TG @ArhontNEW)/System.txt` victim folders.\n\nThe body is the same compact custom-harvester dossier the\nsibling `CSBugattiCloudMacStealer` and\n`CSBradMaxAgentIdMacStealer` parsers claim: a `Build Tag:` /\n`External IP:` / `Country:` pre-geo block, a bare `System Info` sub-header, an identity block carrying the distinctive\n`Agent ID: <16-hex>` per-victim session identifier plus\n`Username:`, `Hostname:` (Bonjour `<name>.local`),\nbare-semver `OS Version:`, IANA `Timezone:`, and JSON-array\n`Languages:`, and a terse `Hardware:` block with four\n4-space-indented children (`GPU:`, `CPU Cores:`, `RAM: <N> GB`, `Screen: <WxH>`). It is stripped of the `=== System Info ===` triple-equals framing line that both sibling\nparsers require on the first body line, and carries no `SHub Stealer` self-identification banner.\n\nThe terse four-field `Hardware:` block plus the plaintext\n`Agent ID:` 16-hex line diverge sharply from every\nregistered macOS stealer: SHub, Phexia, MacSync / mac.c,\nCthulhu, AMOS, Banshee, and Odyssey all ship the verbose\n`system_profiler SPSoftwareDataType` / `SPHardwareDataType`\n/ `SPDisplaysDataType` output with `System Software Overview` / `Hardware Overview` / `Model Identifier` /\n`Chip` / `Hardware UUID` / `Serial Number` wrappers. The\ncompact builder indicates a lightweight custom harvester\nrather than a `system_profiler` pipe.\n\nFamily attribution stays CyStack-coined (Case C) pending a\npublished mapping. The compact `Build Tag` + `Agent ID` +\nterse `Hardware:` macOS builder is not attributed by any\ncurated CTI vendor or community catalogue (same survey\noutcome documented for the sibling `CSBugattiCloudMacStealer`\nand `CSBradMaxAgentIdMacStealer` parsers, which cover the\nbanner-bearing variants of this builder redistributed by\nother Telegram channels). HEROIC darkhive-breaches attests\nthe `@ArhontNEW` / `Secret StarLink` log-reseller portfolio\nbut names only the distributor, not the underlying stealer\nfamily.",
+  "detection_notes": "Fingerprint requires the `Build Tag:` AND `Agent ID:` body\nkeys AND the absence of the `=== System Info ===` framing\nline AND the absence of the `SHub Stealer` banner literal.\nThe two positive anchors admit the compact-body builder;\nthe two negative anchors defer every framing-banner-bearing\nsample to the SHub / Bugatti / BRADMAX parsers so dispatch\nstays deterministic regardless of registration order. The\n`Agent ID:` 16-hex value is a per-victim session pivot; the\n`Build Tag:` short code buckets samples by panel build.",
+  "id": "cs-mac-bare-agent-id-stealer",
+  "name": "CSMacBareAgentIdStealer",
+  "observed_channels": [
+    "https://t.me/ArhontNEW"
+  ],
+  "related_families": [
+    "cs-bugatti-cloud-mac-stealer",
+    "cs-brad-max-agent-id-mac-stealer",
+    "cs-mac-bare-geo-stealer",
+    "s-hub-stealer",
+    "mac-sync"
+  ],
+  "sources": [],
+  "typical_targets": [
+    "Panel build tag",
+    "Per-victim session identifier (`Agent ID:` 16-hex)",
+    "Victim public IP and 2-letter country code",
+    "macOS user account name",
+    "Bonjour-style fully qualified local hostname",
+    "macOS semantic version",
+    "IANA timezone identifier",
+    "BCP-47 locale list",
+    "GPU product name, CPU core count",
+    "Installed RAM (GB)",
+    "Primary display resolution"
+  ],
+  "localizations": {
+    "vi": {
+      "description": "CSMacBareAgentIdStealer là một định danh do CyStack đặt tên cho một bảng điều khiển (panel) macOS `System.txt` đã bị tước bỏ banner khung, được quan sát bên trong các gói bán lại `Secret StarLink #<N> (TG @ArhontNEW).rar` tại các thư mục nạn nhân `Secret StarLink #<N> (TG @ArhontNEW)/[<CC>]<IPv4> (TG @ArhontNEW)/System.txt`.\n\nPhần thân là cùng một \"hồ sơ\" (dossier) harvester tùy chỉnh dạng gọn mà các bộ phân tích (parser) liên quan `CSBugattiCloudMacStealer` và `CSBradMaxAgentIdMacStealer` cũng tuyên bố: một khối pre-geo `Build Tag:` / `External IP:` / `Country:`, một tiêu đề phụ `System Info` trần trụi, một khối danh tính mang định danh phiên theo từng nạn nhân `Agent ID: <16-hex>` đặc trưng cùng với `Username:`, `Hostname:` (Bonjour `<name>.local`), phiên bản semver trần `OS Version:`, múi giờ IANA `Timezone:`, và mảng JSON `Languages:`, cùng một khối `Hardware:` ngắn gọn với bốn thành phần con thụt lề 4 khoảng trắng (`GPU:`, `CPU Cores:`, `RAM: <N> GB`, `Screen: <WxH>`). Mẫu này đã bị tước bỏ dòng khung ba dấu bằng `=== System Info ===` mà cả hai bộ phân tích liên quan yêu cầu phải có ở dòng đầu tiên của phần thân, và không mang banner tự nhận diện `SHub Stealer`.\n\nKhối `Hardware:` ngắn gọn với bốn trường cùng với dòng `Agent ID:` 16 ký tự hex dạng văn bản thuần khác biệt rõ rệt so với mọi mã độc đánh cắp thông tin macOS đã được đăng ký: SHub, Phexia, MacSync / mac.c, Cthulhu, AMOS, Banshee và Odyssey đều tạo dữ liệu đầu ra dạng `system_profiler SPSoftwareDataType` / `SPHardwareDataType` / `SPDisplaysDataType` chi tiết với các khung bọc `System Software Overview` / `Hardware Overview` / `Model Identifier` / `Chip` / `Hardware UUID` / `Serial Number`. Trình xây dựng (builder) gọn nhẹ này cho thấy đây là một harvester tùy chỉnh nhẹ, không phải một luồng dữ liệu `system_profiler`.\n\nViệc quy kết họ mã độc vẫn do CyStack đặt tên (Case C) cho đến khi có bản ánh xạ được công bố chính thức. Trình xây dựng macOS gọn nhẹ kết hợp `Build Tag` + `Agent ID` + khối `Hardware:` ngắn gọn không được bất kỳ nhà cung cấp hay danh mục cộng đồng CTI nào quy kết (kết quả khảo sát tương tự cũng được ghi nhận đối với các bộ phân tích liên quan `CSBugattiCloudMacStealer` và `CSBradMaxAgentIdMacStealer`, vốn bao phủ các biến thể mang banner của trình xây dựng này được phân phối lại bởi các kênh Telegram khác). HEROIC darkhive-breaches xác nhận danh mục bán lại nhật ký `@ArhontNEW` / `Secret StarLink` nhưng chỉ nêu tên đối tượng phân phối, chứ không nêu tên họ mã độc đánh cắp thông tin bên dưới.",
+      "typical_targets": [
+        "Thẻ phiên bản build của panel",
+        "Định danh phiên theo từng nạn nhân (`Agent ID:` 16 ký tự hex)",
+        "Địa chỉ IP công cộng của nạn nhân và mã quốc gia gồm 2 ký tự",
+        "Tên tài khoản người dùng macOS",
+        "Tên máy cục bộ đầy đủ theo định dạng Bonjour",
+        "Phiên bản macOS dạng semantic",
+        "Định danh múi giờ IANA",
+        "Danh sách locale theo BCP-47",
+        "Tên sản phẩm GPU, số nhân CPU",
+        "Dung lượng RAM đã cài đặt (GB)",
+        "Độ phân giải màn hình chính"
+      ],
+      "detection_notes": "Việc nhận diện dấu vết đòi hỏi phải có cả hai khóa thân dữ liệu `Build Tag:` VÀ `Agent ID:`, VÀ không có dòng khung `=== System Info ===`, VÀ không có chuỗi literal banner `SHub Stealer`. Hai mỏ neo (anchor) dương tính cho phép xác nhận trình xây dựng dạng thân gọn này; hai mỏ neo âm tính sẽ chuyển mọi mẫu có mang banner khung sang các bộ phân tích SHub / Bugatti / BRADMAX, nhờ đó việc phân luồng (dispatch) luôn mang tính xác định bất kể thứ tự đăng ký. Giá trị `Agent ID:` 16 ký tự hex là điểm xoay (pivot) phiên theo từng nạn nhân; mã ngắn `Build Tag:` phân nhóm các mẫu theo phiên bản build của panel.",
+      "attack_techniques": [
+        {
+          "id": "T1082",
+          "name": "Dò tìm thông tin hệ thống"
+        },
+        {
+          "id": "T1033",
+          "name": "Xác định chủ sở hữu/người dùng hệ thống"
+        },
+        {
+          "id": "T1016",
+          "name": "Dò tìm cấu hình mạng hệ thống"
+        },
+        {
+          "id": "T1124",
+          "name": "Xác định thời gian hệ thống"
+        },
+        {
+          "id": "T1005",
+          "name": "Dữ liệu từ hệ thống cục bộ"
+        }
+      ]
+    }
+  },
+  "variants": [
+    {
+      "attribution_confidence": "unknown",
+      "distribution_channel": null,
+      "fields": [
+        "Agent ID",
+        "Build Tag",
+        "Country",
+        "CPU Cores",
+        "External IP",
+        "GPU",
+        "Hardware",
+        "Hostname",
+        "Languages",
+        "OS Version",
+        "RAM",
+        "Screen",
+        "Timezone",
+        "Username"
+      ],
+      "filenames": [
+        "System.txt"
+      ],
+      "format_id": "cs-mac-bare-agent-id-stealer",
+      "id": "v_a8e2feb86c05a482eadc3692bead1517",
+      "markers": [
+        "Hardware:"
+      ],
+      "panel_brand": null,
+      "observations": 1,
+      "sample": {
+        "path": "samples/v_a8e2feb86c05a482eadc3692bead1517/System.txt",
+        "sha256": "f42525097599e6d97e31eaf3822f495d1fd2e24abd7c4296b79871aaf5702e98",
+        "source": "cystack_collection",
+        "sanitized": true
+      }
+    }
+  ]
+}
