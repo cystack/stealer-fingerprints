@@ -1,0 +1,160 @@
+--------------Begin--------------
+IP-> <IP>
+ID-> <SECRET>
+COUNTRY-> US
+ACC-> U000055
+INF-> System
+VER-> Stealer: 813
+~~~~~~~~~~~~~~~~~
+System Info:
+User: <USER>
+OS: Windows 10 (Version 10.0, Build 26100, 64-bit Edition)
+Computer: <HOST>
+Local_Country: United States
+Country_short: US
+Country_long: United States of America
+Region: <LOCATION>
+City: <LOCATION>
+Isp: <ISP>
+Domain: <HOST>
+Zipcode: <LOCATION>
+TimezoneEx: -08:00
+Language: English
+Time: 3/22/2026 3:50:21 AM
+Desktop: 1536x864x32
+Uptime: 8d 18h 10m
+HDDs: C(686432mb/975676mb) 
+Browsers: 
+
+Chrome=146.0.7680.81
+Edge=146.0.3856.62
+
+Processes: 
+
+C:\Program Files\McAfee\WebAdvisor\uihost.exe
+C:\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe
+C:\Windows\System32\ETDCtrl.exe
+C:\Windows\System32\sihost.exe
+C:\Windows\System32\svchost.exe
+C:\Windows\System32\taskhostw.exe
+C:\Program Files (x86)\McAfee Security Scan\4.2.790\SSScheduler.exe
+C:\Program Files (x86)\McAfee Security Scan\4.2.790\McUpdaterModule.exe
+C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\CrossDeviceResume.exe
+C:\Windows\System32\SECOCL64.exe
+C:\Windows\System32\conhost.exe
+C:\Program Files\WindowsApps\MicrosoftWindows.CrossDevice_1.26012.79.0_x64__cw5n1h2txyewy\CrossDeviceService.exe
+C:\Program Files (x86)\NVIDIA Corporation\NvNode\NVIDIA Web Helper.exe
+C:\Program Files\WindowsApps\MicrosoftWindows.Client.WebExperience_526.1202.40.0_x64__cw5n1h2txyewy\Dashboard\Widgets.exe
+C:\Windows\System32\RuntimeBroker.exe
+C:\Windows\System32\wbem\unsecapp.exe
+C:\Windows\System32\SecurityHealthSystray.exe
+C:\Windows\System32\DriverStore\FileRepository\realtekservice.inf_amd64_93b97298f3033851\RtkAudUService64.exe
+C:\Program Files\WindowsApps\AD2F1837.HPSystemEventUtility_<IP>_x64__v10z8vjag6ke6\SystemEventUtility\HPSystemEventUtilityBackground.exe
+C:\Program Files\HP\HP Media Network\HPMediaNetwork.exe
+C:\Program Files\Adobe\Acrobat DC\Acrobat\AdobeCollabSync.exe
+C:\Program Files\WindowsApps\AdvancedMicroDevicesInc-2.AMDRadeonSoftware_10.23.19012.0_x64__0a9344xs7nr4m\radeonsoftware\RadeonSoftware.exe
+C:\Program Files\WindowsApps\AdvancedMicroDevicesInc-2.AMDRadeonSoftware_10.23.19012.0_x64__0a9344xs7nr4m\radeonsoftware\cncmd.exe
+C:\Program Files\WindowsApps\AdvancedMicroDevicesInc-2.AMDRadeonSoftware_10.23.19012.0_x64__0a9344xs7nr4m\radeonsoftware\AMDRSServ.exe
+C:\Program Files\Common Files\McAfee\ModuleCore\ModuleCoreService.exe
+C:\Program Files\WindowsApps\Microsoft.WidgetsPlatformRuntime_<IP>_x64__8wekyb3d8bbwe\WidgetService\WidgetService.exe
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.97\msedgewebview2.exe
+C:\Program Files (x86)\ExpressVPN\expressvpn-ui\ExpressVPNNotificationService.exe
+C:\Program Files\WindowsApps\5A894077.McAfeeSecurity_<IP>_x64__wafk5atnkzcwy\mcafee-security.exe
+C:\Program Files\WindowsApps\5A894077.McAfeeSecurity_<IP>_x64__wafk5atnkzcwy\Win32\mcafee-security-ft.exe
+C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\AppActions.exe
+C:\Program Files\WindowsApps\AdvancedMicroDevicesInc-2.AMDRadeonSoftware_10.23.19012.0_x64__0a9344xs7nr4m\radeonsoftware\AMDRSSrcExt.exe
+C:\Windows\System32\ApplicationFrameHost.exe
+C:\Windows\ImmersiveControlPanel\SystemSettings.exe
+C:\Windows\System32\oobe\UserOOBEBroker.exe
+C:\Windows\System32\dllhost.exe
+C:\Windows\explorer.exe
+C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\SearchHost.exe
+C:\Windows\SystemApps\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\StartMenuExperienceHost.exe
+C:\Windows\SystemApps\ShellExperienceHost_cw5n1h2txyewy\ShellExperienceHost.exe
+C:\Program Files (x86)\Microsoft\EdgeWebView\Application\146.0.3856.62\msedgewebview2.exe
+C:\Program Files\WindowsApps\Microsoft.YourPhone_1.26012.101.0_x64__8wekyb3d8bbwe\PhoneExperienceHost.exe
+C:\Windows\System32\ShellHost.exe
+C:\Windows\System32\backgroundTaskHost.exe
+C:\Program Files\Common Files\McAfee\Platform\McUICnt.exe
+C:\Program Files\Common Files\microsoft shared\ClickToRun\AppVShNotify.exe
+C:\Program Files\WindowsApps\AD2F1837.OMENCommandCenter_1101.2602.10.0_x64__v10z8vjag6ke6\OmenCommandCenterApp\OmenCommandCenterBackground.exe
+C:\Program Files\Microsoft OneDrive\OneDrive.exe
+C:\Program Files\Microsoft OneDrive\26.035.0222.0002\OneDrive.Sync.Service.exe
+C:\Program Files\WindowsApps\MSTeams_26043.2016.4478.2773_x64__8wekyb3d8bbwe\ms-teams.exe
+C:\Users\<USER>\AppData\Roaming\TM-<HWID>\client32.exe
+C:\Program Files\WindowsApps\Microsoft.SecHealthUI_1000.29510.1001.0_x64__8wekyb3d8bbwe\SecHealthUI.exe
+C:\Windows\System32\SecurityHealth\10.0.29510.1001-0\SecurityHealthHost.exe
+C:\Program Files\Google\Chrome\Application\chrome.exe
+C:\Windows\System32\cmd.exe
+C:\Program Files\McAfee\MSC\MfeBrowserHost.exe
+C:\Program Files\McAfee\WebAdvisor\browserhost.exe
+C:\Windows\SystemApps\Microsoft.LockApp_cw5n1h2txyewy\LockApp.exe
+C:\Program Files\Microsoft Office\root\Office16\SDXHelper.exe
+C:\Users\<USER>\Videos\bin\linguist.exe
+C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+Installed path: 
+
+"C:\PROGRAM FILES\MICROSOFT ONEDRIVE\26.035.0222.0002\ONEDRIVESETUP.EXE
+"C:\PROGRAM FILES\COMMON FILES\MICROSOFT SHARED\CLICKTORUN\OFFICECLICKTORUN.EXE
+"C:\PROGRAM FILES (X86)\STEAM\STEAM.EXE
+"C:\WINDOWS\SYSWOW64\RUNDLL32.EXE
+
+Installed names: 
+
+OneDriveSetup.exe
+OneNoteFreeRetail - en-us
+Steam App 1086940
+{<HWID>}_Display.Driver
+{<HWID>}_Display.GFExperience
+{<HWID>}_FrameViewSdk
+
+SYSTEMINFO: 
+OS Name: Microsoft Windows 11 Home
+OS Version: 10.0.26200 Build 26200
+System Manufacturer: HP
+System Model: Victus by HP Gaming Laptop 15-fb0xxx
+System Type: x64-based PC
+Processor Name: AMD Ryzen 7 5800H with Radeon Graphics         
+System Locale: en-US;English (United States)
+Input Locale: en-US;English (United States)
+Time Zone: (GMT-06) Mountain Daylight Time
+Total Physical Memory: 15,710 MB
+Network Card [1]:
+MAC Address: <MAC>
+Network Card [2]:
+MAC Address: <MAC>
+Network Card [3]:
+MAC Address: <MAC>
+Network Card [4]:
+Network Card [5]:
+MAC Address: <MAC>
+Network Card [6]:
+MAC Address: <MAC>
+Network Card [7]:
+MAC Address: <MAC>
+System Advanced Info:
+Mute: 0
+Volume: 54
+Wifi: MediaTek Wi-Fi 6E MT7922 (RZ616) 160MHz PCIe Adapter
+Printer: HPC58771 (HP OfficeJet 8010 series)
+Wallpaper: C:\Users\<USER>\AppData\Local\Packages\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\LocalCache\Microsoft\IrisService\<CARD>\<CARD>.jpg
+Tray: Error
+LanguageEx: English (United States)
+
+SystemHiddenFiles: 0
+BiosTime: 03/22/26 09:50:30
+IsBattery: 0
+PowerLevel: 100
+Profile: {<HWID>}
+Logical processor count: 16
+NUMA Node count: 1
+Processor Core count: 8
+
+~~~~~~~~~~~~~~~~~
+MD5-> <SECRET>
+B_DATE-> 2026-3-22 9:50:30 AM
+S_DATE-> 2026-3-22 9:44:33 AM
+U_DATE-> 2026-3-22 9:44:33 AM
+COMMENTS-> U000055
+---------------End---------------

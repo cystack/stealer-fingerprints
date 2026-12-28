@@ -1,0 +1,160 @@
+{
+  "aliases": [
+    "@KhazanCloud",
+    "arrow-tag System.txt panel"
+  ],
+  "attack_techniques": [
+    {
+      "id": "T1555",
+      "name": "Credentials from Password Stores"
+    },
+    {
+      "id": "T1555.003",
+      "name": "Credentials from Web Browsers"
+    },
+    {
+      "id": "T1539",
+      "name": "Steal Web Session Cookie"
+    },
+    {
+      "id": "T1005",
+      "name": "Data from Local System"
+    },
+    {
+      "id": "T1082",
+      "name": "System Information Discovery"
+    }
+  ],
+  "attribution_confidence": "unknown",
+  "classification": "cystack_named",
+  "description": "CSArrowTagStealer is a CyStack-coined identifier for an\ninfostealer `System.txt` report written in a distinctive\narrow-delimited (`KEY-> value`) layout, observed redistributed\nthrough the `@KhazanCloud` Telegram channel at\n`[MIX]_<32-hex-id>_<YYYY-MM-DD-HH-MM>/System.txt` victim\nfolders. The report is wrapped in a dashed `Begin` / `End`\nframe. A header block uses the `KEY-> value` arrow form for\nthe public IP, a 32-hex machine id, the two-letter country\ncode, an account / campaign id (`U<digits>`, echoed in a\ntrailing `COMMENTS->` line), an info-type tag, and a\nself-identifying `Stealer: <build>` version string. A middle\n`System Info:` section reverts to colon-delimited lines\n(user, OS, computer name, locale, local time, ISP, screen\nresolution, uptime, disks, browsers, running processes), and\na trailer repeats the arrow form for an MD5 and build / steal\n/ upload timestamps.\n\nThe arrow-delimited header and the generic `Stealer:`\nself-label are unattested across surveyed curated\nthreat-intelligence reporting and the community\nstealer-format catalogues, which describe only\ncolon-delimited `System.txt` layouts. Breach-aggregator\nlistings index the `@KhazanCloud`\nlog dumps but describe the leaked data, not the malware, and\nname no underlying builder. Attribution is therefore\nunresolved: the `Stealer:` version tag is a generic\nself-description, not a family claim. The stable\nCSArrowTagStealer tracking name is retained so CyStack\nintelligence references stay consistent; rename the profile\nwhen public research identifies the underlying builder.",
+  "detection_notes": "The header block uses an arrow (`KEY-> value`) delimiter\nrather than the colon form every documented `System.txt`\nlayout uses. The co-occurrence of the `IP->`, `ID->`,\n`ACC->`, `INF->`, and `VER->` arrow-tags at line start is\nthe cleanest fingerprint; the `ACC-> U<digits>` account id,\nthe `INF-> System` info-type tag, and the `VER-> Stealer: <build>` self-label are the most distinctive markers. The\ncolon-delimited `System Info:` block in the middle carries\nthe per-victim hardware and locale fields.",
+  "id": "cs-arrow-tag-stealer",
+  "name": "CSArrowTagStealer",
+  "observed_channels": [
+    "https://t.me/KhazanCloud"
+  ],
+  "related_families": [],
+  "sources": [],
+  "typical_targets": [
+    "Browser saved credentials and cookies",
+    "System hardware, locale, and network fingerprint",
+    "Public IP, machine id, and geolocation metadata"
+  ],
+  "localizations": {
+    "vi": {
+      "description": "CSArrowTagStealer là tên định danh do CyStack đặt cho một dạng báo cáo `System.txt` của mã độc đánh cắp thông tin được viết theo bố cục phân tách bằng mũi tên (`KEY-> value`) đặc trưng, được ghi nhận lan truyền lại qua kênh Telegram `@KhazanCloud` tại các thư mục nạn nhân `[MIX]_<32-hex-id>_<YYYY-MM-DD-HH-MM>/System.txt`. Báo cáo được bọc trong một khung gạch ngang `Begin` / `End`. Một khối tiêu đề sử dụng dạng mũi tên `KEY-> value` cho địa chỉ IP công khai, mã định danh máy gồm 32 ký tự hex, mã quốc gia hai chữ cái, mã tài khoản/chiến dịch (`U<digits>`, được lặp lại ở dòng `COMMENTS->` phía sau), một thẻ loại thông tin, và chuỗi phiên bản tự nhận diện `Stealer: <build>`. Phần giữa `System Info:` quay lại dùng các dòng phân tách bằng dấu hai chấm (người dùng, hệ điều hành, tên máy tính, ngôn ngữ/vùng, giờ địa phương, ISP, độ phân giải màn hình, thời gian hoạt động, ổ đĩa, trình duyệt, tiến trình đang chạy), và phần cuối lặp lại dạng mũi tên cho giá trị MD5 cùng các mốc thời gian build/steal/upload.\n\nKhối tiêu đề phân tách bằng mũi tên và nhãn tự mô tả `Stealer:` mang tính chung chung chưa từng được ghi nhận trong các báo cáo thông tin tình báo về mối đe dọa đã được tuyển chọn hay trong các danh mục bố cục mã độc đánh cắp thông tin của cộng đồng, vốn chỉ mô tả các bố cục `System.txt` phân tách bằng dấu hai chấm. Các danh sách tổng hợp dữ liệu rò rỉ có lập chỉ mục cho các bản dump log `@KhazanCloud` nhưng chỉ mô tả dữ liệu bị rò rỉ chứ không mô tả mã độc, và không nêu tên builder nền tảng. Do đó việc quy kết vẫn chưa được xác định: thẻ phiên bản `Stealer:` chỉ là một mô tả tự nhận diện mang tính chung chung, không phải là tuyên bố về họ mã độc. Tên theo dõi ổn định CSArrowTagStealer được giữ nguyên để các tham chiếu tình báo của CyStack luôn nhất quán; hãy đổi tên hồ sơ này khi nghiên cứu công khai xác định được builder nền tảng.",
+      "typical_targets": [
+        "Thông tin xác thực và cookie đã lưu trong trình duyệt",
+        "Dấu vết nhận dạng phần cứng, ngôn ngữ/vùng và mạng của hệ thống",
+        "Địa chỉ IP công khai, mã định danh máy và dữ liệu vị trí địa lý"
+      ],
+      "detection_notes": "Khối tiêu đề sử dụng ký tự phân tách mũi tên (`KEY-> value`) thay vì dạng dấu hai chấm mà mọi bố cục `System.txt` đã được ghi nhận sử dụng. Sự xuất hiện đồng thời của các thẻ mũi tên `IP->`, `ID->`, `ACC->`, `INF->` và `VER->` ở đầu dòng là dấu hiệu nhận diện rõ ràng nhất; mã tài khoản `ACC-> U<digits>`, thẻ loại thông tin `INF-> System` và nhãn tự mô tả `VER-> Stealer: <build>` là những dấu hiệu đặc trưng nhất. Khối `System Info:` phân tách bằng dấu hai chấm ở giữa chứa các trường phần cứng và ngôn ngữ/vùng theo từng nạn nhân.",
+      "attack_techniques": [
+        {
+          "id": "T1555",
+          "name": "Thông tin xác thực từ kho mật khẩu"
+        },
+        {
+          "id": "T1555.003",
+          "name": "Thông tin xác thực từ trình duyệt web"
+        },
+        {
+          "id": "T1539",
+          "name": "Đánh cắp cookie phiên web"
+        },
+        {
+          "id": "T1005",
+          "name": "Dữ liệu từ hệ thống cục bộ"
+        },
+        {
+          "id": "T1082",
+          "name": "Dò tìm thông tin hệ thống"
+        }
+      ]
+    }
+  },
+  "variants": [
+    {
+      "attribution_confidence": "unknown",
+      "distribution_channel": "@KhazanCloud",
+      "fields": [
+        "BiosTime",
+        "Browsers",
+        "Chrome",
+        "City",
+        "Computer",
+        "Country_long",
+        "Country_short",
+        "Desktop",
+        "Domain",
+        "Edge",
+        "HDDs",
+        "Input Locale",
+        "Installed names",
+        "Installed path",
+        "IsBattery",
+        "Isp",
+        "Language",
+        "LanguageEx",
+        "Local_Country",
+        "Logical processor count",
+        "MAC Address",
+        "Mute",
+        "Network Card [1",
+        "Network Card [2",
+        "Network Card [3",
+        "Network Card [4",
+        "Network Card [5",
+        "Network Card [6",
+        "Network Card [7",
+        "NUMA Node count",
+        "OS",
+        "OS Name",
+        "OS Version",
+        "PowerLevel",
+        "Printer",
+        "Processes",
+        "Processor Core count",
+        "Processor Name",
+        "Profile",
+        "Region",
+        "System Advanced Info",
+        "System Info",
+        "System Locale",
+        "System Manufacturer",
+        "System Model",
+        "System Type",
+        "SystemHiddenFiles",
+        "SYSTEMINFO",
+        "Time",
+        "Time Zone",
+        "TimezoneEx",
+        "Total Physical Memory",
+        "Tray",
+        "Uptime",
+        "User",
+        "Volume",
+        "Wallpaper",
+        "Wifi",
+        "Zipcode"
+      ],
+      "filenames": [
+        "System.txt"
+      ],
+      "format_id": "cs-arrow-tag-stealer",
+      "id": "v_b5b2780888193176aeb296469c2b40cd",
+      "markers": [
+        "VER-> Stealer:"
+      ],
+      "panel_brand": "VER-> Stealer:",
+      "observations": 1,
+      "sample": {
+        "path": "samples/v_b5b2780888193176aeb296469c2b40cd/System.txt",
+        "sha256": "14b3f380b44d5744ecd901821665badbc9b22c27ac57b0210ac54469d3ad48c0",
+        "source": "cystack_collection",
+        "sanitized": true
+      }
+    }
+  ]
+}
