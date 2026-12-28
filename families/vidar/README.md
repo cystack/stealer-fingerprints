@@ -19,8 +19,8 @@ Nhật ký của Vidar Stealer. Bản dựng 4.x tạo tệp `information.txt` d
 - Classification / Phân loại: **Known malware family / Họ mã độc đã được định danh**
 - Attribution confidence: **high**
 - Aliases: `VidarStealer`
-- Variants observed: **12**
-- CyStack observations represented: **4,421,161**
+- Variants observed: **13**
+- CyStack observations represented: **4,421,162**
 
 ## What it targets / Mục tiêu thường gặp
 
@@ -101,6 +101,24 @@ Recognition anchors:
 
 - Stable markers: -
 - Field labels: `VideoCard`, `Work Dir`
+
+### `v_414d02348dbb7d42aa000921f62a0ae2`
+
+- Format ID: `vidar`
+- Observed filenames: `Information.txt`
+- Panel brand: -
+- Distribution channel: -
+- Attribution confidence: **high**
+- Layout: `vidars-su-banner`
+- Historical records represented: **1**
+- Representative sample: [open sample](samples/v_414d02348dbb7d42aa000921f62a0ae2/Information.txt)
+- Sample SHA-256: `9fc884ec18752f8a0a53b46734a8894967e9cce89d747e2d6ddc72664c28360b`
+- Sample provenance: CyStack Threat Intelligence collection, scrubbed for public research
+
+Recognition anchors:
+
+- Stable markers: -
+- Field labels: `⏰ 25.10.2025 02`, `🌍 Country`, `🍪 Cookies`, `📁 Wallets`, `📆 History`, `📡 IP`, `📦 Download`, `🔐 Passwords`
 
 ### `v_4b60006d07a7c00e41b698a7f6d1b82f`
 

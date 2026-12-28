@@ -174,6 +174,35 @@
       "attribution_confidence": "high",
       "distribution_channel": null,
       "fields": [
+        "⏰ 25.10.2025 02",
+        "🌍 Country",
+        "🍪 Cookies",
+        "📁 Wallets",
+        "📆 History",
+        "📡 IP",
+        "📦 Download",
+        "🔐 Passwords"
+      ],
+      "filenames": [
+        "Information.txt"
+      ],
+      "format_id": "vidar",
+      "id": "v_414d02348dbb7d42aa000921f62a0ae2",
+      "layout_id": "vidars-su-banner",
+      "markers": [],
+      "panel_brand": null,
+      "observations": 1,
+      "sample": {
+        "path": "samples/v_414d02348dbb7d42aa000921f62a0ae2/Information.txt",
+        "sha256": "9fc884ec18752f8a0a53b46734a8894967e9cce89d747e2d6ddc72664c28360b",
+        "source": "cystack_collection",
+        "sanitized": true
+      }
+    },
+    {
+      "attribution_confidence": "high",
+      "distribution_channel": null,
+      "fields": [
         "Cores",
         "New subscribers here",
         "Processor",
